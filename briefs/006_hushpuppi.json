@@ -1,0 +1,285 @@
+{
+ "id": "006_hushpuppi",
+ "case": "006",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He flaunted a billionaire life to over two million followers.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO IS HUSHPUPPI?",
+    "label": "SUSPECT: HUSHPUPPI",
+    "stamps": [
+     {
+      "text": "2.3M",
+      "sub": "FOLLOWERS",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.7
+     },
+     {
+      "text": "$40M CASH",
+      "sub": "SEIZED",
+      "at": 1,
+      "delay": 0.6
+     },
+     {
+      "text": "ONE EMAIL",
+      "at": 2,
+      "delay": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "say": "The FBI said the money came from online scams."
+  },
+  {
+   "say": "And one old email, prosecutors said, gave him away."
+  },
+  {
+   "say": "June twenty twenty. Dubai Police launch Operation Fox Hunt Two.",
+   "cap": "June 2020. Dubai Police launch Operation Fox Hunt 2.",
+   "show": {
+    "kind": "card",
+    "title": "FOX HUNT 2",
+    "lines": [
+     "Dubai Police",
+     "June 2020",
+     "12 arrested",
+     "$40M cash seized"
+    ],
+    "red": [
+     3
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Twelve arrested. Over forty million dollars in cash.",
+   "cap": "12 arrested. Over $40 million in cash."
+  },
+  {
+   "say": "Plus thirteen luxury cars and forty seven phones.",
+   "cap": "Plus 13 luxury cars and 47 phones.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "13 CARS",
+     "47",
+     "PHONES"
+    ]
+   }
+  },
+  {
+   "say": "Meanwhile, the FBI had asked Instagram about his account.",
+   "show": {
+    "kind": "card",
+    "title": "INSTAGRAM  |  RECORDS",
+    "font": "type",
+    "lines": [
+     "@hushpuppi",
+     "name: RAY",
+     "email: ray...",
+     "@gmail.com"
+    ],
+    "red": [
+     2,
+     3
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "The records listed a name, Ray, and a Gmail address."
+  },
+  {
+   "say": "Then agents searched that Gmail account.",
+   "show": {
+    "kind": "card",
+    "title": "EMAIL  |  SEPT 2017",
+    "font": "type",
+    "lines": [
+     "from: his Gmail",
+     "passport photo",
+     "UAE resident ID",
+     "\"my real",
+     "Instagram page\""
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.4
+   }
+  },
+  {
+   "say": "In twenty seventeen, he had emailed a photo of his passport and resident I D.",
+   "cap": "In 2017, he had emailed a photo of his passport and resident ID."
+  },
+  {
+   "say": "Followed, the FBI said, by my real Instagram page.",
+   "cap": "Followed, the FBI said, by \"my real Instagram page.\"",
+   "pause": 0.5
+  },
+  {
+   "say": "His real name. Ramon Abbas.",
+   "cap": "His real name: Ramon Abbas.",
+   "show": {
+    "kind": "name",
+    "text": "RAMON ABBAS"
+   }
+  },
+  {
+   "say": "In July twenty twenty, he was flown to the United States to face charges.",
+   "cap": "In July 2020, he was flown to the United States to face charges.",
+   "show": {
+    "kind": "photo",
+    "illo": "hooded",
+    "label": "JULY 2020",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "IN U.S.",
+     "sub": "CUSTODY",
+     "at": 0,
+     "delay": 1.4
+    }
+   }
+  },
+  {
+   "say": "In twenty twenty one, he pleaded guilty to money laundering.",
+   "cap": "In 2021, he pleaded guilty to money laundering.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "GUILTY PLEA",
+      "sub": "2021",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.6
+     },
+     {
+      "text": "OVER 11 YRS",
+      "sub": "2022",
+      "at": 1,
+      "delay": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "In twenty twenty two, he got more than eleven years in prison.",
+   "cap": "In 2022, he got more than 11 years in prison."
+  },
+  {
+   "say": "Millions watched the show. One old email told the FBI who he was.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 007"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 006: HUSHPUPPI",
+  "big": [
+   "CAUGHT BY",
+   "HIS OWN EMAIL"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "FBI criminal complaint affidavit (SA Andrew Innocenti, June 2020): @hushpuppi had about 2.3 million followers as of June 2020; Instagram subscriber records list name RAY and email rayhushpuppi@gmail.com; Snapchat Hushpuppi5 and Apple records tie to the same Gmail; on 12 Sept 2017 the Gmail account sent his passport and UAE Resident ID described as his 'identity and passport page followed by my real Instagram page'; birthday posts consistent with the passport birthdate; alleged laundering of proceeds of online fraud",
+   "url": "https://www.justice.gov/usao-cdca/press-release/file/1292056/dl",
+   "fetched": "2026-12-02"
+  },
+  {
+   "fact": "Arrested by Dubai Police in June 2020 in operation code-named Fox Hunt 2; more than 150 million dirhams (about $40 million) cash seized, 13 luxury cars, 47 smartphones; arrived in the US in July 2020; pleaded guilty to money laundering 28 July 2021; sentenced 2022 to over 11 years in federal prison",
+   "url": "https://en.wikipedia.org/wiki/Hushpuppi",
+   "fetched": "2026-12-02"
+  },
+  {
+   "fact": "Dubai Police arrested twelve alleged scammers in Fox Hunt 2; more than $40 million in cash; FBI used his Instagram and Snapchat",
+   "url": "https://qz.com/africa/1879261/fbi-use-instagram-to-get-dubai-nigerian-fraudster-hushpuppi",
+   "fetched": "2026-12-02"
+  },
+  {
+   "fact": "2.3 million Instagram followers; charged with conspiracy to engage in money laundering; Google, iCloud and Gmail records used to trace him",
+   "url": "https://www.theregister.com/2020/07/06/hushpuppi_busted_bec/",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "int(2.3e6 > 2e6)",
+   "expect": "1",
+   "note": "2.3 million followers (FBI affidavit, The Register) is over two million: 1 = true"
+  },
+  {
+   "expr": "40e6",
+   "expect": "40e6",
+   "note": "more than $40 million cash seized (Wikipedia, Quartz)"
+  },
+  {
+   "expr": "2020",
+   "expect": "2020",
+   "note": "Fox Hunt 2 in June 2020; flown to US July 2020 (Wikipedia, The Register)"
+  },
+  {
+   "expr": "2",
+   "expect": "2",
+   "note": "operation name Fox Hunt 2 (Wikipedia, Quartz)"
+  },
+  {
+   "expr": "12",
+   "expect": "12",
+   "note": "twelve suspects arrested (Quartz)"
+  },
+  {
+   "expr": "13",
+   "expect": "13",
+   "note": "13 luxury cars (Wikipedia)"
+  },
+  {
+   "expr": "47",
+   "expect": "47",
+   "note": "47 smartphones (Wikipedia)"
+  },
+  {
+   "expr": "2017",
+   "expect": "2017",
+   "note": "passport email sent 12 Sept 2017 (FBI affidavit)"
+  },
+  {
+   "expr": "2021",
+   "expect": "2021",
+   "note": "guilty plea 28 July 2021 (Wikipedia)"
+  },
+  {
+   "expr": "2022",
+   "expect": "2022",
+   "note": "sentenced November 2022 (Wikipedia)"
+  },
+  {
+   "expr": "11",
+   "expect": "11",
+   "note": "over 11 years in federal prison (Wikipedia)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-03T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He flaunted a billionaire life to over two million followers, and one old email gave him away.\n\nIn June 2020 Dubai Police arrested twelve suspects in Operation Fox Hunt 2 and seized more than $40 million in cash. The FBI had already traced the Instagram star Hushpuppi: Instagram, Snapchat and Apple records led to one Gmail account, and in 2017 that account had emailed his passport and resident ID, followed, the FBI said, by \"my real Instagram page\".\n\nRamon Abbas was flown to the US in July 2020, pleaded guilty to money laundering in 2021 and was sentenced to more than 11 years in 2022.\n\nThe last mistake: emailing his passport next to his real Instagram page.\n\nSources: FBI complaint affidavit (US Justice Department), Wikipedia, Quartz, The Register.\n\nWould you have believed the billionaire act?\n\n#thelastmistake #truecrime #scam #hushpuppi #casefiles",
+  "youtube_title": "The Old Email That Unmasked Instagram's Fake Billionaire",
+  "youtube_description": "Hushpuppi showed off a billionaire lifestyle to over two million Instagram followers. The FBI linked his accounts to one Gmail address, and an old email in it held his passport, resident ID and, the FBI said, a pointer to \"my real Instagram page\". Ramon Abbas pleaded guilty to money laundering and was sentenced to more than 11 years.\n\nSources:\n• US Department of Justice, FBI criminal complaint affidavit, United States v. Ramon Olorunwa Abbas (fetched Dec 2, 2026)\n• Wikipedia, \"Hushpuppi\" (fetched Dec 2, 2026)\n• Quartz, \"How the FBI used Instagram and Snapchat to track down an alleged conman in Dubai\" (fetched Dec 2, 2026)\n• The Register, Hushpuppi arrest report (fetched Dec 2, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Scam #Shorts"
+ }
+}
