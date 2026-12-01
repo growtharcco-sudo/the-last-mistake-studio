@@ -1,0 +1,615 @@
+{
+ "id": "003_alphabay",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 003",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "He ran the internet's biggest dark web market.",
+   "cap": "He ran the internet's biggest dark web market.",
+   "pause": 0.22
+  },
+  {
+   "say": "No name. No face. A billion dollars in trade, Europol estimated.",
+   "cap": "No name. No face. A billion dollars in trade, Europol estimated.",
+   "pause": 0.22
+  },
+  {
+   "say": "Prosecutors said one email gave him away.",
+   "cap": "Prosecutors said one email gave him away.",
+   "pause": 0.4
+  },
+  {
+   "say": "AlphaBay opened in twenty fourteen, hidden on the dark web.",
+   "cap": "AlphaBay opened in 2014, hidden on the dark web.",
+   "pause": 0.4
+  },
+  {
+   "say": "Its boss hid behind the site, and got rich in cryptocurrency.",
+   "cap": "Its boss hid behind the site, and got rich in cryptocurrency.",
+   "pause": 0.4
+  },
+  {
+   "say": "But every new user got a welcome message from the site.",
+   "cap": "But every new user got a welcome message from the site.",
+   "pause": 0.22
+  },
+  {
+   "say": "And according to the indictment, it carried an email address.",
+   "cap": "And according to the indictment, it carried an email address.",
+   "pause": 0.22
+  },
+  {
+   "say": "His own personal Hotmail address.",
+   "cap": "His own personal Hotmail address.",
+   "pause": 0.5
+  },
+  {
+   "say": "Prosecutors said he used the same address on a PayPal account.",
+   "cap": "Prosecutors said he used the same address on a PayPal account.",
+   "pause": 0.4
+  },
+  {
+   "say": "It belonged to Alexandre Kahz, a twenty five year old Canadian.",
+   "cap": "It belonged to Alexandre Cazes, a 25-year-old Canadian.",
+   "pause": 0.4
+  },
+  {
+   "say": "July fifth, twenty seventeen. Police arrest him in Thailand.",
+   "cap": "July 5, 2017. Police arrest him in Thailand.",
+   "pause": 0.4
+  },
+  {
+   "say": "His computer was logged in to AlphaBay, as the administrator.",
+   "cap": "His computer was logged in to AlphaBay, as the administrator.",
+   "pause": 0.22
+  },
+  {
+   "say": "Court papers listed a twenty three million dollar fortune, and a Lamborghini.",
+   "cap": "Court papers listed a $23 million fortune, and a Lamborghini.",
+   "pause": 0.4
+  },
+  {
+   "say": "AlphaBay went dark.",
+   "cap": "AlphaBay went dark.",
+   "pause": 0.22
+  },
+  {
+   "say": "A week after his arrest, he died in Thai police custody.",
+   "cap": "A week after his arrest, he died in Thai police custody.",
+   "pause": 0.4
+  },
+  {
+   "say": "A hidden billion dollar market. Undone by the email in its welcome message.",
+   "cap": "A hidden billion dollar market. Undone by the email in its welcome message.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO RUNS ALPHABAY?",
+     "x": 1350.0,
+     "y": 300,
+     "w": 1800,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: ADMIN",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "$1 BILLION",
+     "sub": "IN TRADE",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 0.7
+    },
+    {
+     "type": "stamp",
+     "text": "NO NAME",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "ONE EMAIL",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 1.4
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 4,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "ALPHABAY",
+     "lines": [
+      "darknet market",
+      "opened: 2014",
+      "boss: \"admin\"",
+      "real name: ???"
+     ],
+     "line_font": "hand",
+     "red": [
+      3
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1473.0,
+      1843.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1473.0,
+      1843.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "HIDDEN",
+      "CRYPTO",
+      "NO NAME"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 4,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "WELCOME MESSAGE",
+     "lines": [
+      "sent to: new users",
+      "from: AlphaBay",
+      "inside it:",
+      "his personal",
+      "Hotmail address"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 0,
+     "at": 5,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 7,
+     "pin": [
+      1218.0,
+      2501.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1473.0,
+      1843.0
+     ],
+     "b": [
+      1218.0,
+      2501.0
+     ],
+     "at": 5,
+     "delay": 1.0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 9,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "PAYPAL ACCOUNT",
+     "lines": [
+      "same Hotmail",
+      "address",
+      "leads to:",
+      "a real name"
+     ],
+     "line_font": "hand",
+     "red": [
+      3
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": -2,
+     "at": 8,
+     "pin": [
+      1473.0,
+      2523.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1218.0,
+      2501.0
+     ],
+     "b": [
+      1473.0,
+      2523.0
+     ],
+     "at": 8,
+     "delay": 0.9,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 10,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "ALEXANDRE CAZES",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 9,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "note",
+   "cam": [
+    1390.0,
+    3968.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "JULY 5 2017",
+      "THAILAND",
+      "ARREST"
+     ],
+     "w": 540,
+     "x": 1390.0,
+     "y": 3990,
+     "rot": -3,
+     "at": 10,
+     "delay": 0.4,
+     "pin": [
+      1390.0,
+      3835.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "photo",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "laptop",
+     "w": 600,
+     "label": "EXHIBIT: LAPTOP",
+     "x": 930,
+     "y": 3360,
+     "rot": 4,
+     "at": 11,
+     "pin": [
+      1198.0,
+      3098.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1473.0,
+      2523.0
+     ],
+     "b": [
+      1198.0,
+      3098.0
+     ],
+     "at": 11,
+     "delay": 0.7,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "LOGGED IN",
+     "sub": "AS ADMIN",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 970,
+     "y": 3330,
+     "at": 11,
+     "delay": 1.3
+    }
+   ]
+  },
+  {
+   "until": 15,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "SITE SEIZED",
+     "sub": "JULY 2017",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 13,
+     "delay": 0.15
+    },
+    {
+     "type": "stamp",
+     "text": "NO TRIAL",
+     "sub": "DIED IN CUSTODY",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 14,
+     "delay": 0.25
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2480.0,
+    0.3870967741935484
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      548.0,
+      2707.0,
+      1280.0,
+      2915.0
+     ],
+     "at": 15,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 004",
+     "at": 16,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4960
+ ],
+ "cover": {
+  "kicker": "CASE 003: ALPHABAY",
+  "big": [
+   "CAUGHT BY",
+   "HIS HOTMAIL"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "AlphaBay, formerly the internet's largest darknet site, created in 2014; Europol estimated $1 billion in business; offline July 5 2017 with Cazes's arrest in Thailand; indictment named Alexandre Cazes, 25, Canadian; per the indictment he broadcast his personal Hotmail address in welcome messages to new users, and used the same address on a PayPal account; logged into AlphaBay as its administrator when arrested; $23 million fortune per court documents, $900,000 Lamborghini; died in Thai police custody July 12 2017",
+   "url": "https://m.washingtontimes.com/news/2017/jul/20/justice-dept-announces-takedown-of-online-drug-mar/",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "The Hotmail address in AlphaBay's welcome emails was the simple error that led investigators to Cazes",
+   "url": "https://www.bankinfosecurity.com/one-simple-error-led-to-alphabay-admins-downfall-a-10131",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-02T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "He ran the internet's biggest dark web market, with no name and no face.\n\nAlphaBay opened in 2014 and, Europol estimated, did a billion dollars in business. According to the indictment, every new user got a welcome message that carried its boss's personal Hotmail address, and prosecutors said he used the same address on a PayPal account. It led to Alexandre Cazes, a 25-year-old Canadian.\n\nHe was arrested in Thailand on July 5, 2017, logged in to AlphaBay as its administrator. A week later he died in Thai police custody, so the case never went to trial.\n\nThe last mistake: his own email address in the site's welcome message.\n\nSources: AP via The Washington Times, BankInfoSecurity.\n\nWhich email address have you used for far too long?\n\n#thelastmistake #truecrime #darkweb #cybercrime #casefiles",
+  "youtube_title": "The Welcome Email That Exposed a Dark Web Kingpin",
+  "youtube_description": "AlphaBay was the internet's biggest dark web market, run by an admin with no name. According to the indictment, its welcome message to new users carried his personal Hotmail address, which led investigators to Alexandre Cazes. He was arrested in Thailand in July 2017 and died in police custody a week later.\n\nSources:\n• AP via The Washington Times, \"Justice Dept announces takedown of online drug market\" (fetched Dec 1, 2026)\n• BankInfoSecurity, \"One Simple Error Led to AlphaBay Admin's Downfall\" (fetched Dec 1, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #DarkWeb #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1e9",
+   "expect": "1e9",
+   "note": "Europol estimate of AlphaBay's business, $1 billion (AP)"
+  },
+  {
+   "expr": "2014",
+   "expect": "2014",
+   "note": "AlphaBay created in 2014 (AP)"
+  },
+  {
+   "expr": "25",
+   "expect": "25",
+   "note": "Cazes's age, 25 (AP)"
+  },
+  {
+   "expr": "2017",
+   "expect": "2017",
+   "note": "arrest 5 July 2017 (AP)"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "July 5 arrest date"
+  },
+  {
+   "expr": "23e6",
+   "expect": "23e6",
+   "note": "$23 million fortune per court documents (AP)"
+  },
+  {
+   "expr": "12 - 5",
+   "expect": "7",
+   "note": "arrest July 5, died July 12: 'a week after his arrest'"
+  }
+ ]
+}

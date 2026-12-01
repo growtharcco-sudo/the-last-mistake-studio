@@ -4,7 +4,7 @@ Solved cases with one clear "last mistake". VERIFY every fact from sources fetch
 Mark a line `[used <id>]` when it becomes a Reel. Prefer non-violent cases (heists, cons, hackers, fugitives).
 
 - [used 001] Silk Road: Ross Ulbricht. An early "altoid" forum post with his real Gmail address.
-- AlphaBay: Alexandre Cazes. His personal Hotmail address appeared in the site's welcome/password-reset emails.
+- [used 003] AlphaBay: Alexandre Cazes. His personal Hotmail address appeared in the site's welcome/password-reset emails.
 - LulzSec: Hector Monsegur ("Sabu"). Logged into chat once without hiding his IP address.
 - [used 002] Antwerp Diamond Centre heist (2003): Leonardo Notarbartolo's crew. A half-eaten sandwich and rubbish dumped by a road.
 - Hatton Garden heist (2015): the "Diamond Wheezers". A distinctive white Mercedes caught on CCTV and traced.

@@ -1,0 +1,71 @@
+{
+ "id": "003_alphabay",
+ "case": "003",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {"say": "He ran the internet's biggest dark web market.",
+   "show": {"kind": "suspect", "title": "WHO RUNS ALPHABAY?", "label": "SUSPECT: ADMIN",
+            "stamps": [{"text": "$1 BILLION", "sub": "IN TRADE", "color": "ink", "at": 0, "delay": 0.7},
+                       {"text": "NO NAME", "at": 1, "delay": 1.0},
+                       {"text": "ONE EMAIL", "at": 2, "delay": 1.4}]}},
+  {"say": "No name. No face. A billion dollars in trade, Europol estimated."},
+  {"say": "Prosecutors said one email gave him away."},
+
+  {"say": "AlphaBay opened in twenty fourteen, hidden on the dark web.", "cap": "AlphaBay opened in 2014, hidden on the dark web.",
+   "show": {"kind": "card", "title": "ALPHABAY", "lines": ["darknet market", "opened: 2014", "boss: \"admin\"", "real name: ???"], "red": [3], "link_at": 0, "link_delay": 0.8}},
+  {"say": "Its boss hid behind the site, and got rich in cryptocurrency.",
+   "show": {"kind": "note", "lines": ["HIDDEN", "CRYPTO", "NO NAME"]}},
+
+  {"say": "But every new user got a welcome message from the site.",
+   "show": {"kind": "card", "title": "WELCOME MESSAGE", "font": "type", "lines": ["sent to: new users", "from: AlphaBay", "inside it:", "his personal", "Hotmail address"],
+            "hidden": [3, 4], "reveal": 2, "link_at": 0, "link_delay": 1.0}},
+  {"say": "And according to the indictment, it carried an email address."},
+  {"say": "His own personal Hotmail address.", "pause": 0.5},
+
+  {"say": "Prosecutors said he used the same address on a PayPal account.",
+   "show": {"kind": "card", "title": "PAYPAL ACCOUNT", "lines": ["same Hotmail", "address", "leads to:", "a real name"], "red": [3], "link_delay": 0.9}},
+  {"say": "It belonged to Alexandre Kahz, a twenty five year old Canadian.", "cap": "It belonged to Alexandre Cazes, a 25-year-old Canadian.",
+   "show": {"kind": "name", "text": "ALEXANDRE CAZES"}},
+
+  {"say": "July fifth, twenty seventeen. Police arrest him in Thailand.", "cap": "July 5, 2017. Police arrest him in Thailand.",
+   "show": {"kind": "note", "lines": ["JULY 5 2017", "THAILAND", "ARREST"], "delay": 0.4}},
+  {"say": "His computer was logged in to AlphaBay, as the administrator.",
+   "show": {"kind": "photo", "illo": "laptop", "label": "EXHIBIT: LAPTOP", "link_delay": 0.7,
+            "stamp": {"text": "LOGGED IN", "sub": "AS ADMIN", "at": 0, "delay": 1.3}}},
+  {"say": "Court papers listed a twenty three million dollar fortune, and a Lamborghini.", "cap": "Court papers listed a $23 million fortune, and a Lamborghini."},
+
+  {"say": "AlphaBay went dark.",
+   "show": {"kind": "verdict", "stamps": [{"text": "SITE SEIZED", "sub": "JULY 2017", "color": "ink", "at": 0, "delay": 0.15},
+                                          {"text": "NO TRIAL", "sub": "DIED IN CUSTODY", "at": 1, "delay": 0.25}]}},
+  {"say": "A week after his arrest, he died in Thai police custody."},
+
+  {"say": "A hidden billion dollar market. Undone by the email in its welcome message.",
+   "show": {"kind": "finale", "follow": "FOLLOW FOR CASE 004"}},
+  {"say": "Follow. Every case has a last mistake."}
+ ],
+ "cover": {"kicker": "CASE 003: ALPHABAY", "big": ["CAUGHT BY", "HIS HOTMAIL"], "sub": "THE LAST MISTAKE"},
+ "sources": [
+  {"fact": "AlphaBay, formerly the internet's largest darknet site, created in 2014; Europol estimated $1 billion in business; offline July 5 2017 with Cazes's arrest in Thailand; indictment named Alexandre Cazes, 25, Canadian; per the indictment he broadcast his personal Hotmail address in welcome messages to new users, and used the same address on a PayPal account; logged into AlphaBay as its administrator when arrested; $23 million fortune per court documents, $900,000 Lamborghini; died in Thai police custody July 12 2017",
+   "url": "https://m.washingtontimes.com/news/2017/jul/20/justice-dept-announces-takedown-of-online-drug-mar/", "fetched": "2026-12-01"},
+  {"fact": "The Hotmail address in AlphaBay's welcome emails was the simple error that led investigators to Cazes",
+   "url": "https://www.bankinfosecurity.com/one-simple-error-led-to-alphabay-admins-downfall-a-10131", "fetched": "2026-12-01"}
+ ],
+ "math": [
+  {"expr": "1e9", "expect": "1e9", "note": "Europol estimate of AlphaBay's business, $1 billion (AP)"},
+  {"expr": "2014", "expect": "2014", "note": "AlphaBay created in 2014 (AP)"},
+  {"expr": "25", "expect": "25", "note": "Cazes's age, 25 (AP)"},
+  {"expr": "2017", "expect": "2017", "note": "arrest 5 July 2017 (AP)"},
+  {"expr": "5", "expect": "5", "note": "July 5 arrest date"},
+  {"expr": "23e6", "expect": "23e6", "note": "$23 million fortune per court documents (AP)"},
+  {"expr": "12 - 5", "expect": "7", "note": "arrest July 5, died July 12: 'a week after his arrest'"}
+ ],
+ "post": {
+  "post_at": "2026-12-02T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "He ran the internet's biggest dark web market, with no name and no face.\n\nAlphaBay opened in 2014 and, Europol estimated, did a billion dollars in business. According to the indictment, every new user got a welcome message that carried its boss's personal Hotmail address, and prosecutors said he used the same address on a PayPal account. It led to Alexandre Cazes, a 25-year-old Canadian.\n\nHe was arrested in Thailand on July 5, 2017, logged in to AlphaBay as its administrator. A week later he died in Thai police custody, so the case never went to trial.\n\nThe last mistake: his own email address in the site's welcome message.\n\nSources: AP via The Washington Times, BankInfoSecurity.\n\nWhich email address have you used for far too long?\n\n#thelastmistake #truecrime #darkweb #cybercrime #casefiles",
+  "youtube_title": "The Welcome Email That Exposed a Dark Web Kingpin",
+  "youtube_description": "AlphaBay was the internet's biggest dark web market, run by an admin with no name. According to the indictment, its welcome message to new users carried his personal Hotmail address, which led investigators to Alexandre Cazes. He was arrested in Thailand in July 2017 and died in police custody a week later.\n\nSources:\n• AP via The Washington Times, \"Justice Dept announces takedown of online drug market\" (fetched Dec 1, 2026)\n• BankInfoSecurity, \"One Simple Error Led to AlphaBay Admin's Downfall\" (fetched Dec 1, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #DarkWeb #Shorts"
+ }
+}
