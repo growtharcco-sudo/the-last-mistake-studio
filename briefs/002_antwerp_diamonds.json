@@ -1,0 +1,261 @@
+{
+ "id": "002_antwerp_diamonds",
+ "case": "002",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "Over a hundred million dollars in diamonds, gone in one weekend.",
+   "cap": "Over $100 million in diamonds, gone in one weekend.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO EMPTIED THE VAULT?",
+    "label": "SUSPECT: UNKNOWN",
+    "stamps": [
+     {
+      "text": "$100M+",
+      "sub": "STOLEN",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.7
+     },
+     {
+      "text": "VAULT BEATEN",
+      "at": 1,
+      "delay": 1.2
+     },
+     {
+      "text": "CAUGHT BY LUNCH",
+      "at": 2,
+      "delay": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "The vault had heat sensors, a seismic sensor, and radar."
+  },
+  {
+   "say": "The thieves beat all of it. Then they threw away their lunch."
+  },
+  {
+   "say": "February, twenty oh three. The Antwerp Diamond Centre, in Belgium.",
+   "cap": "February 2003. The Antwerp Diamond Centre, in Belgium.",
+   "show": {
+    "kind": "card",
+    "title": "DIAMOND CENTRE",
+    "lines": [
+     "Antwerp, Belgium",
+     "weekend of",
+     "15 to 16 FEB 2003"
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 1,
+    "link_delay": 0.3
+   }
+  },
+  {
+   "say": "The man behind it, Leonardo Notarbartolo, rented an office in the building."
+  },
+  {
+   "say": "That gave him his own box in the vault, and time to study it.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "OFFICE",
+     "= BOX IN",
+     "VAULT"
+    ]
+   }
+  },
+  {
+   "say": "Over one weekend, his crew forced open more than a hundred boxes.",
+   "show": {
+    "kind": "card",
+    "title": "VAULT  |  MONDAY",
+    "lines": [
+     "boxes forced: 100+",
+     "loot: $100M+",
+     "diamonds, gold,",
+     "jewellery"
+    ],
+    "red": [
+     1
+    ],
+    "link_delay": 1.0
+   }
+  },
+  {
+   "say": "Then they dumped their rubbish in woods beside the E19 motorway.",
+   "show": {
+    "kind": "card",
+    "title": "ROADSIDE  |  E19",
+    "lines": [
+     "woods by the E19",
+     "Antwerp to Brussels",
+     "dumped: bags of",
+     "rubbish"
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "The next morning, the landowner found it and called the police."
+  },
+  {
+   "say": "Some of the items led straight to Notarbartolo.",
+   "show": {
+    "kind": "card",
+    "title": "EVIDENCE  |  E19",
+    "font": "type",
+    "lines": [
+     "items linked to",
+     "Notarbartolo",
+     "and:",
+     "a half-eaten",
+     "salami sandwich"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 1,
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "And in the pile was a half-eaten salami sandwich.",
+   "pause": 0.5
+  },
+  {
+   "say": "The DNA on it helped tie him to the heist.",
+   "show": {
+    "kind": "name",
+    "text": "L. NOTARBARTOLO"
+   }
+  },
+  {
+   "say": "February twenty first. He walked back into the Diamond Centre.",
+   "cap": "February 21. He walked back into the Diamond Centre.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "FEB 21 2003",
+     "HE COMES",
+     "BACK"
+    ],
+    "delay": 0.4
+   }
+  },
+  {
+   "say": "Detectives arrested him, five days after the heist."
+  },
+  {
+   "say": "Ten years in prison.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "10 YEARS",
+      "sub": "2005",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.15
+     },
+     {
+      "text": "NEVER FOUND",
+      "sub": "MOST DIAMONDS",
+      "at": 1,
+      "delay": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "Most of the diamonds were never found."
+  },
+  {
+   "say": "They beat the radar and the vault. Then left a sandwich behind.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 003"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 002: ANTWERP",
+  "big": [
+   "CAUGHT BY",
+   "A SANDWICH"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Heist at the Antwerp Diamond Centre on the weekend of 15 to 16 Feb 2003; more than $100 million stolen; 109 of 189 boxes opened; combination lock, infrared heat detectors, seismic sensor, Doppler radar, magnetic field; Notarbartolo rented an office in the building giving him a box in the vault; rubbish dumped near the E19 between Antwerp and Brussels, found next morning by the landowner who called police; items linked directly to Notarbartolo; DNA from a partially eaten salami sandwich; arrested 21 Feb 2003 when he returned to the centre, five days after; 10 years from the Antwerp court of appeal in 2005; most diamonds unrecovered",
+   "url": "https://en.wikipedia.org/wiki/Antwerp_diamond_heist",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "An estimated $100 million in diamonds; 123 of 160 boxes emptied; rubbish dumped on the roadside with a half-eaten sandwich bearing Notarbartolo's DNA; ringleader put away for ten years; diamonds not recovered",
+   "url": "https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100e6",
+   "expect": "100e6",
+   "note": "more than $100 million stolen (Wikipedia, National Geographic)"
+  },
+  {
+   "expr": "min(109, 123) > 100",
+   "expect": "1",
+   "note": "'more than a hundred boxes': 109 (Wikipedia) or 123 (National Geographic), both over 100"
+  },
+  {
+   "expr": "2003",
+   "expect": "2003",
+   "note": "heist weekend 15 to 16 Feb 2003"
+  },
+  {
+   "expr": "16 - 15",
+   "expect": "1",
+   "note": "two days, 15 and 16 Feb: one weekend"
+  },
+  {
+   "expr": "21 - 16",
+   "expect": "5",
+   "note": "arrested 21 Feb, five days after the heist ended on 16 Feb"
+  },
+  {
+   "expr": "10",
+   "expect": "10",
+   "note": "10 years in prison (Antwerp court of appeal, 2005)"
+  },
+  {
+   "expr": "2005",
+   "expect": "2005",
+   "note": "year of the 10 year sentence (Wikipedia)"
+  },
+  {
+   "expr": "19",
+   "expect": "19",
+   "note": "the E19 motorway"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-01T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "More than $100 million in diamonds vanished from Antwerp in one weekend.\n\nIn February 2003, Leonardo Notarbartolo's crew beat the heat sensors, radar and locks of the Antwerp Diamond Centre vault and forced open more than a hundred boxes. Then they dumped their rubbish in woods beside the E19 motorway, where the landowner found it the next morning. Among the items: things linked to Notarbartolo, and a half-eaten salami sandwich.\n\nHe was arrested when he walked back into the centre on February 21 and got 10 years. Most of the diamonds were never found.\n\nThe last mistake: a sandwich they threw away.\n\nSources: Wikipedia, National Geographic.\n\nWhat would you have done with the rubbish?\n\n#thelastmistake #truecrime #heist #diamonds #casefiles",
+  "youtube_title": "The Sandwich That Solved a $100 Million Diamond Heist",
+  "youtube_description": "In February 2003 a crew emptied the vault of the Antwerp Diamond Centre, taking more than $100 million in diamonds, gold and jewellery. They beat its sensors and locks, then dumped their rubbish in woods beside a motorway. Items in it led to Leonardo Notarbartolo, and DNA from a half-eaten salami sandwich helped tie him to the heist.\n\nSources:\n• Wikipedia, \"Antwerp diamond heist\" (fetched Dec 1, 2026)\n• National Geographic, \"Diamond heist\" feature, May 2013 (fetched Dec 1, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Heist #Shorts"
+ }
+}
