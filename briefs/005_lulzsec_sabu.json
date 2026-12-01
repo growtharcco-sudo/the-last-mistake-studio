@@ -1,0 +1,267 @@
+{
+ "id": "005_lulzsec_sabu",
+ "case": "005",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He hacked Sony, Fox, and the CIA's website.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO IS SABU?",
+    "label": "SUSPECT: SABU",
+    "stamps": [
+     {
+      "text": "LULZSEC",
+      "sub": "LEADER",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.7
+     },
+     {
+      "text": "HIDDEN BY TOR",
+      "at": 1,
+      "delay": 0.4
+     },
+     {
+      "text": "ONE LOGIN",
+      "at": 2,
+      "delay": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "He hid his connection behind Tor and proxies."
+  },
+  {
+   "say": "Then, reports say, he forgot. Just once."
+  },
+  {
+   "say": "Twenty eleven. A hacker crew called LulzSec.",
+   "cap": "2011. A hacker crew called LulzSec.",
+   "show": {
+    "kind": "card",
+    "title": "LULZSEC",
+    "lines": [
+     "hacker crew",
+     "2011",
+     "\"50 days of lulz\""
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "For fifty days, they hacked big names and posted the data online.",
+   "cap": "For 50 days, they hacked big names and posted the data online."
+  },
+  {
+   "say": "Sony. Fox. P B S. Even the CIA's website.",
+   "cap": "Sony. Fox. PBS. Even the CIA's website.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "SONY",
+     "FOX, PBS",
+     "CIA SITE"
+    ]
+   }
+  },
+  {
+   "say": "Their leader called himself Sabu.",
+   "show": {
+    "kind": "card",
+    "title": "CHAT  |  IRC",
+    "font": "type",
+    "lines": [
+     "user: Sabu",
+     "route: proxy / Tor",
+     "IP: hidden"
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "Then, Fox News reported, he logged into a chat server once",
+   "show": {
+    "kind": "card",
+    "title": "CHAT  |  2011",
+    "font": "type",
+    "lines": [
+     "user: Sabu",
+     "proxy: OFF",
+     "IP: his own",
+     "home: New York"
+    ],
+    "hidden": [
+     2,
+     3
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.4
+   }
+  },
+  {
+   "say": "without masking his IP address."
+  },
+  {
+   "say": "It was his own I P address.",
+   "cap": "It was his own IP address.",
+   "pause": 0.5
+  },
+  {
+   "say": "Hector Monsegoor, from New York.",
+   "cap": "Hector Monsegur, from New York.",
+   "show": {
+    "kind": "name",
+    "text": "HECTOR MONSEGUR"
+   }
+  },
+  {
+   "say": "June seventh, twenty eleven. Federal agents arrested him.",
+   "cap": "June 7, 2011. Federal agents arrested him.",
+   "show": {
+    "kind": "photo",
+    "illo": "hooded",
+    "label": "JUNE 7, 2011",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "ARRESTED",
+     "sub": "NEW YORK",
+     "at": 0,
+     "delay": 1.2
+    }
+   }
+  },
+  {
+   "say": "The next day, he agreed to become an FBI informant."
+  },
+  {
+   "say": "He kept playing Sabu online, while the FBI watched.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "SABU",
+     "WORKS FOR",
+     "THE FBI"
+    ],
+    "delay": 0.4
+   }
+  },
+  {
+   "say": "March twenty twelve. The FBI announced five more arrests.",
+   "cap": "March 2012. The FBI announced five more arrests."
+  },
+  {
+   "say": "He pleaded guilty to twelve charges.",
+   "cap": "He pleaded guilty to 12 charges.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "12 CHARGES",
+      "sub": "GUILTY PLEA",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.4
+     },
+     {
+      "text": "TIME SERVED",
+      "sub": "2014",
+      "at": 1,
+      "delay": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "In twenty fourteen, he was sentenced to time served, for helping the FBI.",
+   "cap": "In 2014, he was sentenced to time served, for helping the FBI."
+  },
+  {
+   "say": "The leader of LulzSec. Undone, reports say, by one unmasked login.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 006"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 005: LULZSEC",
+  "big": [
+   "CAUGHT BY",
+   "ONE LOGIN"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Fox News, as reported by The Register: Monsegur 'apparently made the mistake of logging into an IRC chat server without using an anonymisation service such as a secure proxy or Tor'; 'He logged into an Internet relay chatroom from his own IP address without masking it'; flat raided 7 June 2011; agreed to act as an informant; five men detained March 2012; targets included Fox, Sony, PBS, the CIA",
+   "url": "https://www.theregister.com/2012/03/07/lulzsec_takedown_analysis/",
+   "fetched": "2026-12-02"
+  },
+  {
+   "fact": "Fox News report summarised: he logged into an IRC chatroom without masking his IP, 'It only happened once'; 28-year-old Hector Xavier Monsegur of New York's Lower East Side",
+   "url": "https://gizmodo.com/how-the-feds-turned-lulzsecs-leader-against-his-own-5890879",
+   "fetched": "2026-12-02"
+  },
+  {
+   "fact": "LulzSec active during the '50 days of lulz'; targets included Sony and the CIA's website; arrested June 7, 2011; agreed the following day to become an informant and keep the Sabu persona; March 6, 2012 FBI announced arrests of five suspects; guilty plea to 12 charges; sentenced May 27, 2014 to time served for cooperating",
+   "url": "https://en.wikipedia.org/wiki/Hector_Monsegur",
+   "fetched": "2026-12-02"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2011",
+   "expect": "2011",
+   "note": "LulzSec active and Monsegur arrested in 2011 (Wikipedia, The Register)"
+  },
+  {
+   "expr": "50",
+   "expect": "50",
+   "note": "'50 days of lulz' (Wikipedia)"
+  },
+  {
+   "expr": "7",
+   "expect": "7",
+   "note": "arrested June 7, 2011 (Wikipedia, The Register)"
+  },
+  {
+   "expr": "2012",
+   "expect": "2012",
+   "note": "March 6, 2012 announcement (Wikipedia)"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "five suspects arrested, announced March 6, 2012 (Wikipedia, The Register)"
+  },
+  {
+   "expr": "12",
+   "expect": "12",
+   "note": "guilty plea to 12 charges (Wikipedia citing WSJ)"
+  },
+  {
+   "expr": "2014",
+   "expect": "2014",
+   "note": "sentenced to time served May 27, 2014 (Wikipedia citing AP)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-03T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "He hacked Sony, Fox and the CIA's website, hidden behind Tor and proxies.\n\nIn 2011 the hacker crew LulzSec spent 50 days hitting big names and posting the data online. Their leader called himself Sabu. Fox News reported that he once logged into a chat server without masking his IP address, and it was his own.\n\nHector Monsegur was arrested in New York on June 7, 2011, and agreed the next day to become an FBI informant. He pleaded guilty to 12 charges and in 2014 was sentenced to time served for helping the FBI.\n\nThe last mistake: one login, reports say, without hiding his IP address.\n\nSources: The Register, Gizmodo, Wikipedia.\n\nCould you stay hidden for every single login?\n\n#thelastmistake #truecrime #hacker #lulzsec #casefiles",
+  "youtube_title": "How One Login Reportedly Unmasked LulzSec's Leader",
+  "youtube_description": "In 2011 the hacker crew LulzSec hit Sony, Fox and the CIA's website. Their leader, Sabu, hid behind Tor and proxies, but Fox News reported he once logged into a chat server from his own IP address. Hector Monsegur was arrested, became an FBI informant and was later sentenced to time served.\n\nSources:\n• The Register, \"The one tiny slip that put LulzSec chief Sabu in the FBI's pocket\" (fetched Dec 2, 2026)\n• Gizmodo, \"How the Feds Turned LulzSec's Leader Against His Own\" (fetched Dec 2, 2026)\n• Wikipedia, \"Hector Monsegur\" (fetched Dec 2, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Hacker #Shorts"
+ }
+}
