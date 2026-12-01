@@ -1,0 +1,265 @@
+{
+ "id": "004_hatton_garden",
+ "case": "004",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "Nearly fourteen million pounds vanished from a London vault.",
+   "cap": "Nearly £14 million vanished from a London vault.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO DRILLED THE VAULT?",
+    "label": "SUSPECTS: ?",
+    "stamps": [
+     {
+      "text": "NEARLY £14M",
+      "sub": "STOLEN",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.7
+     },
+     {
+      "text": "AGE 76",
+      "sub": "THE OLDEST",
+      "at": 1,
+      "delay": 1.0
+     },
+     {
+      "text": "CAUGHT BY A CAR",
+      "at": 2,
+      "delay": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "The oldest thief was seventy six.",
+   "cap": "The oldest thief was 76."
+  },
+  {
+   "say": "And the judge said they made one major mistake."
+  },
+  {
+   "say": "April twenty fifteen. Hatton Garden, London's jewellery quarter.",
+   "cap": "April 2015. Hatton Garden, London's jewellery quarter.",
+   "show": {
+    "kind": "card",
+    "title": "HATTON GARDEN",
+    "lines": [
+     "safe deposit vault",
+     "London",
+     "April 2015"
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Over a holiday weekend, the gang climbed down an old lift shaft.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "LIFT",
+     "SHAFT +",
+     "DRILL"
+    ]
+   }
+  },
+  {
+   "say": "Then drilled three overlapping holes through the vault wall."
+  },
+  {
+   "say": "They ransacked seventy three safe deposit boxes.",
+   "cap": "They ransacked 73 safe deposit boxes.",
+   "show": {
+    "kind": "card",
+    "title": "VAULT  |  TUESDAY",
+    "lines": [
+     "boxes ransacked: 73",
+     "loot: nearly £14M",
+     "cash, gold, jewels"
+    ],
+    "red": [
+     1
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "Detectives went through footage from a hundred and fifty CCTV cameras.",
+   "cap": "Detectives went through footage from 150 CCTV cameras.",
+   "show": {
+    "kind": "card",
+    "title": "CCTV  |  LEATHER LANE",
+    "font": "type",
+    "lines": [
+     "white Mercedes",
+     "black roof",
+     "owner:",
+     "Kenny Collins",
+     "age 74"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 3,
+    "link_at": 0,
+    "link_delay": 1.2
+   }
+  },
+  {
+   "say": "One car stood out. A white Mercedes with a black roof, in Leather Lane."
+  },
+  {
+   "say": "Police ran its plate through the congestion charge records."
+  },
+  {
+   "say": "It led to the owner. Kenny Collins, seventy four.",
+   "cap": "It led to the owner. Kenny Collins, 74.",
+   "pause": 0.5
+  },
+  {
+   "say": "The judge called using his distinctive car a major mistake.",
+   "show": {
+    "kind": "name",
+    "text": "KENNY COLLINS"
+   }
+  },
+  {
+   "say": "Police bugged their cars and taped them talking about the raid. Then came the arrests.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "CARS",
+     "BUGGED",
+     "TAPED"
+    ],
+    "delay": 0.4
+   }
+  },
+  {
+   "say": "Seven years each for Collins, Perkins and Jones.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "7 YEARS",
+      "sub": "COLLINS, PERKINS, JONES",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.15
+     },
+     {
+      "text": "1/3 FOUND",
+      "sub": "OF THE LOOT",
+      "at": 1,
+      "delay": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "At sentencing, only about a third of the loot had been recovered."
+  },
+  {
+   "say": "They drilled through a vault wall. Then left their car on camera.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 005"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 004: HATTON GARDEN",
+  "big": [
+   "CAUGHT BY",
+   "THEIR CAR"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Sentencing remarks, R v Collins and others (HHJ Kinch QC, 9 March 2016): entry by the disused lift shaft; three overlapping holes drilled; 73 safety deposit boxes ransacked; total value just short of £14 million; 'a major mistake of using Collins' distinctive Mercedes which was captured on CCTV in nearby Leather Lane'; car conversations covertly recorded; Collins 74 at the time, Reader 76, Perkins 67, Jones 60; 7 years each for Collins, Jones and Perkins; approximately one third (about £4.5m) recovered",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2016/03/r-v-collinsothers.pdf",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Footage from 150 CCTV cameras; a white E200 Mercedes with a black roof; plate run through the congestion charge database led to Kenny Collins; Collins's and Perkins's cars bugged",
+   "url": "https://www.buzzfeed.com/patricksmith/this-is-how-the-hatton-garden-jewel-thieves-were-caught",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Easter weekend burglary in April 2015; arrests by the Flying Squad, nine suspects announced 19 May 2015",
+   "url": "https://wikiwand.com/en/articles/Hatton_Garden_safe_deposit_burglary",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "math": [
+  {
+   "expr": "14e6",
+   "expect": "14e6",
+   "note": "'just short of £14 million' (sentencing remarks): said as 'nearly fourteen million'"
+  },
+  {
+   "expr": "76",
+   "expect": "76",
+   "note": "Brian Reader, 76 at the time of the burglary (sentencing remarks)"
+  },
+  {
+   "expr": "max(76, 74, 67, 60)",
+   "expect": "76",
+   "note": "Reader is the oldest of Reader, Collins, Perkins, Jones"
+  },
+  {
+   "expr": "2015",
+   "expect": "2015",
+   "note": "burglary April 2015, arrests May 2015"
+  },
+  {
+   "expr": "73",
+   "expect": "73",
+   "note": "safety deposit boxes ransacked (sentencing remarks)"
+  },
+  {
+   "expr": "150",
+   "expect": "150",
+   "note": "CCTV cameras reviewed (BuzzFeed)"
+  },
+  {
+   "expr": "3",
+   "expect": "3",
+   "note": "three overlapping holes (sentencing remarks)"
+  },
+  {
+   "expr": "74",
+   "expect": "74",
+   "note": "Collins, 74 at the time of the burglary (sentencing remarks)"
+  },
+  {
+   "expr": "7",
+   "expect": "7",
+   "note": "7 years each for Collins, Perkins, Jones (sentencing remarks)"
+  },
+  {
+   "expr": "round(4.5e6 / 14e6, 2)",
+   "expect": "0.32",
+   "note": "about £4.5m recovered of nearly £14m: 'about a third'"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-02T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "Nearly £14 million vanished from a London vault, and the oldest thief was 76.\n\nOver a holiday weekend in April 2015, the Hatton Garden gang climbed down a disused lift shaft, drilled through the vault wall and ransacked 73 safe deposit boxes. Detectives went through footage from 150 CCTV cameras and found one car that stood out: a white Mercedes with a black roof. Its plate led to the owner, Kenny Collins, 74.\n\nPolice bugged the gang's cars and recorded them talking about the raid. Collins, Perkins and Jones got seven years each.\n\nThe last mistake: using his own distinctive car, which the judge called a major mistake.\n\nSources: sentencing remarks (Judiciary of England and Wales), BuzzFeed News, Wikipedia.\n\nWould you have spotted the car?\n\n#thelastmistake #truecrime #heist #hattongarden #casefiles",
+  "youtube_title": "The Car That Caught the Hatton Garden Vault Thieves",
+  "youtube_description": "In April 2015 a gang of older men climbed down a lift shaft, drilled into the Hatton Garden vault and took nearly £14 million. Detectives searched footage from 150 CCTV cameras and spotted a white Mercedes with a black roof, which led to Kenny Collins. The judge called using that distinctive car a major mistake.\n\nSources:\n• Judiciary of England and Wales, \"R v Collins and others: sentencing remarks\" (fetched Dec 1, 2026)\n• BuzzFeed News, \"This Is How The Hatton Garden Jewel Thieves Were Caught\" (fetched Dec 1, 2026)\n• Wikipedia, \"Hatton Garden safe deposit burglary\" (fetched Dec 1, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Heist #Shorts"
+ }
+}

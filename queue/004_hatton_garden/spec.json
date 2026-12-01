@@ -1,0 +1,580 @@
+{
+ "id": "004_hatton_garden",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 004",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "Nearly fourteen million pounds vanished from a London vault.",
+   "cap": "Nearly £14 million vanished from a London vault.",
+   "pause": 0.22
+  },
+  {
+   "say": "The oldest thief was seventy six.",
+   "cap": "The oldest thief was 76.",
+   "pause": 0.22
+  },
+  {
+   "say": "And the judge said they made one major mistake.",
+   "cap": "And the judge said they made one major mistake.",
+   "pause": 0.4
+  },
+  {
+   "say": "April twenty fifteen. Hatton Garden, London's jewellery quarter.",
+   "cap": "April 2015. Hatton Garden, London's jewellery quarter.",
+   "pause": 0.4
+  },
+  {
+   "say": "Over a holiday weekend, the gang climbed down an old lift shaft.",
+   "cap": "Over a holiday weekend, the gang climbed down an old lift shaft.",
+   "pause": 0.22
+  },
+  {
+   "say": "Then drilled three overlapping holes through the vault wall.",
+   "cap": "Then drilled three overlapping holes through the vault wall.",
+   "pause": 0.4
+  },
+  {
+   "say": "They ransacked seventy three safe deposit boxes.",
+   "cap": "They ransacked 73 safe deposit boxes.",
+   "pause": 0.4
+  },
+  {
+   "say": "Detectives went through footage from a hundred and fifty CCTV cameras.",
+   "cap": "Detectives went through footage from 150 CCTV cameras.",
+   "pause": 0.22
+  },
+  {
+   "say": "One car stood out. A white Mercedes with a black roof, in Leather Lane.",
+   "cap": "One car stood out. A white Mercedes with a black roof, in Leather Lane.",
+   "pause": 0.22
+  },
+  {
+   "say": "Police ran its plate through the congestion charge records.",
+   "cap": "Police ran its plate through the congestion charge records.",
+   "pause": 0.22
+  },
+  {
+   "say": "It led to the owner. Kenny Collins, seventy four.",
+   "cap": "It led to the owner. Kenny Collins, 74.",
+   "pause": 0.5
+  },
+  {
+   "say": "The judge called using his distinctive car a major mistake.",
+   "cap": "The judge called using his distinctive car a major mistake.",
+   "pause": 0.4
+  },
+  {
+   "say": "Police bugged their cars and taped them talking about the raid. Then came the arrests.",
+   "cap": "Police bugged their cars and taped them talking about the raid. Then came the arrests.",
+   "pause": 0.4
+  },
+  {
+   "say": "Seven years each for Collins, Perkins and Jones.",
+   "cap": "Seven years each for Collins, Perkins and Jones.",
+   "pause": 0.22
+  },
+  {
+   "say": "At sentencing, only about a third of the loot had been recovered.",
+   "cap": "At sentencing, only about a third of the loot had been recovered.",
+   "pause": 0.4
+  },
+  {
+   "say": "They drilled through a vault wall. Then left their car on camera.",
+   "cap": "They drilled through a vault wall. Then left their car on camera.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO DRILLED THE VAULT?",
+     "x": 1350.0,
+     "y": 300,
+     "w": 1800,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECTS: ?",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "NEARLY £14M",
+     "sub": "STOLEN",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 0.7
+    },
+    {
+     "type": "stamp",
+     "text": "AGE 76",
+     "sub": "THE OLDEST",
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "CAUGHT BY A CAR",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 1.6
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 4,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "HATTON GARDEN",
+     "lines": [
+      "safe deposit vault",
+      "London",
+      "April 2015"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1474.0,
+      1880.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1474.0,
+      1880.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "LIFT",
+      "SHAFT +",
+      "DRILL"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 4,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "VAULT  |  TUESDAY",
+     "lines": [
+      "boxes ransacked: 73",
+      "loot: nearly £14M",
+      "cash, gold, jewels"
+     ],
+     "line_font": "hand",
+     "red": [
+      1
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 6,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      1880.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 6,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "CCTV  |  LEATHER LANE",
+     "lines": [
+      "white Mercedes",
+      "black roof",
+      "owner:",
+      "Kenny Collins",
+      "age 74"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 7,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 10,
+     "pin": [
+      1482.0,
+      2501.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1482.0,
+      2501.0
+     ],
+     "at": 7,
+     "delay": 1.2,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "KENNY COLLINS",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 11,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "note",
+   "cam": [
+    1390.0,
+    3288.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "CARS",
+      "BUGGED",
+      "TAPED"
+     ],
+     "w": 540,
+     "x": 1390.0,
+     "y": 3310,
+     "rot": -3,
+     "at": 12,
+     "delay": 0.4,
+     "pin": [
+      1390.0,
+      3155.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 15,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "7 YEARS",
+     "sub": "COLLINS, PERKINS, JONES",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 13,
+     "delay": 0.15
+    },
+    {
+     "type": "stamp",
+     "text": "1/3 FOUND",
+     "sub": "OF THE LOOT",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 14,
+     "delay": 0.25
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2707.0,
+      2120.0,
+      2915.0
+     ],
+     "at": 15,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 005",
+     "at": 16,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 004: HATTON GARDEN",
+  "big": [
+   "CAUGHT BY",
+   "THEIR CAR"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Sentencing remarks, R v Collins and others (HHJ Kinch QC, 9 March 2016): entry by the disused lift shaft; three overlapping holes drilled; 73 safety deposit boxes ransacked; total value just short of £14 million; 'a major mistake of using Collins' distinctive Mercedes which was captured on CCTV in nearby Leather Lane'; car conversations covertly recorded; Collins 74 at the time, Reader 76, Perkins 67, Jones 60; 7 years each for Collins, Jones and Perkins; approximately one third (about £4.5m) recovered",
+   "url": "https://www.judiciary.uk/wp-content/uploads/2016/03/r-v-collinsothers.pdf",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Footage from 150 CCTV cameras; a white E200 Mercedes with a black roof; plate run through the congestion charge database led to Kenny Collins; Collins's and Perkins's cars bugged",
+   "url": "https://www.buzzfeed.com/patricksmith/this-is-how-the-hatton-garden-jewel-thieves-were-caught",
+   "fetched": "2026-12-01"
+  },
+  {
+   "fact": "Easter weekend burglary in April 2015; arrests by the Flying Squad, nine suspects announced 19 May 2015",
+   "url": "https://wikiwand.com/en/articles/Hatton_Garden_safe_deposit_burglary",
+   "fetched": "2026-12-01"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-02T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "Nearly £14 million vanished from a London vault, and the oldest thief was 76.\n\nOver a holiday weekend in April 2015, the Hatton Garden gang climbed down a disused lift shaft, drilled through the vault wall and ransacked 73 safe deposit boxes. Detectives went through footage from 150 CCTV cameras and found one car that stood out: a white Mercedes with a black roof. Its plate led to the owner, Kenny Collins, 74.\n\nPolice bugged the gang's cars and recorded them talking about the raid. Collins, Perkins and Jones got seven years each.\n\nThe last mistake: using his own distinctive car, which the judge called a major mistake.\n\nSources: sentencing remarks (Judiciary of England and Wales), BuzzFeed News, Wikipedia.\n\nWould you have spotted the car?\n\n#thelastmistake #truecrime #heist #hattongarden #casefiles",
+  "youtube_title": "The Car That Caught the Hatton Garden Vault Thieves",
+  "youtube_description": "In April 2015 a gang of older men climbed down a lift shaft, drilled into the Hatton Garden vault and took nearly £14 million. Detectives searched footage from 150 CCTV cameras and spotted a white Mercedes with a black roof, which led to Kenny Collins. The judge called using that distinctive car a major mistake.\n\nSources:\n• Judiciary of England and Wales, \"R v Collins and others: sentencing remarks\" (fetched Dec 1, 2026)\n• BuzzFeed News, \"This Is How The Hatton Garden Jewel Thieves Were Caught\" (fetched Dec 1, 2026)\n• Wikipedia, \"Hatton Garden safe deposit burglary\" (fetched Dec 1, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Heist #Shorts"
+ },
+ "math": [
+  {
+   "expr": "14e6",
+   "expect": "14e6",
+   "note": "'just short of £14 million' (sentencing remarks): said as 'nearly fourteen million'"
+  },
+  {
+   "expr": "76",
+   "expect": "76",
+   "note": "Brian Reader, 76 at the time of the burglary (sentencing remarks)"
+  },
+  {
+   "expr": "max(76, 74, 67, 60)",
+   "expect": "76",
+   "note": "Reader is the oldest of Reader, Collins, Perkins, Jones"
+  },
+  {
+   "expr": "2015",
+   "expect": "2015",
+   "note": "burglary April 2015, arrests May 2015"
+  },
+  {
+   "expr": "73",
+   "expect": "73",
+   "note": "safety deposit boxes ransacked (sentencing remarks)"
+  },
+  {
+   "expr": "150",
+   "expect": "150",
+   "note": "CCTV cameras reviewed (BuzzFeed)"
+  },
+  {
+   "expr": "3",
+   "expect": "3",
+   "note": "three overlapping holes (sentencing remarks)"
+  },
+  {
+   "expr": "74",
+   "expect": "74",
+   "note": "Collins, 74 at the time of the burglary (sentencing remarks)"
+  },
+  {
+   "expr": "7",
+   "expect": "7",
+   "note": "7 years each for Collins, Perkins, Jones (sentencing remarks)"
+  },
+  {
+   "expr": "round(4.5e6 / 14e6, 2)",
+   "expect": "0.32",
+   "note": "about £4.5m recovered of nearly £14m: 'about a third'"
+  }
+ ]
+}
