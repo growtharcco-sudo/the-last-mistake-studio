@@ -1,0 +1,623 @@
+{
+ "id": "007_bitfinex",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 007",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "He stole almost one hundred twenty thousand bitcoin.",
+   "cap": "He stole almost 120,000 bitcoin.",
+   "pause": 0.22
+  },
+  {
+   "say": "Back then, it was worth about seventy one million dollars.",
+   "cap": "Back then, it was worth about $71 million.",
+   "pause": 0.22
+  },
+  {
+   "say": "Six years later, it was worth billions. One file gave it away.",
+   "cap": "Six years later, it was worth billions. One file gave it away.",
+   "pause": 0.4
+  },
+  {
+   "say": "Twenty sixteen. A hacker breaks into the Bitfinex exchange.",
+   "cap": "2016. A hacker breaks into the Bitfinex exchange.",
+   "pause": 0.22
+  },
+  {
+   "say": "Over two thousand unauthorized transfers, all into one wallet.",
+   "cap": "Over 2,000 unauthorized transfers, all into one wallet.",
+   "pause": 0.4
+  },
+  {
+   "say": "Then, prosecutors said, he deleted log files to cover his tracks.",
+   "cap": "Then, prosecutors said, he deleted log files to cover his tracks.",
+   "pause": 0.4
+  },
+  {
+   "say": "For years, most of the coins sat untouched in that wallet.",
+   "cap": "For years, most of the coins sat untouched in that wallet.",
+   "pause": 0.22
+  },
+  {
+   "say": "The rest was laundered: fake identities, darknet markets, even gold coins.",
+   "cap": "The rest was laundered: fake identities, darknet markets, even gold coins.",
+   "pause": 0.4
+  },
+  {
+   "say": "Then agents got a warrant for an online account he controlled.",
+   "cap": "Then agents got a warrant for an online account he controlled.",
+   "pause": 0.22
+  },
+  {
+   "say": "Inside was a file.",
+   "cap": "Inside was a file.",
+   "pause": 0.22
+  },
+  {
+   "say": "The private keys to the stolen wallet.",
+   "cap": "The private keys to the stolen wallet.",
+   "pause": 0.5
+  },
+  {
+   "say": "Ilya Lichtenstein. Arrested with his wife, Heather Morgan.",
+   "cap": "Ilya Lichtenstein. Arrested with his wife, Heather Morgan.",
+   "pause": 0.4
+  },
+  {
+   "say": "February twenty twenty two. Manhattan.",
+   "cap": "February 2022. Manhattan.",
+   "pause": 0.22
+  },
+  {
+   "say": "Over ninety four thousand bitcoin seized, worth three point six billion dollars.",
+   "cap": "Over 94,000 bitcoin seized, worth $3.6 billion.",
+   "pause": 0.4
+  },
+  {
+   "say": "In twenty twenty three, both pleaded guilty. He admitted the hack.",
+   "cap": "In 2023, both pleaded guilty. He admitted the hack.",
+   "pause": 0.22
+  },
+  {
+   "say": "He got five years. She got eighteen months.",
+   "cap": "He got 5 years. She got 18 months.",
+   "pause": 0.4
+  },
+  {
+   "say": "Billions hidden on the blockchain. The keys sat in his own account.",
+   "cap": "Billions hidden on the blockchain. The keys sat in his own account.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO HACKED BITFINEX?",
+     "x": 1350.0,
+     "y": 300,
+     "w": 1800,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: UNKNOWN",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "120,000 BTC",
+     "sub": "STOLEN",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 0.8
+    },
+    {
+     "type": "stamp",
+     "text": "$71M",
+     "sub": "IN 2016",
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.4
+    },
+    {
+     "type": "stamp",
+     "text": "ONE FILE",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 1.6
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "BITFINEX  |  2016",
+     "lines": [
+      "crypto exchange",
+      "hacked: 2016",
+      "2,000+ transfers",
+      "119,754 BTC"
+     ],
+     "line_font": "hand",
+     "red": [
+      3
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1473.0,
+      1843.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1473.0,
+      1843.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "LOGS",
+      "DELETED"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 5,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "LAUNDERING  |  DOJ",
+     "lines": [
+      "fake identities",
+      "darknet markets",
+      "gold coins",
+      "small amounts"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 6,
+     "pin": [
+      1227.0,
+      2523.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1473.0,
+      1843.0
+     ],
+     "b": [
+      1227.0,
+      2523.0
+     ],
+     "at": 6,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "WARRANT  |  HIS ACCOUNT",
+     "lines": [
+      "owner: Ilya L.",
+      "file found:",
+      "PRIVATE KEYS",
+      "to the wallet"
+     ],
+     "line_font": "type",
+     "red": [
+      2,
+      3
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 8,
+     "hidden": [
+      2,
+      3
+     ],
+     "reveal_at": 10,
+     "pin": [
+      1482.0,
+      2538.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1227.0,
+      2523.0
+     ],
+     "b": [
+      1482.0,
+      2538.0
+     ],
+     "at": 8,
+     "delay": 0.4,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "ILYA LICHTENSTEIN",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 11,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 14,
+   "kind": "photo",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "laptop",
+     "w": 600,
+     "label": "FEB 2022",
+     "x": 930,
+     "y": 3360,
+     "rot": 4,
+     "at": 12,
+     "pin": [
+      1198.0,
+      3098.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1482.0,
+      2538.0
+     ],
+     "b": [
+      1198.0,
+      3098.0
+     ],
+     "at": 12,
+     "delay": 0.6,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "SEIZED",
+     "sub": "$3.6 BILLION",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 970,
+     "y": 3330,
+     "at": 13,
+     "delay": 0.8
+    }
+   ]
+  },
+  {
+   "until": 16,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "5 YEARS",
+     "sub": "2024",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 14,
+     "delay": 2.2
+    },
+    {
+     "type": "stamp",
+     "text": "18 MONTHS",
+     "sub": "MORGAN",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 15,
+     "delay": 0.3
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2670.0,
+      2120.0,
+      2878.0
+     ],
+     "at": 16,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 008",
+     "at": 17,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 007: BITFINEX",
+  "big": [
+   "THE KEYS WERE",
+   "IN HIS CLOUD"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Arrests in Manhattan 8 Feb 2022; 119,754 bitcoin stolen in the 2016 Bitfinex hack via more than 2,000 unauthorized transactions into a wallet under Lichtenstein's control; remainder of more than 94,000 bitcoin stayed in that wallet; laundering through fictitious identities and darknet markets; some funds deposited into accounts controlled by Lichtenstein and Morgan; agents accessed files in an online account controlled by Lichtenstein containing the private keys to the wallet; recovered bitcoin valued at over $3.6 billion",
+   "url": "https://www.justice.gov/opa/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Lichtenstein hacked Bitfinex in 2016, authorized more than 2,000 transactions moving 119,754 bitcoin, deleted access credentials and log files; laundering included exchanging funds into gold coins; both pleaded guilty 3 Aug 2023; Lichtenstein sentenced 14 Nov 2024 to five years",
+   "url": "https://www.justice.gov/archives/opa/pr/bitfinex-hacker-sentenced-money-laundering-conspiracy-involving-billions-stolen",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Theft of almost 120,000 bitcoin, worth about $71 million at the time (Deputy AG Lisa Monaco); largest financial seizure in department history; funds moved in small amounts through dozens of accounts",
+   "url": "https://www.npr.org/transcripts/1079220600",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Hack in August 2016; Lichtenstein admitted carrying out the hack (Aug 2023); Morgan sentenced to 18 months (Nov 2024); keys found via a search warrant for his cloud storage",
+   "url": "https://en.wikipedia.org/wiki/2016_Bitfinex_hack",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-04T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "He stole almost 120,000 bitcoin, and one file gave it all back.\n\nIn 2016 a hacker broke into the Bitfinex exchange and moved 119,754 bitcoin into one wallet through more than 2,000 unauthorized transfers. Most of the coins sat untouched for years while the rest was laundered through fake identities, darknet markets and even gold coins. Then federal agents got a warrant for an online account Ilya Lichtenstein controlled, and inside was a file with the private keys to the stolen wallet.\n\nLichtenstein and his wife Heather Morgan were arrested in Manhattan in February 2022, and over 94,000 bitcoin worth $3.6 billion was seized. Both pleaded guilty in 2023; he got 5 years and she got 18 months.\n\nThe last mistake: keeping the keys to the stolen wallet in his own online account.\n\nSources: US Justice Department, NPR, Wikipedia.\n\nWhere would you have hidden the keys?\n\n#thelastmistake #truecrime #bitcoin #hacker #casefiles",
+  "youtube_title": "The File That Gave Back $3.6 Billion in Stolen Bitcoin",
+  "youtube_description": "In 2016 a hacker stole 119,754 bitcoin from the Bitfinex exchange. Years later, federal agents searched an online account controlled by Ilya Lichtenstein and found a file holding the private keys to the stolen wallet, leading to a $3.6 billion seizure. Lichtenstein and Heather Morgan pleaded guilty in 2023.\n\nSources:\n• US Department of Justice, \"Two Arrested for Alleged Conspiracy to Launder $4.5 Billion in Stolen Cryptocurrency\" (fetched Dec 4, 2026)\n• US Department of Justice, \"Bitfinex Hacker Sentenced in Money Laundering Conspiracy Involving Billions in Stolen Cryptocurrency\" (fetched Dec 4, 2026)\n• NPR, Bitfinex arrests report transcript (fetched Dec 4, 2026)\n• Wikipedia, \"2016 Bitfinex hack\" (fetched Dec 4, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Bitcoin #Shorts"
+ },
+ "math": [
+  {
+   "expr": "int(119754 < 120000)",
+   "expect": "1",
+   "note": "119,754 BTC (DOJ) is 'almost 120,000': 1 = true"
+  },
+  {
+   "expr": "71e6",
+   "expect": "71e6",
+   "note": "about $71 million at the time (Lisa Monaco via NPR)"
+  },
+  {
+   "expr": "2022 - 2016",
+   "expect": "6",
+   "note": "hack 2016, seizure 2022: 'six years later'"
+  },
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "hack year (DOJ)"
+  },
+  {
+   "expr": "2000",
+   "expect": "2000",
+   "note": "more than 2,000 unauthorized transactions (DOJ)"
+  },
+  {
+   "expr": "94000",
+   "expect": "94000",
+   "note": "more than 94,000 bitcoin seized from the wallet (DOJ)"
+  },
+  {
+   "expr": "3.6e9",
+   "expect": "3.6e9",
+   "note": "over $3.6 billion at time of seizure (DOJ)"
+  },
+  {
+   "expr": "2022",
+   "expect": "2022",
+   "note": "arrests 8 Feb 2022 (DOJ)"
+  },
+  {
+   "expr": "2023",
+   "expect": "2023",
+   "note": "guilty pleas 3 Aug 2023 (DOJ)"
+  },
+  {
+   "expr": "2024",
+   "expect": "2024",
+   "note": "Lichtenstein sentenced 14 Nov 2024 (DOJ)"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "five years in prison (DOJ)"
+  },
+  {
+   "expr": "18",
+   "expect": "18",
+   "note": "Morgan, 18 months (Wikipedia, citing The Verge)"
+  }
+ ]
+}

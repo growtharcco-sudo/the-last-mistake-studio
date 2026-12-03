@@ -1,0 +1,288 @@
+{
+ "id": "007_bitfinex",
+ "case": "007",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He stole almost one hundred twenty thousand bitcoin.",
+   "cap": "He stole almost 120,000 bitcoin.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO HACKED BITFINEX?",
+    "label": "SUSPECT: UNKNOWN",
+    "stamps": [
+     {
+      "text": "120,000 BTC",
+      "sub": "STOLEN",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.8
+     },
+     {
+      "text": "$71M",
+      "sub": "IN 2016",
+      "at": 1,
+      "delay": 0.4
+     },
+     {
+      "text": "ONE FILE",
+      "at": 2,
+      "delay": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Back then, it was worth about seventy one million dollars.",
+   "cap": "Back then, it was worth about $71 million."
+  },
+  {
+   "say": "Six years later, it was worth billions. One file gave it away."
+  },
+  {
+   "say": "Twenty sixteen. A hacker breaks into the Bitfinex exchange.",
+   "cap": "2016. A hacker breaks into the Bitfinex exchange.",
+   "show": {
+    "kind": "card",
+    "title": "BITFINEX  |  2016",
+    "lines": [
+     "crypto exchange",
+     "hacked: 2016",
+     "2,000+ transfers",
+     "119,754 BTC"
+    ],
+    "red": [
+     3
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Over two thousand unauthorized transfers, all into one wallet.",
+   "cap": "Over 2,000 unauthorized transfers, all into one wallet."
+  },
+  {
+   "say": "Then, prosecutors said, he deleted log files to cover his tracks.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "LOGS",
+     "DELETED"
+    ]
+   }
+  },
+  {
+   "say": "For years, most of the coins sat untouched in that wallet.",
+   "show": {
+    "kind": "card",
+    "title": "LAUNDERING  |  DOJ",
+    "lines": [
+     "fake identities",
+     "darknet markets",
+     "gold coins",
+     "small amounts"
+    ],
+    "red": [
+     2
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "The rest was laundered: fake identities, darknet markets, even gold coins."
+  },
+  {
+   "say": "Then agents got a warrant for an online account he controlled.",
+   "show": {
+    "kind": "card",
+    "title": "WARRANT  |  HIS ACCOUNT",
+    "font": "type",
+    "lines": [
+     "owner: Ilya L.",
+     "file found:",
+     "PRIVATE KEYS",
+     "to the wallet"
+    ],
+    "hidden": [
+     2,
+     3
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.4
+   }
+  },
+  {
+   "say": "Inside was a file."
+  },
+  {
+   "say": "The private keys to the stolen wallet.",
+   "pause": 0.5
+  },
+  {
+   "say": "Ilya Lichtenstein. Arrested with his wife, Heather Morgan.",
+   "show": {
+    "kind": "name",
+    "text": "ILYA LICHTENSTEIN"
+   }
+  },
+  {
+   "say": "February twenty twenty two. Manhattan.",
+   "cap": "February 2022. Manhattan.",
+   "show": {
+    "kind": "photo",
+    "illo": "laptop",
+    "label": "FEB 2022",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "SEIZED",
+     "sub": "$3.6 BILLION",
+     "at": 1,
+     "delay": 0.8
+    }
+   }
+  },
+  {
+   "say": "Over ninety four thousand bitcoin seized, worth three point six billion dollars.",
+   "cap": "Over 94,000 bitcoin seized, worth $3.6 billion."
+  },
+  {
+   "say": "In twenty twenty three, both pleaded guilty. He admitted the hack.",
+   "cap": "In 2023, both pleaded guilty. He admitted the hack.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "5 YEARS",
+      "sub": "2024",
+      "color": "ink",
+      "at": 0,
+      "delay": 2.2
+     },
+     {
+      "text": "18 MONTHS",
+      "sub": "MORGAN",
+      "at": 1,
+      "delay": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "say": "He got five years. She got eighteen months.",
+   "cap": "He got 5 years. She got 18 months."
+  },
+  {
+   "say": "Billions hidden on the blockchain. The keys sat in his own account.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 008"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 007: BITFINEX",
+  "big": [
+   "THE KEYS WERE",
+   "IN HIS CLOUD"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Arrests in Manhattan 8 Feb 2022; 119,754 bitcoin stolen in the 2016 Bitfinex hack via more than 2,000 unauthorized transactions into a wallet under Lichtenstein's control; remainder of more than 94,000 bitcoin stayed in that wallet; laundering through fictitious identities and darknet markets; some funds deposited into accounts controlled by Lichtenstein and Morgan; agents accessed files in an online account controlled by Lichtenstein containing the private keys to the wallet; recovered bitcoin valued at over $3.6 billion",
+   "url": "https://www.justice.gov/opa/pr/two-arrested-alleged-conspiracy-launder-45-billion-stolen-cryptocurrency",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Lichtenstein hacked Bitfinex in 2016, authorized more than 2,000 transactions moving 119,754 bitcoin, deleted access credentials and log files; laundering included exchanging funds into gold coins; both pleaded guilty 3 Aug 2023; Lichtenstein sentenced 14 Nov 2024 to five years",
+   "url": "https://www.justice.gov/archives/opa/pr/bitfinex-hacker-sentenced-money-laundering-conspiracy-involving-billions-stolen",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Theft of almost 120,000 bitcoin, worth about $71 million at the time (Deputy AG Lisa Monaco); largest financial seizure in department history; funds moved in small amounts through dozens of accounts",
+   "url": "https://www.npr.org/transcripts/1079220600",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Hack in August 2016; Lichtenstein admitted carrying out the hack (Aug 2023); Morgan sentenced to 18 months (Nov 2024); keys found via a search warrant for his cloud storage",
+   "url": "https://en.wikipedia.org/wiki/2016_Bitfinex_hack",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "int(119754 < 120000)",
+   "expect": "1",
+   "note": "119,754 BTC (DOJ) is 'almost 120,000': 1 = true"
+  },
+  {
+   "expr": "71e6",
+   "expect": "71e6",
+   "note": "about $71 million at the time (Lisa Monaco via NPR)"
+  },
+  {
+   "expr": "2022 - 2016",
+   "expect": "6",
+   "note": "hack 2016, seizure 2022: 'six years later'"
+  },
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "hack year (DOJ)"
+  },
+  {
+   "expr": "2000",
+   "expect": "2000",
+   "note": "more than 2,000 unauthorized transactions (DOJ)"
+  },
+  {
+   "expr": "94000",
+   "expect": "94000",
+   "note": "more than 94,000 bitcoin seized from the wallet (DOJ)"
+  },
+  {
+   "expr": "3.6e9",
+   "expect": "3.6e9",
+   "note": "over $3.6 billion at time of seizure (DOJ)"
+  },
+  {
+   "expr": "2022",
+   "expect": "2022",
+   "note": "arrests 8 Feb 2022 (DOJ)"
+  },
+  {
+   "expr": "2023",
+   "expect": "2023",
+   "note": "guilty pleas 3 Aug 2023 (DOJ)"
+  },
+  {
+   "expr": "2024",
+   "expect": "2024",
+   "note": "Lichtenstein sentenced 14 Nov 2024 (DOJ)"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "five years in prison (DOJ)"
+  },
+  {
+   "expr": "18",
+   "expect": "18",
+   "note": "Morgan, 18 months (Wikipedia, citing The Verge)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-04T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "He stole almost 120,000 bitcoin, and one file gave it all back.\n\nIn 2016 a hacker broke into the Bitfinex exchange and moved 119,754 bitcoin into one wallet through more than 2,000 unauthorized transfers. Most of the coins sat untouched for years while the rest was laundered through fake identities, darknet markets and even gold coins. Then federal agents got a warrant for an online account Ilya Lichtenstein controlled, and inside was a file with the private keys to the stolen wallet.\n\nLichtenstein and his wife Heather Morgan were arrested in Manhattan in February 2022, and over 94,000 bitcoin worth $3.6 billion was seized. Both pleaded guilty in 2023; he got 5 years and she got 18 months.\n\nThe last mistake: keeping the keys to the stolen wallet in his own online account.\n\nSources: US Justice Department, NPR, Wikipedia.\n\nWhere would you have hidden the keys?\n\n#thelastmistake #truecrime #bitcoin #hacker #casefiles",
+  "youtube_title": "The File That Gave Back $3.6 Billion in Stolen Bitcoin",
+  "youtube_description": "In 2016 a hacker stole 119,754 bitcoin from the Bitfinex exchange. Years later, federal agents searched an online account controlled by Ilya Lichtenstein and found a file holding the private keys to the stolen wallet, leading to a $3.6 billion seizure. Lichtenstein and Heather Morgan pleaded guilty in 2023.\n\nSources:\n• US Department of Justice, \"Two Arrested for Alleged Conspiracy to Launder $4.5 Billion in Stolen Cryptocurrency\" (fetched Dec 4, 2026)\n• US Department of Justice, \"Bitfinex Hacker Sentenced in Money Laundering Conspiracy Involving Billions in Stolen Cryptocurrency\" (fetched Dec 4, 2026)\n• NPR, Bitfinex arrests report transcript (fetched Dec 4, 2026)\n• Wikipedia, \"2016 Bitfinex hack\" (fetched Dec 4, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Bitcoin #Shorts"
+ }
+}
