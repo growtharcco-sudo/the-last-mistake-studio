@@ -14,3 +14,4 @@ Mark a line `[used <id>]` when it becomes a Reel. Prefer non-violent cases (heis
 - Victor Lustig: "sold" the Eiffel Tower; caught later over counterfeit money.
 - The Bling Ring: posted the stolen goods and hangouts on social media.
 - Albert Gonzalez (TJX card theft): an informant link to his online alias.
+- [used 008] Maxi Sopo: fugitive in Cancun; his public Facebook friends list included a former Justice Department official.

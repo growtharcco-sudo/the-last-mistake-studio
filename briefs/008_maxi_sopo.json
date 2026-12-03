@@ -1,0 +1,249 @@
+{
+ "id": "008_maxi_sopo",
+ "case": "008",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He fled to Mexico, and the Secret Service lost him.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHERE DID HE GO?",
+    "label": "FUGITIVE: UNKNOWN",
+    "stamps": [
+     {
+      "text": "FUGITIVE",
+      "sub": "BANK FRAUD",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.6
+     },
+     {
+      "text": "NO TRACE",
+      "sub": "ONLINE",
+      "at": 1,
+      "delay": 0.4
+     },
+     {
+      "text": "ONE FRIEND",
+      "at": 2,
+      "delay": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "They searched Facebook and MySpace. Nothing."
+  },
+  {
+   "say": "Then one Facebook friend gave him away."
+  },
+  {
+   "say": "Seattle. A fake pay stub car loan scheme prosecutors called Lies for Loans.",
+   "cap": "Seattle. A fake pay stub car loan scheme prosecutors called \"Lies for Loans.\"",
+   "show": {
+    "kind": "card",
+    "title": "LIES FOR LOANS",
+    "lines": [
+     "Seattle area",
+     "car loans",
+     "fake pay stubs",
+     "$200,000+"
+    ],
+    "red": [
+     3
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Lenders lost over two hundred thousand dollars.",
+   "cap": "Lenders lost over $200,000."
+  },
+  {
+   "say": "Learning of the federal investigation, he drove a rented car to Mexico.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "FLED TO",
+     "MEXICO",
+     "2009"
+    ]
+   }
+  },
+  {
+   "say": "In Cancun, his Facebook updates said he was living in paradise.",
+   "cap": "In Cancun, his Facebook updates said he was \"living in paradise.\"",
+   "show": {
+    "kind": "card",
+    "title": "FACEBOOK  |  STATUS",
+    "font": "type",
+    "lines": [
+     "\"living in",
+     "paradise\"",
+     "\"loving it\"",
+     "PARTEEEEEEE"
+    ],
+    "red": [
+     3
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "Life is very simple, really, one post said.",
+   "cap": "\"LIFE IS VERY SIMPLE REALLY!!!!\" one post said."
+  },
+  {
+   "say": "His profile was private. But his friends list was not.",
+   "show": {
+    "kind": "card",
+    "title": "FRIENDS LIST",
+    "font": "type",
+    "lines": [
+     "profile: PRIVATE",
+     "friends: PUBLIC",
+     "one friend:",
+     "ex-Justice Dept",
+     "official"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.4
+   }
+  },
+  {
+   "say": "A prosecutor scrolled through it, and one friend stood out."
+  },
+  {
+   "say": "A former Justice Department official.",
+   "pause": 0.5
+  },
+  {
+   "say": "Maxi Sopo. They had met in Cancun nightclubs.",
+   "show": {
+    "kind": "name",
+    "text": "MAXI SOPO"
+   }
+  },
+  {
+   "say": "The official, who had no idea he was a fugitive, told the prosecutor where he lived."
+  },
+  {
+   "say": "Mexican authorities arrested him in twenty oh nine.",
+   "cap": "Mexican authorities arrested him in 2009.",
+   "show": {
+    "kind": "photo",
+    "illo": "hooded",
+    "label": "CANCUN 2009",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "ARRESTED",
+     "sub": "MEXICO",
+     "at": 0,
+     "delay": 1.2
+    }
+   }
+  },
+  {
+   "say": "Extradited to Seattle, he pleaded guilty to bank fraud.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "GUILTY",
+      "sub": "2010",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.6
+     },
+     {
+      "text": "33 MONTHS",
+      "sub": "PRISON",
+      "at": 1,
+      "delay": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "say": "He got thirty three months in prison.",
+   "cap": "He got 33 months in prison."
+  },
+  {
+   "say": "He hid from the Justice Department. Then friended someone who used to work there.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 009"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 008: MAXI SOPO",
+  "big": [
+   "UNDONE BY",
+   "ONE FRIEND"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Maxi Sopo, 26, of Cameroon; Lies for Loans scheme with fake pay stubs, credit unions defrauded of some $200,000; fled to Mexico on learning of the federal investigation; taken into custody in Cancun in fall 2009 after agents tracked him through his Facebook account; extradited April 2010; pleaded guilty 13 May 2010 to four counts of bank fraud",
+   "url": "https://www.justice.gov/archive/usao/waw/press/2010/may/sopo.html",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Sentenced 9 Aug 2010 to 33 months in prison and $147,249 restitution; over $200,000 in fraudulent loans; Facebook postings led investigators to him",
+   "url": "https://www.justice.gov/archive/usao/waw/press/2010/aug/sopo.html",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Investigators first found no trace on Facebook or MySpace; Secret Service agent found his profile; profile private but friends list public; AUSA Michael Scoville found a former Justice Department official among his friends, who had met Sopo in Cancun nightclubs, did not know he was a fugitive, learned where he lived and passed it to Scoville; status updates 'LIFE IS VERY SIMPLE REALLY!!!!', 'PARTEEEEEEE', 'living in paradise', 'loving it'",
+   "url": "https://www.cbsnews.com/news/partying-fugitive-maxi-sopo-caught-after-friending-fed-on-facebook",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Drove a rented car to Mexico in late February 2009 after learning federal agents were investigating; arrested by Mexican authorities in September 2009; Seattle-area banks and credit unions",
+   "url": "https://www.irishtimes.com/news/fugitive-undone-by-facebook-1.847710",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "200000",
+   "expect": "200000",
+   "note": "over $200,000 in fraudulent loans (DOJ, CBS)"
+  },
+  {
+   "expr": "2009",
+   "expect": "2009",
+   "note": "fled Feb 2009, arrested Sept 2009 (Irish Times, AP, Oct 14 2009)"
+  },
+  {
+   "expr": "2010",
+   "expect": "2010",
+   "note": "guilty plea 13 May 2010 (DOJ)"
+  },
+  {
+   "expr": "33",
+   "expect": "33",
+   "note": "33 months in prison, sentenced 9 Aug 2010 (DOJ)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-04T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He fled to Mexico and the Secret Service lost him. Then one Facebook friend gave him away.\n\nMaxi Sopo was charged in a Seattle scheme prosecutors called \"Lies for Loans\": car loans backed by fake pay stubs that cost banks and credit unions over $200,000. He drove a rented car to Mexico and posted from Cancun that he was \"living in paradise\". His profile was private, but his friends list was public, and one friend was a former Justice Department official who found out where he lived and told the prosecutor.\n\nHe was arrested in Mexico in 2009, extradited, pleaded guilty to bank fraud in 2010 and got 33 months in prison.\n\nThe last mistake: a public friends list with a former Justice Department official on it.\n\nSources: US Attorney's Office, Western District of Washington; CBS News and AP.\n\nIs your friends list public right now?\n\n#thelastmistake #truecrime #fugitive #facebook #casefiles",
+  "youtube_title": "The Fugitive Who Friended a Former Justice Department Official",
+  "youtube_description": "Maxi Sopo fled Seattle for Cancun while investigators looked into a bank fraud scheme prosecutors called Lies for Loans. His Facebook profile was private, but his friends list was not, and one friend was a former Justice Department official who told prosecutors where he lived. He pleaded guilty to bank fraud and was sentenced to 33 months.\n\nSources:\n• US Attorney's Office, Western District of Washington, plea press release, May 2010 (fetched Dec 4, 2026)\n• US Attorney's Office, Western District of Washington, sentencing press release, Aug 2010 (fetched Dec 4, 2026)\n• CBS News, \"Partying Fugitive Maxi Sopo Caught After Friending Fed on Facebook\" (fetched Dec 4, 2026)\n• The Irish Times (AP), \"Fugitive undone by Facebook\" (fetched Dec 4, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Fugitive #Shorts"
+ }
+}
