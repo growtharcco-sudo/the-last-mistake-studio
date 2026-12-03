@@ -10,8 +10,10 @@ Mark a line `[used <id>]` when it becomes a Reel. Prefer non-violent cases (heis
 - [used 004] Hatton Garden heist (2015): the "Diamond Wheezers". A distinctive white Mercedes caught on CCTV and traced.
 - [used 007] Bitfinex hack: Ilya Lichtenstein and Heather Morgan. Stolen coins traced to accounts in their own names.
 - [used 006] Hushpuppi (Ramon Abbas): an Instagram life of luxury that let investigators match accounts and places.
-- Kevin Mitnick: tracked through his mobile phone signal after hacking a security researcher.
+- [used 010] Kevin Mitnick: tracked through his mobile phone signal after hacking a security researcher.
 - Victor Lustig: "sold" the Eiffel Tower; caught later over counterfeit money.
 - The Bling Ring: posted the stolen goods and hangouts on social media.
 - Albert Gonzalez (TJX card theft): an informant link to his online alias.
 - [used 008] Maxi Sopo: fugitive in Cancun; his public Facebook friends list included a former Justice Department official.
+- [used 009] Wolfgang Beltracchi: art forger; titanium white from a ready-made tube in a "1914" Campendonk.
+- [used 010] Kevin Mitnick: hacked security expert Tsutomu Shimomura's home computer, who then helped trace his cell phone to Raleigh.

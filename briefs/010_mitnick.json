@@ -1,0 +1,261 @@
+{
+ "id": "010_mitnick",
+ "case": "010",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He was a hacker on the run from the FBI, hiding behind cloned phones.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHERE IS HE?",
+    "label": "FUGITIVE: HACKER",
+    "stamps": [
+     {
+      "text": "ON THE RUN",
+      "sub": "SINCE 1992",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.8
+     },
+     {
+      "text": "NO LOCATION",
+      "sub": "CLONED PHONES",
+      "at": 1,
+      "delay": 0.4
+     },
+     {
+      "text": "WRONG TARGET",
+      "at": 2,
+      "delay": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "For two and a half years, nobody could pin him down.",
+   "cap": "For 2.5 years, nobody could pin him down."
+  },
+  {
+   "say": "Then, the New York Times reported, he hacked the wrong man."
+  },
+  {
+   "say": "November nineteen ninety two. A convicted hacker drops out of sight.",
+   "cap": "November 1992. A convicted hacker drops out of sight.",
+   "show": {
+    "kind": "card",
+    "title": "FUGITIVE  |  1992",
+    "lines": [
+     "convicted hacker",
+     "broke release terms",
+     "vanished: Nov 1992"
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "He is wanted for breaking the terms of his release."
+  },
+  {
+   "say": "He uses cloned cell phones to hide where he is.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "CLONED",
+     "PHONES"
+    ]
+   }
+  },
+  {
+   "say": "Christmas Day, nineteen ninety four.",
+   "cap": "Christmas Day, 1994.",
+   "show": {
+    "kind": "card",
+    "title": "HACK  |  DEC 25 1994",
+    "font": "type",
+    "lines": [
+     "target: home PC",
+     "owner:",
+     "SECURITY EXPERT",
+     "T. Shimomura"
+    ],
+    "hidden": [
+     2,
+     3
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.4
+   }
+  },
+  {
+   "say": "He breaks into a home computer, the Times reported."
+  },
+  {
+   "say": "It belongs to a computer security expert. Tsutomu Shimomoora.",
+   "cap": "It belongs to a computer security expert. Tsutomu Shimomura.",
+   "pause": 0.5
+  },
+  {
+   "say": "Shimomura joins the hunt.",
+   "cap": "Shimomura joins the hunt.",
+   "show": {
+    "kind": "card",
+    "title": "TRACE  |  FEB 1995",
+    "lines": [
+     "modem link",
+     "via cell phone",
+     "near Raleigh, NC"
+    ],
+    "red": [
+     2
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "He finds the hacker connecting through a cell phone near Raleigh, North Carolina."
+  },
+  {
+   "say": "Then he flies there and helps scan cell frequencies to home in."
+  },
+  {
+   "say": "The hacker: Kevin Mitnick.",
+   "show": {
+    "kind": "name",
+    "text": "KEVIN MITNICK"
+   }
+  },
+  {
+   "say": "February fifteenth, nineteen ninety five. FBI agents arrest him in his Raleigh apartment.",
+   "cap": "February 15, 1995. FBI agents arrest him in his Raleigh apartment.",
+   "show": {
+    "kind": "photo",
+    "illo": "hooded",
+    "label": "RALEIGH 1995",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "ARRESTED",
+     "sub": "FBI",
+     "at": 0,
+     "delay": 2.4
+    }
+   }
+  },
+  {
+   "say": "In nineteen ninety nine, he pleaded guilty to wire and computer fraud.",
+   "cap": "In 1999, he pleaded guilty to wire and computer fraud.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "GUILTY",
+      "sub": "1999",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.6
+     },
+     {
+      "text": "46 MONTHS",
+      "sub": "PRISON",
+      "at": 1,
+      "delay": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "say": "He got forty six months in federal prison.",
+   "cap": "He got 46 months in federal prison."
+  },
+  {
+   "say": "He hid from the FBI for years. Then he hacked a man who could hunt him down.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 011"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 010: KEVIN MITNICK",
+  "big": [
+   "HE HACKED",
+   "THE WRONG MAN"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "On the run since November 1992; on Christmas Day he broke into the home computer of security expert Tsutomu Shimomura of the San Diego Supercomputer Center; Shimomura determined he was operating through a modem connected to a cellular phone near Raleigh, N.C., flew to Raleigh and helped technicians and investigators use cellular frequency scanners to home in; arrested in his Raleigh apartment (John Markoff, New York Times, reprinted)",
+   "url": "https://www.spokesman.com/stories/1995/feb/17/fbi-captures-notorious-computer-hacker/",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "FBI agents and the Raleigh-Durham Fugitive Task Force arrested Kevin Mitnick at his Raleigh apartment on 15 Feb 1995 after a two-week electronic manhunt; he had violated probation",
+   "url": "https://www.justice.gov/opa/pr/Pre_96/February95/89.txt.html",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Fugitive for two and a half years; used cloned cellular phones to hide his location; pleaded guilty in 1999 to wire fraud, computer fraud and illegally intercepting a wire communication; sentenced to 46 months in federal prison",
+   "url": "https://en.wikipedia.org/wiki/Kevin_Mitnick",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Shimomura assisted with tracking down Kevin Mitnick in 1995",
+   "url": "https://en.wikipedia.org/wiki/Tsutomu_Shimomura",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2.5",
+   "expect": "2.5",
+   "note": "fugitive for two and a half years (Wikipedia)"
+  },
+  {
+   "expr": "1992",
+   "expect": "1992",
+   "note": "dropped out of sight November 1992 (NYT via Spokesman-Review)"
+  },
+  {
+   "expr": "1994",
+   "expect": "1994",
+   "note": "Christmas Day 1994 break-in (NYT via Spokesman-Review)"
+  },
+  {
+   "expr": "1995",
+   "expect": "1995",
+   "note": "arrest 15 Feb 1995 (DOJ)"
+  },
+  {
+   "expr": "15",
+   "expect": "15",
+   "note": "February 15 (DOJ)"
+  },
+  {
+   "expr": "1999",
+   "expect": "1999",
+   "note": "guilty plea 1999 (Wikipedia)"
+  },
+  {
+   "expr": "46",
+   "expect": "46",
+   "note": "46 months in federal prison (Wikipedia)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-05T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He was a hacker on the run from the FBI, hiding behind cloned phones. Then he hacked the wrong man.\n\nKevin Mitnick dropped out of sight in November 1992. On Christmas Day 1994, the New York Times reported, he broke into the home computer of security expert Tsutomu Shimomura. Shimomura joined the hunt, traced the hacker to a cell phone near Raleigh, North Carolina, and helped scan cell frequencies to home in.\n\nFBI agents arrested Mitnick in his Raleigh apartment on February 15, 1995. In 1999 he pleaded guilty to wire and computer fraud and got 46 months in federal prison.\n\nThe last mistake: hacking a security expert who could hunt him down.\n\nSources: US Justice Department, The New York Times (via The Spokesman-Review), Wikipedia.\n\nWho would you least want to make an enemy of online?\n\n#thelastmistake #truecrime #hacker #cybersecurity #casefiles",
+  "youtube_title": "The Hacker Who Broke Into the Wrong Computer",
+  "youtube_description": "Kevin Mitnick spent two and a half years on the run, hiding behind cloned cell phones. On Christmas Day 1994, the New York Times reported, he broke into the home computer of security expert Tsutomu Shimomura, who helped trace him to Raleigh, North Carolina, where the FBI arrested him in February 1995.\n\nSources:\n• US Department of Justice, Mitnick arrest press release, Feb 15, 1995 (fetched Dec 4, 2026)\n• The Spokesman-Review, \"FBI captures notorious computer hacker\" (John Markoff, The New York Times) (fetched Dec 4, 2026)\n• Wikipedia, \"Kevin Mitnick\" (fetched Dec 4, 2026)\n• Wikipedia, \"Tsutomu Shimomura\" (fetched Dec 4, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Hacker #Shorts"
+ }
+}

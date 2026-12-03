@@ -1,0 +1,603 @@
+{
+ "id": "009_beltracchi",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 009",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "A painting sold for almost three million euros. It was a fake.",
+   "cap": "A painting sold for almost three million euros. It was a fake.",
+   "pause": 0.22
+  },
+  {
+   "say": "The forger had fooled experts and auction houses for years.",
+   "cap": "The forger had fooled experts and auction houses for years.",
+   "pause": 0.22
+  },
+  {
+   "say": "Then one tube of paint gave him away.",
+   "cap": "Then one tube of paint gave him away.",
+   "pause": 0.4
+  },
+  {
+   "say": "Twenty oh six. A Cologne auction house sells Red Picture with Horses.",
+   "cap": "2006. A Cologne auction house sells \"Red Picture with Horses.\"",
+   "pause": 0.22
+  },
+  {
+   "say": "Said to be a nineteen fourteen painting by Heinrich Campendonk.",
+   "cap": "Said to be a 1914 painting by Heinrich Campendonk.",
+   "pause": 0.22
+  },
+  {
+   "say": "The price: two point eight eight million euros.",
+   "cap": "The price: €2.88 million.",
+   "pause": 0.4
+  },
+  {
+   "say": "Its story: it came from a grandfather's old art collection.",
+   "cap": "Its story: it came from a grandfather's old art collection.",
+   "pause": 0.4
+  },
+  {
+   "say": "In old photos of it, the woman was his wife, dressed as her own grandmother.",
+   "cap": "In old photos of it, the woman was his wife, dressed as her own grandmother.",
+   "pause": 0.4
+  },
+  {
+   "say": "In twenty oh eight, scientists analyzed the paint.",
+   "cap": "In 2008, scientists analyzed the paint.",
+   "pause": 0.22
+  },
+  {
+   "say": "They found a pigment that did not fit nineteen fourteen.",
+   "cap": "They found a pigment that did not fit 1914.",
+   "pause": 0.22
+  },
+  {
+   "say": "Titanium white. Not yet available back then.",
+   "cap": "Titanium white. Not yet available back then.",
+   "pause": 0.5
+  },
+  {
+   "say": "For once, he said, he had used a ready made tube instead of mixing his own.",
+   "cap": "For once, he said, he had used a ready made tube instead of mixing his own.",
+   "pause": 0.22
+  },
+  {
+   "say": "The forger: Wolfgang Beltracky.",
+   "cap": "The forger: Wolfgang Beltracchi.",
+   "pause": 0.4
+  },
+  {
+   "say": "August twenty ten. He and his wife Helene are arrested.",
+   "cap": "August 2010. He and his wife Helene are arrested.",
+   "pause": 0.4
+  },
+  {
+   "say": "In twenty eleven, he admitted forging fourteen paintings. He got six years.",
+   "cap": "In 2011, he admitted forging 14 paintings. He got 6 years.",
+   "pause": 0.22
+  },
+  {
+   "say": "Helene got four.",
+   "cap": "Helene got four.",
+   "pause": 0.4
+  },
+  {
+   "say": "He copied the masters perfectly. Except for one modern tube of white.",
+   "cap": "He copied the masters perfectly. Except for one modern tube of white.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO PAINTED THIS?",
+     "x": 1350.0,
+     "y": 300,
+     "w": 1800,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: UNKNOWN",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "€2.88M",
+     "sub": "SOLD 2006",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 0.8
+    },
+    {
+     "type": "stamp",
+     "text": "FAKE",
+     "sub": "\"1914\"",
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 0,
+     "delay": 2.8
+    },
+    {
+     "type": "stamp",
+     "text": "ONE TUBE",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 1.0
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "AUCTION  |  2006",
+     "lines": [
+      "Campendonk",
+      "Red Picture",
+      "with Horses",
+      "dated: 1914",
+      "€2.88 million"
+     ],
+     "line_font": "hand",
+     "red": [
+      4
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1471.0,
+      1806.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1471.0,
+      1806.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "PROVENANCE",
+     "lines": [
+      "Jägers collection",
+      "old gallery labels",
+      "family photos"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 6,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1471.0,
+      1806.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 6,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "WIFE AS",
+      "GRANDMA"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 7,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "LAB REPORT  |  2008",
+     "lines": [
+      "sample: paint",
+      "pigment found:",
+      "TITANIUM WHITE",
+      "not in use 1914"
+     ],
+     "line_font": "type",
+     "red": [
+      2,
+      3
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 8,
+     "hidden": [
+      2,
+      3
+     ],
+     "reveal_at": 10,
+     "pin": [
+      1482.0,
+      2538.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1482.0,
+      2538.0
+     ],
+     "at": 8,
+     "delay": 0.4,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "WOLFGANG BELTRACCHI",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 11,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 14,
+   "kind": "photo",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 600,
+     "label": "AUG 2010",
+     "x": 930,
+     "y": 3360,
+     "rot": 4,
+     "at": 13,
+     "pin": [
+      1205.0,
+      3005.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1482.0,
+      2538.0
+     ],
+     "b": [
+      1205.0,
+      3005.0
+     ],
+     "at": 13,
+     "delay": 0.6,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "ARRESTED",
+     "sub": "GERMANY",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 970,
+     "y": 3330,
+     "at": 13,
+     "delay": 1.4
+    }
+   ]
+  },
+  {
+   "until": 16,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "14 FAKES",
+     "sub": "ADMITTED",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 14,
+     "delay": 2.0
+    },
+    {
+     "type": "stamp",
+     "text": "6 YEARS",
+     "sub": "2011",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 14,
+     "delay": 3.4
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2670.0,
+      2120.0,
+      2878.0
+     ],
+     "at": 16,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 010",
+     "at": 17,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 009: THE FORGER",
+  "big": [
+   "CAUGHT BY",
+   "ONE TUBE OF PAINT"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Red Picture with Horses, purportedly a 1914 Campendonk, sold in November 2006 via Lempertz (Cologne) to Trasteco for €2.88 million; fictional Werner Jägers collection with fake Flechtheim labels; old photos showed Helene Beltracchi dressed up as her own grandmother; 2008 analysis found titanium white, not yet available in 1914; he said he had not mixed his own paint that time, using a ready-made tube; arrested 27 Aug 2010 with Helene; on 27 Oct 2011 he got six years and Helene four; admitted forging 14 paintings",
+   "url": "https://en.wikipedia.org/wiki/Wolfgang_Beltracchi",
+   "fetched": "2026-12-04"
+  },
+  {
+   "fact": "Titanium white slipped into his fakes by accident and was not in use when the Campendonk was purportedly painted (Nicholas Eastaugh's analysis)",
+   "url": "https://www.theartnewspaper.com/archive/how-the-detection-of-titanium-white-gave-away-beltracchi",
+   "fetched": "2026-12-04"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-05T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "A painting sold for almost three million euros. It was a fake.\n\nIn 2006 a Cologne auction house sold \"Red Picture with Horses\", said to be a 1914 Heinrich Campendonk, for €2.88 million. Its story came with a grandfather's old collection and old photos, in which the forger's wife was dressed as her own grandmother. Then a 2008 paint analysis found titanium white, a pigment not yet available in 1914.\n\nWolfgang Beltracchi and his wife Helene were arrested in 2010. In 2011 he admitted forging 14 paintings and got six years; she got four.\n\nThe last mistake: one ready-made tube of white paint instead of mixing his own.\n\nSources: Wikipedia, The Art Newspaper.\n\nWould you buy a painting without a lab test now?\n\n#thelastmistake #truecrime #artforgery #artcrime #casefiles",
+  "youtube_title": "The Tube of Paint That Exposed a Master Forger",
+  "youtube_description": "\"Red Picture with Horses\", sold as a 1914 Heinrich Campendonk, fetched €2.88 million in 2006. A paint analysis found titanium white, a pigment not yet available in 1914, and the trail led to forger Wolfgang Beltracchi, who admitted forging 14 paintings and was sentenced to six years in 2011.\n\nSources:\n• Wikipedia, \"Wolfgang Beltracchi\" (fetched Dec 4, 2026)\n• The Art Newspaper, \"How the detection of titanium white gave away Beltracchi\" (fetched Dec 4, 2026)\n\nThe Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #ArtForgery #Shorts"
+ },
+ "math": [
+  {
+   "expr": "int(2.88e6 < 3e6)",
+   "expect": "1",
+   "note": "€2.88 million is 'almost three million': 1 = true (Wikipedia)"
+  },
+  {
+   "expr": "2.88e6",
+   "expect": "2.88e6",
+   "note": "sale price €2.88 million (Wikipedia)"
+  },
+  {
+   "expr": "2006",
+   "expect": "2006",
+   "note": "auction Nov 2006 (Wikipedia)"
+  },
+  {
+   "expr": "1914",
+   "expect": "1914",
+   "note": "purported date of the Campendonk (Wikipedia)"
+  },
+  {
+   "expr": "2008",
+   "expect": "2008",
+   "note": "scientific analysis found titanium white (Wikipedia)"
+  },
+  {
+   "expr": "2010",
+   "expect": "2010",
+   "note": "arrested 27 Aug 2010 (Wikipedia)"
+  },
+  {
+   "expr": "2011",
+   "expect": "2011",
+   "note": "verdict 27 Oct 2011 (Wikipedia)"
+  },
+  {
+   "expr": "14",
+   "expect": "14",
+   "note": "admitted forging 14 paintings (Wikipedia)"
+  },
+  {
+   "expr": "6",
+   "expect": "6",
+   "note": "six years for Wolfgang (Wikipedia)"
+  },
+  {
+   "expr": "4",
+   "expect": "4",
+   "note": "four years for Helene (Wikipedia)"
+  }
+ ]
+}
