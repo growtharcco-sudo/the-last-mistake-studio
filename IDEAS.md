@@ -3,6 +3,21 @@
 Solved cases with one clear "last mistake". VERIFY every fact from sources fetched on the day before using one.
 Mark a line `[used <id>]` when it becomes a Reel. Prefer non-violent cases (heists, cons, hackers, fugitives).
 
+## FAMOUS CASES FIRST (pick these before the list below)
+Big names people already know get more clicks. Same rules: one specific, verifiable last mistake, no gore,
+violence is told, never shown, and never glamorise drugs or crime (no money-pile "lifestyle" framing, no drug use
+on screen). For cartel cases keep the focus on the hunt and the mistake; say "reported" where it isn't court-proven.
+
+- Pablo Escobar (1993): stayed on the phone too long with his son; police triangulated the call to a Medellin house.
+- Joaquin "El Chapo" Guzman (2016): contact with actors and producers about a film of his life helped track him.
+- Al Capone (1931): never charged for the violence; convicted of tax evasion from his own spending records.
+- Frank Abagnale ("Catch Me If You Can"): a former girlfriend tipped off police. Check carefully: much of his story is disputed.
+- Bernie Madoff (2008): told his sons the business was "one big lie", and they reported him.
+- Whitey Bulger (2011): FBI ads aimed at his girlfriend's habits; a neighbour recognised her.
+- Ted Kaczynski (Unabomber, 1996): his manifesto was published, and his brother recognised the writing style.
+- John McAfee / Vice photo (2012): a magazine photo's metadata revealed his location in Guatemala.
+- D. B. Cooper: UNSOLVED, do not use.
+
 - [used 001] Silk Road: Ross Ulbricht. An early "altoid" forum post with his real Gmail address.
 - [used 003] AlphaBay: Alexandre Cazes. His personal Hotmail address appeared in the site's welcome/password-reset emails.
 - [used 005] LulzSec: Hector Monsegur ("Sabu"). Logged into chat once without hiding his IP address.
