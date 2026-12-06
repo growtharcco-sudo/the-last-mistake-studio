@@ -8,7 +8,7 @@ Big names people already know get more clicks. Same rules: one specific, verifia
 violence is told, never shown, and never glamorise drugs or crime (no money-pile "lifestyle" framing, no drug use
 on screen). For cartel cases keep the focus on the hunt and the mistake; say "reported" where it isn't court-proven.
 
-- Pablo Escobar (1993): stayed on the phone too long with his son; police triangulated the call to a Medellin house.
+- [used 011] Pablo Escobar (1993): stayed on the phone too long with his son; police triangulated the call to a Medellin house.
   HOOK for this Reel (James asked for it): his son Sebastian Marroquin (born Juan Pablo Escobar) said in a 2009 Don Juan
   magazine interview that, hiding in the mountains near Medellin, Pablo burned about $2 million in cash to keep his
   hypothermic daughter Manuela warm. Use it as the opening, framed as "his son later said", never as glamour.

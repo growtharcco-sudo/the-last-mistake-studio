@@ -1,0 +1,247 @@
+{
+ "id": "011_pablo_escobar",
+ "case": "011",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "His son later said he once burned two million dollars in cash, just to keep his freezing daughter warm.",
+   "cap": "His son later said he once burned $2 million in cash, just to keep his freezing daughter warm.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO WAS HE HIDING FROM?",
+    "label": "SUSPECT: EL PATRON",
+    "stamps": [
+     {
+      "text": "$2 MILLION",
+      "sub": "BURNED",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.2
+     },
+     {
+      "text": "MOST WANTED",
+      "at": 1,
+      "delay": 0.3
+     },
+     {
+      "text": "ONE PHONE CALL",
+      "at": 2,
+      "delay": 1.8
+     }
+    ]
+   }
+  },
+  {
+   "say": "He was the most wanted man in Colombia."
+  },
+  {
+   "say": "And in the end, it was not money that caught him. It was a phone call."
+  },
+  {
+   "say": "July nineteen ninety two. Pablo Escobar walks out of his own luxury prison.",
+   "cap": "July 1992. Pablo Escobar walks out of his own luxury prison.",
+   "show": {
+    "kind": "card",
+    "title": "ESCAPE  |  JUL 1992",
+    "lines": [
+     "prison: La Catedral",
+     "tip: transfer coming",
+     "status: ESCAPED"
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "He had learned they were about to move him to a real jail."
+  },
+  {
+   "say": "For sixteen months, Colombian special forces hunt him across Medellin.",
+   "cap": "For 16 months, Colombian special forces hunt him across Medellin.",
+   "show": {
+    "kind": "card",
+    "title": "HIDEOUTS",
+    "lines": [
+     "hunted: 16 months",
+     "safe houses",
+     "mountain hideouts"
+    ],
+    "red": [
+     0
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "He moves between safe houses and never stays long."
+  },
+  {
+   "say": "His son later said the family hid in the mountains, where his daughter grew dangerously cold."
+  },
+  {
+   "say": "So he lit a fire with stacks of cash.",
+   "pause": 0.5
+  },
+  {
+   "say": "But the most wanted man in Colombia had one weakness. His family.",
+   "show": {
+    "kind": "card",
+    "title": "PHONE TRACE  |  1993",
+    "font": "type",
+    "lines": [
+     "caller: Pablo",
+     "calls: his family",
+     "trace: US tech",
+     "DEC 2 1993",
+     "CALL TRACED"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.9
+   }
+  },
+  {
+   "say": "He kept calling them. And police were listening, with tracking technology from the United States."
+  },
+  {
+   "say": "December second, nineteen ninety three. One call lasts too long.",
+   "cap": "December 2, 1993. One call lasts too long.",
+   "pause": 0.5
+  },
+  {
+   "say": "They trace it to a house in Medellin.",
+   "show": {
+    "kind": "name",
+    "text": "PABLO ESCOBAR"
+   }
+  },
+  {
+   "say": "Special forces surround the house. He tries to escape across the rooftops.",
+   "show": {
+    "kind": "photo",
+    "illo": "library",
+    "label": "HOUSE: MEDELLIN",
+    "link_delay": 0.7,
+    "stamp": {
+     "text": "FOUND",
+     "sub": "DEC 2 1993",
+     "at": 1,
+     "delay": 0.4
+    }
+   }
+  },
+  {
+   "say": "He dies there, one day after his forty fourth birthday.",
+   "cap": "He dies there, one day after his 44th birthday."
+  },
+  {
+   "say": "Sixteen months on the run.",
+   "cap": "16 months on the run.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "MANHUNT OVER",
+      "sub": "DEC 2 1993",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.2
+     },
+     {
+      "text": "CAUGHT BY",
+      "sub": "ONE PHONE CALL",
+      "at": 1,
+      "delay": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ended by one phone call."
+  },
+  {
+   "say": "The man who burned millions for his family was found because he could not stop calling them.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR THE NEXT CASE"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 011: PABLO ESCOBAR",
+  "big": [
+   "CAUGHT BY",
+   "ONE CALL"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Escaped La Catedral around 22 July 1992 after learning of a transfer; found 2 Dec 1993 in a house in Medellin, traced with US-provided technology after calling his family; shot on the roof; 44, a day after his birthday",
+   "url": "https://en.wikipedia.org/wiki/Pablo_Escobar",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Son Sebastian Marroquin (Juan Pablo Escobar) told Don Juan magazine in 2009 that Pablo burned $2 million in cash in a mountain hideout near Medellin when daughter Manuela was hypothermic",
+   "url": "https://businessinsider.in/the-king-of-cocaine-once-torched-2-million-to-keep-his-family-warm/articleshow/48928585.cms",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Same claim, Don Juan magazine interview",
+   "url": "https://www.hnn.us/article/119401",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Located after a cellular phone call to his son on 2 Dec 1993 (radio triangulation)",
+   "url": "https://historycollection.com/pablo-escobars-private-life-in-photos",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2e6",
+   "expect": "2e6",
+   "note": "$2 million burned, per his son (Don Juan, 2009)"
+  },
+  {
+   "expr": "round(((1993-1992)*365 + (365-203) + 336 - 365)/30.44)",
+   "expect": "16",
+   "note": "22 Jul 1992 to 2 Dec 1993 = about 16 months"
+  },
+  {
+   "expr": "1993-1949",
+   "expect": "44",
+   "note": "born 1 Dec 1949, died 2 Dec 1993"
+  },
+  {
+   "expr": "1992",
+   "expect": "1992",
+   "note": "escape year"
+  },
+  {
+   "expr": "1993",
+   "expect": "1993",
+   "note": "death year"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-07T00:06:00+05:30",
+  "slot": "evening",
+  "breaking": true,
+  "instagram_caption": "His son said he once burned $2 million in cash to keep his freezing daughter warm.\n\nPablo Escobar escaped his own luxury prison in July 1992 and spent 16 months hiding from Colombian special forces in safe houses and mountain hideouts around Medellin. The man who could buy anything had one weakness: he kept calling his family.\n\nOn December 2, 1993, police using US tracking technology traced one call to a house in Medellin. He died on the roof, one day after his 44th birthday.\n\nThe last mistake: one phone call that lasted too long.\n\nSources: Wikipedia, Business Insider, HNN.\n\nWould you have made that call?\n\n#thelastmistake #pabloescobar #truecrime #narcos #casefiles",
+  "youtube_title": "Pablo Escobar Was Caught by One Phone Call",
+  "youtube_description": "Pablo Escobar escaped prison in 1992 and hid for 16 months. His son later said he once burned $2 million in cash to keep his daughter warm. In the end, police traced one call he made to his family.\n\nSources:\n• Wikipedia, \"Pablo Escobar\" (fetched Dec 7, 2026)\n• Business Insider, \"The king of cocaine once torched $2 million to keep his family warm\" (fetched Dec 7, 2026)\n• HNN, \"Pablo Escobar burnt cash to keep warm on the run\" (fetched Dec 7, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #PabloEscobar #Shorts"
+ }
+}

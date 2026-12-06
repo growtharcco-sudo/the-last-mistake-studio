@@ -1,0 +1,564 @@
+{
+ "id": "011_pablo_escobar",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 011",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "His son later said he once burned two million dollars in cash, just to keep his freezing daughter warm.",
+   "cap": "His son later said he once burned $2 million in cash, just to keep his freezing daughter warm.",
+   "pause": 0.22
+  },
+  {
+   "say": "He was the most wanted man in Colombia.",
+   "cap": "He was the most wanted man in Colombia.",
+   "pause": 0.22
+  },
+  {
+   "say": "And in the end, it was not money that caught him. It was a phone call.",
+   "cap": "And in the end, it was not money that caught him. It was a phone call.",
+   "pause": 0.4
+  },
+  {
+   "say": "July nineteen ninety two. Pablo Escobar walks out of his own luxury prison.",
+   "cap": "July 1992. Pablo Escobar walks out of his own luxury prison.",
+   "pause": 0.22
+  },
+  {
+   "say": "He had learned they were about to move him to a real jail.",
+   "cap": "He had learned they were about to move him to a real jail.",
+   "pause": 0.4
+  },
+  {
+   "say": "For sixteen months, Colombian special forces hunt him across Medellin.",
+   "cap": "For 16 months, Colombian special forces hunt him across Medellin.",
+   "pause": 0.22
+  },
+  {
+   "say": "He moves between safe houses and never stays long.",
+   "cap": "He moves between safe houses and never stays long.",
+   "pause": 0.22
+  },
+  {
+   "say": "His son later said the family hid in the mountains, where his daughter grew dangerously cold.",
+   "cap": "His son later said the family hid in the mountains, where his daughter grew dangerously cold.",
+   "pause": 0.22
+  },
+  {
+   "say": "So he lit a fire with stacks of cash.",
+   "cap": "So he lit a fire with stacks of cash.",
+   "pause": 0.5
+  },
+  {
+   "say": "But the most wanted man in Colombia had one weakness. His family.",
+   "cap": "But the most wanted man in Colombia had one weakness. His family.",
+   "pause": 0.22
+  },
+  {
+   "say": "He kept calling them. And police were listening, with tracking technology from the United States.",
+   "cap": "He kept calling them. And police were listening, with tracking technology from the United States.",
+   "pause": 0.22
+  },
+  {
+   "say": "December second, nineteen ninety three. One call lasts too long.",
+   "cap": "December 2, 1993. One call lasts too long.",
+   "pause": 0.5
+  },
+  {
+   "say": "They trace it to a house in Medellin.",
+   "cap": "They trace it to a house in Medellin.",
+   "pause": 0.4
+  },
+  {
+   "say": "Special forces surround the house. He tries to escape across the rooftops.",
+   "cap": "Special forces surround the house. He tries to escape across the rooftops.",
+   "pause": 0.22
+  },
+  {
+   "say": "He dies there, one day after his forty fourth birthday.",
+   "cap": "He dies there, one day after his 44th birthday.",
+   "pause": 0.4
+  },
+  {
+   "say": "Sixteen months on the run.",
+   "cap": "16 months on the run.",
+   "pause": 0.22
+  },
+  {
+   "say": "Ended by one phone call.",
+   "cap": "Ended by one phone call.",
+   "pause": 0.4
+  },
+  {
+   "say": "The man who burned millions for his family was found because he could not stop calling them.",
+   "cap": "The man who burned millions for his family was found because he could not stop calling them.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO WAS HE HIDING FROM?",
+     "x": 1350.0,
+     "y": 300,
+     "w": 1800,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: EL PATRON",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "$2 MILLION",
+     "sub": "BURNED",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "MOST WANTED",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "ONE PHONE CALL",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 1.8
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "ESCAPE  |  JUL 1992",
+     "lines": [
+      "prison: La Catedral",
+      "tip: transfer coming",
+      "status: ESCAPED"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1474.0,
+      1880.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1474.0,
+      1880.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 9,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "HIDEOUTS",
+     "lines": [
+      "hunted: 16 months",
+      "safe houses",
+      "mountain hideouts"
+     ],
+     "line_font": "hand",
+     "red": [
+      0
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 5,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      1880.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 5,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "PHONE TRACE  |  1993",
+     "lines": [
+      "caller: Pablo",
+      "calls: his family",
+      "trace: US tech",
+      "DEC 2 1993",
+      "CALL TRACED"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 9,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 11,
+     "pin": [
+      1482.0,
+      2501.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1482.0,
+      2501.0
+     ],
+     "at": 9,
+     "delay": 0.9,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "PABLO ESCOBAR",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 12,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 15,
+   "kind": "photo",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "library",
+     "w": 600,
+     "label": "HOUSE: MEDELLIN",
+     "x": 930,
+     "y": 3360,
+     "rot": 4,
+     "at": 13,
+     "pin": [
+      1198.0,
+      3110.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1482.0,
+      2501.0
+     ],
+     "b": [
+      1198.0,
+      3110.0
+     ],
+     "at": 13,
+     "delay": 0.7,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "FOUND",
+     "sub": "DEC 2 1993",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 970,
+     "y": 3330,
+     "at": 14,
+     "delay": 0.4
+    }
+   ]
+  },
+  {
+   "until": 17,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "MANHUNT OVER",
+     "sub": "DEC 2 1993",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 15,
+     "delay": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "CAUGHT BY",
+     "sub": "ONE PHONE CALL",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 16,
+     "delay": 0.3
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2707.0,
+      2120.0,
+      2915.0
+     ],
+     "at": 17,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR THE NEXT CASE",
+     "at": 18,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 011: PABLO ESCOBAR",
+  "big": [
+   "CAUGHT BY",
+   "ONE CALL"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Escaped La Catedral around 22 July 1992 after learning of a transfer; found 2 Dec 1993 in a house in Medellin, traced with US-provided technology after calling his family; shot on the roof; 44, a day after his birthday",
+   "url": "https://en.wikipedia.org/wiki/Pablo_Escobar",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Son Sebastian Marroquin (Juan Pablo Escobar) told Don Juan magazine in 2009 that Pablo burned $2 million in cash in a mountain hideout near Medellin when daughter Manuela was hypothermic",
+   "url": "https://businessinsider.in/the-king-of-cocaine-once-torched-2-million-to-keep-his-family-warm/articleshow/48928585.cms",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Same claim, Don Juan magazine interview",
+   "url": "https://www.hnn.us/article/119401",
+   "fetched": "2026-12-07"
+  },
+  {
+   "fact": "Located after a cellular phone call to his son on 2 Dec 1993 (radio triangulation)",
+   "url": "https://historycollection.com/pablo-escobars-private-life-in-photos",
+   "fetched": "2026-12-07"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-07T00:06:00+05:30",
+  "slot": "evening",
+  "breaking": true,
+  "instagram_caption": "His son said he once burned $2 million in cash to keep his freezing daughter warm.\n\nPablo Escobar escaped his own luxury prison in July 1992 and spent 16 months hiding from Colombian special forces in safe houses and mountain hideouts around Medellin. The man who could buy anything had one weakness: he kept calling his family.\n\nOn December 2, 1993, police using US tracking technology traced one call to a house in Medellin. He died on the roof, one day after his 44th birthday.\n\nThe last mistake: one phone call that lasted too long.\n\nSources: Wikipedia, Business Insider, HNN.\n\nWould you have made that call?\n\n#thelastmistake #pabloescobar #truecrime #narcos #casefiles",
+  "youtube_title": "Pablo Escobar Was Caught by One Phone Call",
+  "youtube_description": "Pablo Escobar escaped prison in 1992 and hid for 16 months. His son later said he once burned $2 million in cash to keep his daughter warm. In the end, police traced one call he made to his family.\n\nSources:\n• Wikipedia, \"Pablo Escobar\" (fetched Dec 7, 2026)\n• Business Insider, \"The king of cocaine once torched $2 million to keep his family warm\" (fetched Dec 7, 2026)\n• HNN, \"Pablo Escobar burnt cash to keep warm on the run\" (fetched Dec 7, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #PabloEscobar #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2e6",
+   "expect": "2e6",
+   "note": "$2 million burned, per his son (Don Juan, 2009)"
+  },
+  {
+   "expr": "round(((1993-1992)*365 + (365-203) + 336 - 365)/30.44)",
+   "expect": "16",
+   "note": "22 Jul 1992 to 2 Dec 1993 = about 16 months"
+  },
+  {
+   "expr": "1993-1949",
+   "expect": "44",
+   "note": "born 1 Dec 1949, died 2 Dec 1993"
+  },
+  {
+   "expr": "1992",
+   "expect": "1992",
+   "note": "escape year"
+  },
+  {
+   "expr": "1993",
+   "expect": "1993",
+   "note": "death year"
+  }
+ ]
+}
