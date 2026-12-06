@@ -9,6 +9,11 @@ violence is told, never shown, and never glamorise drugs or crime (no money-pile
 on screen). For cartel cases keep the focus on the hunt and the mistake; say "reported" where it isn't court-proven.
 
 - Pablo Escobar (1993): stayed on the phone too long with his son; police triangulated the call to a Medellin house.
+  HOOK for this Reel (James asked for it): his son Sebastian Marroquin (born Juan Pablo Escobar) said in a 2009 Don Juan
+  magazine interview that, hiding in the mountains near Medellin, Pablo burned about $2 million in cash to keep his
+  hypothermic daughter Manuela warm. Use it as the opening, framed as "his son later said", never as glamour.
+  Then the turn: the same love for his family is what ended him, the phone calls to his son (2 Dec 1993).
+  Sources to re-check on the day: Business Insider (Sep 2015, Don Juan interview), HNN, InSight Crime on his son's book.
 - Joaquin "El Chapo" Guzman (2016): contact with actors and producers about a film of his life helped track him.
 - Al Capone (1931): never charged for the violence; convicted of tax evasion from his own spending records.
 - Frank Abagnale ("Catch Me If You Can"): a former girlfriend tipped off police. Check carefully: much of his story is disputed.
