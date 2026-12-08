@@ -1,0 +1,617 @@
+{
+ "id": "012_el_chapo",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 012",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "He escaped a maximum security prison through a tunnel under his shower.",
+   "cap": "He escaped a maximum security prison through a tunnel under his shower.",
+   "pause": 0.22
+  },
+  {
+   "say": "In the end, it was not a soldier that found him. It was Hollywood.",
+   "cap": "In the end, it was not a soldier that found him. It was Hollywood.",
+   "pause": 0.4
+  },
+  {
+   "say": "July eleventh, twenty fifteen. El Chapo steps into his prison shower.",
+   "cap": "July 11, 2015. El Chapo steps into his prison shower.",
+   "pause": 0.22
+  },
+  {
+   "say": "Under it, a tunnel almost a mile long, with lights, air pipes, and a motorcycle.",
+   "cap": "Under it, a tunnel almost a mile long, with lights, air pipes and a motorcycle.",
+   "pause": 0.4
+  },
+  {
+   "say": "But El Chapo wanted more than freedom. He wanted a movie about his life.",
+   "cap": "But El Chapo wanted more than freedom. He wanted a movie about his life.",
+   "pause": 0.22
+  },
+  {
+   "say": "Officials said his people reached out to actresses and producers.",
+   "cap": "Officials said his people reached out to actresses and producers.",
+   "pause": 0.4
+  },
+  {
+   "say": "In October, Hollywood actor Sean Penn secretly met him in the mountains for an interview.",
+   "cap": "In October, Hollywood actor Sean Penn secretly met him in the mountains for an interview.",
+   "pause": 0.4
+  },
+  {
+   "say": "His last mistake? He wanted to be famous.",
+   "cap": "His last mistake? He wanted to be famous.",
+   "pause": 0.5
+  },
+  {
+   "say": "Mexico's attorney general said that wish opened a new line of investigation.",
+   "cap": "Mexico's attorney general said that wish opened a new line of investigation.",
+   "pause": 0.4
+  },
+  {
+   "say": "A house in Los Mochis was watched for a month.",
+   "cap": "A house in Los Mochis was watched for a month.",
+   "pause": 0.4
+  },
+  {
+   "say": "January eighth, twenty sixteen. Navy marines raid the house before dawn.",
+   "cap": "January 8, 2016. Navy marines raid the house before dawn.",
+   "pause": 0.22
+  },
+  {
+   "say": "He flees through a hidden tunnel and steals a car.",
+   "cap": "He flees through a hidden tunnel and steals a car.",
+   "pause": 0.22
+  },
+  {
+   "say": "Police stop it on the highway out of town.",
+   "cap": "Police stop it on the highway out of town.",
+   "pause": 0.4
+  },
+  {
+   "say": "In twenty nineteen, a US court sentenced him to life in prison, plus thirty years.",
+   "cap": "In 2019, a US court sentenced him to life in prison, plus 30 years.",
+   "pause": 0.4
+  },
+  {
+   "say": "He could escape any prison, but not his wish to be famous.",
+   "cap": "He could escape any prison, but not his wish to be famous.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 2,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHERE IS HE?",
+     "x": 930,
+     "y": 300,
+     "w": 1000,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: EL CHAPO",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "ESCAPED",
+     "sub": "JUL 2015",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "MOST WANTED",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "ONE MOVIE",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 1,
+     "delay": 1.6
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 4,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "ESCAPE  |  JUL 2015",
+     "lines": [
+      "prison: Altiplano",
+      "exit: the shower",
+      "tunnel: 1.5 km",
+      "status: ESCAPED"
+     ],
+     "line_font": "hand",
+     "red": [
+      3
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 2,
+     "pin": [
+      1473.0,
+      1843.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1473.0,
+      1843.0
+     ],
+     "at": 2,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "THE MOVIE",
+     "lines": [
+      "a film of his life",
+      "calls: actresses",
+      "calls: producers"
+     ],
+     "line_font": "hand",
+     "red": [
+      0
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 4,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1473.0,
+      1843.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 4,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "SECRET MEETING | 2015",
+     "lines": [
+      "guest: Sean Penn",
+      "for: Rolling Stone",
+      "place: mountain hideout"
+     ],
+     "line_font": "hand",
+     "red": [
+      0
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": -2,
+     "at": 6,
+     "pin": [
+      1474.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1474.0,
+      2560.0
+     ],
+     "at": 6,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 9,
+   "kind": "card",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "THE TRACE  |  2016",
+     "lines": [
+      "lead: film contacts",
+      "watched: 1 month",
+      "city: Los Mochis",
+      "JAN 8 2016",
+      "LOCATED"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 3360,
+     "rot": 0,
+     "at": 7,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 8,
+     "pin": [
+      1218.0,
+      3181.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      2560.0
+     ],
+     "b": [
+      1218.0,
+      3181.0
+     ],
+     "at": 7,
+     "delay": 0.9,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 10,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "JOAQUIN GUZMAN",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 9,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "photo",
+   "cam": [
+    1770,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "library",
+     "w": 600,
+     "label": "HOUSE: LOS MOCHIS",
+     "x": 1770,
+     "y": 3360,
+     "rot": -4,
+     "at": 10,
+     "pin": [
+      1502.0,
+      3110.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1218.0,
+      3181.0
+     ],
+     "b": [
+      1502.0,
+      3110.0
+     ],
+     "at": 10,
+     "delay": 0.7,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "RAIDED",
+     "sub": "JAN 8 2016",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 1810,
+     "y": 3330,
+     "at": 11,
+     "delay": 0.4
+    }
+   ]
+  },
+  {
+   "until": 14,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "LIFE + 30 YRS",
+     "sub": "JUL 17 2019",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 13,
+     "delay": 0.4
+    },
+    {
+     "type": "stamp",
+     "text": "CAUGHT BY",
+     "sub": "A MOVIE",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 13,
+     "delay": 1.6
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      548.0,
+      3387.0,
+      1280.0,
+      3595.0
+     ],
+     "at": 14,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR THE NEXT CASE",
+     "at": 15,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 012: EL CHAPO",
+  "big": [
+   "CAUGHT BY",
+   "A MOVIE"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Escaped Altiplano 11 July 2015 from the shower area through a 1.5 km tunnel with lights, air ducts and a motorcycle; Sean Penn and Kate del Castillo met him 2 Oct 2015 for a Rolling Stone interview; recaptured 8 Jan 2016 in Los Mochis after escaping the raid through a tunnel and stealing a vehicle",
+   "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_%22El_Chapo%22_Guzm%C3%A1n",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Attorney General Arely Gomez: his intention to film a biographical movie, through contact with actors and producers, formed a new line of investigation",
+   "url": "https://m.washingtontimes.com/news/2016/jan/9/drug-lord-el-chapos-wish-make-biopic-led-his-arres/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Contact with actresses and producers; Los Mochis property under surveillance for a month; marines arrested him on a highway leaving town",
+   "url": "https://www.nbcnews.com/news/world/mexican-drug-kingpin-el-chapo-was-trying-make-biopic-official-n493326",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "AP: a Mexican official said the secret interview with Sean Penn helped authorities locate him",
+   "url": "https://wjla.com/news/nation-world/mexico-drug-lord-located-thanks-to-interview-with-sean-penn-01-10-2016-152318257",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Sentenced 17 July 2019 to life in prison plus 30 years",
+   "url": "https://www.justice.gov/usao-edny/pr/joaquin-el-chapo-guzman-sinaloa-cartel-leader-sentenced-life-prison-plus-30-years",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He escaped a maximum security prison through a tunnel under his shower.\n\nIn July 2015, El Chapo vanished from Mexico's Altiplano prison through a 1.5 km tunnel with lights, air pipes and a motorcycle. On the run, he wanted a movie made about his life, and officials said his people contacted actresses and producers. In October, Sean Penn secretly met him for a Rolling Stone interview.\n\nMexico's attorney general said that wish to make a film opened a new line of investigation. On January 8, 2016, marines raided a house in Los Mochis, and police caught him on the highway in a stolen car. In 2019, a US court sentenced him to life plus 30 years.\n\nThe last mistake: he wanted to be famous.\n\nSources: Wikipedia, NBC News, Washington Times, AP, US Department of Justice.\n\nWould you have turned down the movie?\n\n#thelastmistake #elchapo #truecrime #narcos #casefiles",
+  "youtube_title": "El Chapo Was Caught Because He Wanted a Movie",
+  "youtube_description": "El Chapo escaped prison through a tunnel under his shower in 2015. Six months later he was caught, and Mexico's attorney general said his wish to make a film about his life, and his contacts with actresses and producers, opened a new line of investigation.\n\nSources:\n• Wikipedia, \"Joaquin 'El Chapo' Guzman\" (fetched Dec 8, 2026)\n• NBC News, \"Mexican drug kingpin El Chapo was trying to make biopic: official\" (fetched Dec 8, 2026)\n• Washington Times, \"Drug lord El Chapo's wish to make biopic led to his arrest\" (fetched Dec 8, 2026)\n• AP via WJLA, \"Mexico: Drug lord located thanks to interview with Sean Penn\" (fetched Dec 8, 2026)\n• US Department of Justice, \"Joaquin 'El Chapo' Guzman, Sinaloa Cartel Leader, Sentenced to Life in Prison Plus 30 Years\" (fetched Dec 8, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #ElChapo #Shorts"
+ },
+ "math": [
+  {
+   "expr": "2015",
+   "expect": "2015",
+   "note": "escape 11 Jul 2015 (Wikipedia)"
+  },
+  {
+   "expr": "1.5",
+   "expect": "1.5",
+   "note": "tunnel 1.5 km (Wikipedia)"
+  },
+  {
+   "expr": "round(1.5/1.609, 2)",
+   "expect": "0.93",
+   "note": "1.5 km = 0.93 miles, so 'almost a mile'"
+  },
+  {
+   "expr": "round(181/30.44)",
+   "expect": "6",
+   "note": "11 Jul 2015 to 8 Jan 2016 = 181 days, about 6 months"
+  },
+  {
+   "expr": "1",
+   "expect": "1",
+   "note": "Los Mochis house watched for a month (NBC, attorney general)"
+  },
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "recapture 8 Jan 2016"
+  },
+  {
+   "expr": "2019",
+   "expect": "2019",
+   "note": "sentenced 17 Jul 2019"
+  },
+  {
+   "expr": "30",
+   "expect": "30",
+   "note": "life plus 30 years (DOJ)"
+  }
+ ]
+}

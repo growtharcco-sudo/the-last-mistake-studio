@@ -1,0 +1,180 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000}svg{display:block}</style></head><body>
+<svg id="s" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="tunnelbg" cx=".5" cy=".47" r=".75"><stop offset="0" stop-color="#050404"/><stop offset=".18" stop-color="#2a1a10"/><stop offset=".6" stop-color="#6b4528"/><stop offset="1" stop-color="#3a2416"/></radialGradient>
+  <radialGradient id="bulb" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2c0"/><stop offset=".25" stop-color="#ffcf70" stop-opacity=".8"/><stop offset="1" stop-color="#ff9a30" stop-opacity="0"/></radialGradient>
+  <radialGradient id="beam" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d0" stop-opacity=".55"/><stop offset="1" stop-color="#fff6d0" stop-opacity="0"/></radialGradient>
+  <linearGradient id="jk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1c2430"/><stop offset=".6" stop-color="#2d3a4c"/><stop offset="1" stop-color="#b8743e"/></linearGradient>
+  <linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b1c"/><stop offset=".6" stop-color="#172042"/><stop offset="1" stop-color="#2d2a52"/></linearGradient>
+  <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f2a3e"/><stop offset="1" stop-color="#121a28"/></linearGradient>
+  <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14202a"/><stop offset="1" stop-color="#0a1218"/></linearGradient>
+  <radialGradient id="win" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".9"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15161c"/><stop offset="1" stop-color="#2c2d34"/></linearGradient>
+  <radialGradient id="redl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff3030" stop-opacity=".9"/><stop offset="1" stop-color="#ff2020" stop-opacity="0"/></radialGradient>
+  <radialGradient id="bluel" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3a7bff" stop-opacity=".9"/><stop offset="1" stop-color="#2a5cff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="tail" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff4a3a" stop-opacity=".9"/><stop offset="1" stop-color="#ff2010" stop-opacity="0"/></radialGradient>
+  <filter id="b6"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<g id="root"></g>
+</svg>
+<script>
+const NS='http://www.w3.org/2000/svg', root=document.getElementById('root');
+function el(tag,a,p){const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);(p||root).appendChild(e);return e;}
+function rnd(s){return()=>{s=(s*16807)%2147483647;return s/2147483647;};}
+const scene=location.hash.slice(1)||'tunnel';
+
+/* ---------- TUNNEL: following him on the motorcycle ---------- */
+function tunnel(t){
+  root.innerHTML='';
+  const VX=540,VY=880, W0=1500,H0=1900;
+  el('rect',{width:1080,height:1920,fill:'url(#tunnelbg)'});
+  // floor and ceiling planes
+  el('path',{d:`M${VX} ${VY} L-300 1920 L1380 1920Z`,fill:'#4a3020'});
+  el('path',{d:`M${VX} ${VY} L-300 1920 L1380 1920Z`,fill:'#000',opacity:.0});
+  const sp=1.2, speed=3.2, off=(t*speed)%sp;
+  const frames=[];
+  for(let k=14;k>=0;k--){const z=k*sp+sp-off+0.35; frames.push(z);}
+  for(const z of frames){
+    const s=1/z, w=W0*s*.5, h=H0*s*.5, x0=VX-w, x1=VX+w, y0=VY-h*.95, y1=VY+h*1.05;
+    const fog=Math.min(1,z/14), col=(a,b)=>`rgb(${Math.round(a[0]+(b[0]-a[0])*fog)},${Math.round(a[1]+(b[1]-a[1])*fog)},${Math.round(a[2]+(b[2]-a[2])*fog)})`;
+    const wood=col([150,98,52],[20,12,8]), lw=Math.max(1,70*s);
+    el('rect',{x:x0,y:y0,width:lw,height:y1-y0,fill:wood});
+    el('rect',{x:x1-lw,y:y0,width:lw,height:y1-y0,fill:wood});
+    el('rect',{x:x0,y:y0,width:x1-x0,height:lw*.9,fill:col([128,82,44],[18,10,6])});
+    // duct pipe along the top right
+    el('circle',{cx:x1-lw*2.2,cy:y0+lw*2.2,r:lw*1.1,fill:col([170,170,175],[25,25,28])});
+    // bulb on the ceiling
+    const fl=.85+.15*Math.sin(t*23+z*7);
+    el('circle',{cx:VX,cy:y0+lw*2.4,r:260*s*fl,fill:'url(#bulb)',opacity:1-fog*.6});
+    el('circle',{cx:VX,cy:y0+lw*2.4,r:Math.max(1.5,20*s),fill:'#fff6d8',opacity:1-fog*.5});
+  }
+  // wire for the bulbs
+  el('path',{d:`M${VX} ${VY-60} L${VX} -10`,stroke:'#1a1410','stroke-width':4,opacity:.6});
+  // headlight beam ahead of the bike
+  el('ellipse',{cx:VX,cy:VY-40,rx:330,ry:200,fill:'url(#beam)'});
+  // dust in the light
+  const r=rnd(3);
+  for(let i=0;i<46;i++){const p=(r()+t*.35*(.5+r()))%1, a=r()*6.28, d=40+p*640;
+    el('circle',{cx:VX+Math.cos(a)*d,cy:VY+Math.sin(a)*d*.8,r:1+p*3,fill:'#f2d6a0',opacity:(1-p)*.6});}
+  // motorcycle and rider from behind
+  const wob=Math.sin(t*5)*5, bx=VX+wob, by=1160+Math.sin(t*17)*3;
+  const g=el('g',{transform:`translate(${bx},${by}) rotate(${wob*.4}) scale(1.2)`});
+  el('ellipse',{cx:0,cy:250,rx:150,ry:26,fill:'#000',opacity:.5},g);
+  el('rect',{x:-34,y:90,width:68,height:170,rx:30,fill:'#111'},g);           // rear wheel
+  el('rect',{x:-90,y:40,width:180,height:70,rx:22,fill:'#2a2a2e'},g);       // seat and tail
+  el('rect',{x:-44,y:72,width:88,height:20,rx:6,fill:'#ff3a2a'},g);          // tail light
+  el('ellipse',{cx:0,cy:82,rx:130,ry:50,fill:'url(#tail)'},g);
+  el('rect',{x:-262,y:-14,width:524,height:12,rx:6,fill:'#222'},g);
+  el('path',{d:'M-120 -40 Q-150 40 -110 70 L110 70 Q150 40 120 -40 Q60 -170 0 -175 Q-60 -170 -120 -40Z',fill:'url(#jk)'},g); // body
+  el('path',{d:'M-118 -50 Q-210 -40 -250 -10 L-238 12 Q-190 -4 -110 0Z',fill:'url(#jk)'},g); // arms
+  el('path',{d:'M118 -50 Q210 -40 250 -10 L238 12 Q190 -4 110 0Z',fill:'url(#jk)'},g);
+  el('path',{d:'M-62 -170 Q-66 -250 0 -258 Q66 -250 62 -170 Q30 -150 0 -150 Q-30 -150 -62 -170Z',fill:'#1b1410'},g); // head
+  el('path',{d:'M-70 -214 Q-60 -270 0 -272 Q60 -270 70 -214 Q0 -232 -70 -214Z',fill:'#2b2f38'},g); // cap
+  el('path',{d:'M70 -214 Q100 -100 118 -40',stroke:'#ffb070','stroke-width':6,fill:'none',opacity:.55},g); // rim light
+  // vignette
+  el('rect',{width:1080,height:1920,fill:'#000',opacity:Math.max(0,.6-t*.5)});
+}
+
+/* ---------- HIDEOUT: the film contacts lead to him ---------- */
+let H={};
+function hideout(t){
+  if(!H.built){ root.innerHTML='';
+    el('rect',{width:1080,height:1920,fill:'url(#nsky)'});
+    const r=rnd(11), st=el('g',{});
+    for(let i=0;i<120;i++)el('circle',{cx:r()*1080,cy:r()*900,r:r()<.15?2.4:1.3,fill:'#fff',opacity:.3+r()*.7},st);
+    el('circle',{cx:230,cy:360,r:58,fill:'#efe6cc'}); el('circle',{cx:230,cy:360,r:150,fill:'#efe6cc',opacity:.07});
+    el('path',{d:'M0 900 L180 700 L330 820 L520 600 L700 790 L860 660 L1080 820 L1080 1920 L0 1920Z',fill:'url(#hill1)'});
+    // radio tower far right
+    H.tw=el('g',{});
+    el('path',{d:'M900 1010 L930 700 L960 1010 M910 900 L950 900 M915 820 L945 820',stroke:'#0b1018','stroke-width':6,fill:'none'},H.tw);
+    H.blink=el('circle',{cx:930,cy:696,r:9,fill:'#ff3a3a'});
+    el('path',{d:'M0 1060 Q300 960 560 1040 Q820 1110 1080 1020 L1080 1920 L0 1920Z',fill:'url(#hill2)'});
+    // trees
+    const tr=el('g',{fill:'#070d12'});
+    [[60,1120,1.6],[170,1080,1.1],[720,1090,1.3],[830,1060,1.0],[1000,1080,1.5],[380,1040,.8]].forEach(([x,y,s])=>{let d='';
+      for(let k=0;k<4;k++){const yy=y-k*44*s,w=(66-k*12)*s;d+=`M${x-w} ${yy} L${x} ${yy-88*s} L${x+w} ${yy}Z`;}el('path',{d},tr);});
+    // hideout hut
+    const hut=el('g',{});
+    el('rect',{x:430,y:1000,width:240,height:150,fill:'#2a1e18'},hut);
+    el('path',{d:'M410 1005 L550 920 L690 1005Z',fill:'#1a120e'},hut);
+    H.wglow=el('circle',{cx:505,cy:1065,r:110,fill:'url(#win)'},hut);
+    el('rect',{x:480,y:1040,width:52,height:48,fill:'#ffd27a'},hut);
+    el('rect',{x:590,y:1060,width:40,height:90,fill:'#120c0a'},hut);
+    H.waves=el('g',{}); H.target=el('g',{});
+    el('path',{d:'M0 1240 Q540 1180 1080 1240 L1080 1920 L0 1920Z',fill:'#0b1116'});
+    // foreground: film camera on a tripod and a clapperboard on a crate
+    const fg=el('g',{transform:'translate(0,170)'});
+    el('path',{d:'M250 1560 L190 1840 M250 1560 L250 1850 M250 1560 L310 1840',stroke:'#1a1a1e','stroke-width':12},fg);
+    el('rect',{x:150,y:1440,width:210,height:120,rx:14,fill:'#22252c'},fg);
+    el('circle',{cx:205,cy:1420,r:46,fill:'#2b2f38'},fg); el('circle',{cx:300,cy:1420,r:46,fill:'#2b2f38'},fg);
+    el('circle',{cx:205,cy:1420,r:16,fill:'#14161a'},fg); el('circle',{cx:300,cy:1420,r:16,fill:'#14161a'},fg);
+    el('path',{d:'M360 1470 L440 1440 L440 1560 L360 1530Z',fill:'#1a1c22'},fg);
+    el('ellipse',{cx:446,cy:1500,rx:14,ry:58,fill:'#5a6a8a'},fg);
+    el('rect',{x:700,y:1640,width:300,height:200,fill:'#3a2a1e'},fg);
+    el('rect',{x:740,y:1520,width:230,height:130,fill:'#16181c'},fg);
+    H.clap=el('g',{},fg);
+    const cg=H.clap; el('rect',{x:0,y:-36,width:230,height:36,fill:'#f2f2f2'},cg);
+    for(let i=0;i<5;i++)el('path',{d:`M${12+i*46} -36 L${40+i*46} -36 L${28+i*46} 0 L${0+i*46} 0Z`,fill:'#16181c'},cg);
+    el('text',{x:765,y:1600,fill:'#f2f2f2','font-family':'Courier New','font-weight':'bold','font-size':30},fg).textContent='SCENE 1';
+    el('text',{x:765,y:1635,fill:'#c8c8c8','font-family':'Courier New','font-size':24},fg).textContent='TAKE 1';
+    H.built=true;}
+  H.blink.setAttribute('opacity',(Math.floor(t*2)%2)?1:.2);
+  H.wglow.setAttribute('opacity',.8+.2*Math.sin(t*7));
+  const a=Math.max(0,Math.sin(Math.min(1,t/0.5)*1.57)); const ang=t<0.6?-30*(1-t/0.6):0;
+  H.clap.setAttribute('transform',`translate(740,1520) rotate(${t<1.2?-28*Math.max(0,1-Math.max(0,t-0.6)/0.12):0})`);
+  // phone signal arcs leaving the hut toward the tower
+  H.waves.innerHTML='';
+  for(let i=0;i<4;i++){const p=((t*.7)+i/4)%1; const R=30+p*420;
+    el('path',{d:`M${506+R*.4} ${1040-R*.92} A${R} ${R} 0 0 1 ${506+R} ${1040-R*.15}`,stroke:'#ffd27a','stroke-width':6,fill:'none',opacity:(1-p)*.9,'stroke-linecap':'round'},H.waves);}
+  // the trace closes in
+  H.target.innerHTML='';
+  if(t>3.2){const q=Math.min(1,(t-3.2)/1.4), e=1-Math.pow(1-q,3), R=520-380*e;
+    const g=el('g',{opacity:Math.min(1,q*2)},H.target);
+    el('circle',{cx:550,cy:1060,r:R,stroke:'#ff3030','stroke-width':8,fill:'none'},g);
+    el('circle',{cx:550,cy:1060,r:R*.62,stroke:'#ff3030','stroke-width':4,fill:'none','stroke-dasharray':'18 14'},g);
+    [[0,-1],[0,1],[-1,0],[1,0]].forEach(([dx,dy])=>el('path',{d:`M${550+dx*R*1.15} ${1060+dy*R*1.15} L${550+dx*R*.75} ${1060+dy*R*.75}`,stroke:'#ff3030','stroke-width':8},g));
+    if(q>=1&&Math.floor(t*3)%2) el('circle',{cx:550,cy:1060,r:R+16,stroke:'#ff3030','stroke-width':3,fill:'none',opacity:.6},g);}
+}
+
+/* ---------- HIGHWAY: the stolen car meets the roadblock ---------- */
+function highway(t){
+  root.innerHTML='';
+  const VX=540,VY=860;
+  el('rect',{width:1080,height:VY+4,fill:'url(#nsky)'});
+  const r=rnd(5); for(let i=0;i<70;i++)el('circle',{cx:r()*1080,cy:r()*700,r:1.3,fill:'#fff',opacity:.3+r()*.6});
+  el('path',{d:`M0 ${VY} L200 780 L380 830 L600 760 L820 820 L1080 770 L1080 ${VY}Z`,fill:'#101826'});
+  el('rect',{y:VY,width:1080,height:1920-VY,fill:'#0c1012'});
+  el('path',{d:`M${VX-30} ${VY} L-500 1920 L1580 1920 L${VX+30} ${VY}Z`,fill:'url(#road)'});
+  // lane dashes moving toward the camera, slowing to a stop
+  const v=Math.max(0,1-t/4.6), dist=2.2*(t-(t*t)/(2*4.6))*(t<4.6?1:0)+(t>=4.6?2.2*2.3:0);
+  for(let k=0;k<14;k++){const z=((k*.6-dist)%8.4+8.4)%8.4+.5, s=1/z;
+    const y0=VY+520*s, y1=VY+520/(z+.25); el('path',{d:`M${VX-10*s*6} ${y0} L${VX+10*s*6} ${y0} L${VX+10/(z+.25)*6} ${y1} L${VX-10/(z+.25)*6} ${y1}Z`,fill:'#d8d2b0',opacity:Math.min(1,s*2)});}
+  // roadblock ahead with police lights
+  const near=Math.min(1,t/4.6), sc=.55+.45*(1-Math.pow(1-near,2)), ry=VY+40+120*(1-Math.pow(1-near,2));
+  const ph=Math.floor(t*6)%2;
+  [[-1,'#ff2a2a','url(#redl)'],[1,'#3a7bff','url(#bluel)']].forEach(([sd,c,gl],i)=>{
+    const cx=VX+sd*150*sc, on=(ph===i);
+    el('rect',{x:cx-110*sc,y:ry-40*sc,width:220*sc,height:80*sc,rx:14*sc,fill:'#1d2028'});
+    el('rect',{x:cx-70*sc,y:ry-58*sc,width:140*sc,height:20*sc,rx:6*sc,fill:on?c:'#333'});
+    el('circle',{cx,cy:ry-50*sc,r:260*sc,fill:gl,opacity:on?.9:.25});
+  });
+  // flash wash on the road
+  el('rect',{y:VY,width:1080,height:1060,fill:ph?'#ff2a2a':'#2a5cff',opacity:.07});
+  // stolen car from behind
+  const cy=1720, sway=Math.sin(t*3)*6*v, g=el('g',{transform:`translate(${VX+sway},${cy})`});
+  el('ellipse',{cx:0,cy:150,rx:330,ry:34,fill:'#000',opacity:.6},g);
+  el('path',{d:'M-300 120 L-300 10 Q-290 -40 -240 -50 L240 -50 Q290 -40 300 10 L300 120Z',fill:'#5c6670'},g);
+  el('path',{d:'M-210 -50 L-160 -170 Q-150 -185 -130 -185 L130 -185 Q150 -185 160 -170 L210 -50Z',fill:'#48525c'},g);
+  el('path',{d:'M-180 -58 L-140 -160 L140 -160 L180 -58Z',fill:'#1a2430'},g);
+  el('path',{d:'M-150 -150 L150 -150',stroke:'#ff5a5a','stroke-width':4,opacity:ph?.5:0},g);
+  el('path',{d:'M-150 -150 L150 -150',stroke:'#5a8aff','stroke-width':4,opacity:ph?0:.5},g);
+  el('rect',{x:-280,y:0,width:110,height:34,rx:8,fill:'#ff3a2a'},g); el('rect',{x:170,y:0,width:110,height:34,rx:8,fill:'#ff3a2a'},g);
+  const br=t>3.4?1:.5; el('circle',{cx:-225,cy:17,r:110*br,fill:'url(#tail)'},g); el('circle',{cx:225,cy:17,r:110*br,fill:'url(#tail)'},g);
+  el('rect',{x:-60,y:30,width:120,height:40,rx:4,fill:'#d8d8d0'},g);
+  el('rect',{x:-290,y:120,width:90,height:40,rx:10,fill:'#0c0c0e'},g); el('rect',{x:200,y:120,width:90,height:40,rx:10,fill:'#0c0c0e'},g);
+  el('path',{d:'M-300 10 Q-290 -40 -240 -50 L240 -50',stroke:ph?'#ff6a6a':'#6a9aff','stroke-width':5,fill:'none',opacity:.6},g);
+}
+window.render=t=>({tunnel,hideout,highway}[scene])(t);
+render(0); window.done=true;
+</script></body></html>

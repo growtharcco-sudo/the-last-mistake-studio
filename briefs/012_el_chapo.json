@@ -1,0 +1,268 @@
+{
+ "id": "012_el_chapo",
+ "case": "012",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He escaped a maximum security prison through a tunnel under his shower.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHERE IS HE?",
+    "label": "SUSPECT: EL CHAPO",
+    "stamps": [
+     {
+      "text": "ESCAPED",
+      "sub": "JUL 2015",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.0
+     },
+     {
+      "text": "MOST WANTED",
+      "at": 1,
+      "delay": 0.3
+     },
+     {
+      "text": "ONE MOVIE",
+      "at": 2,
+      "delay": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "In the end, it was not a soldier that found him. It was Hollywood."
+  },
+  {
+   "say": "July eleventh, twenty fifteen. El Chapo steps into his prison shower.",
+   "cap": "July 11, 2015. El Chapo steps into his prison shower.",
+   "show": {
+    "kind": "card",
+    "title": "ESCAPE  |  JUL 2015",
+    "lines": [
+     "prison: Altiplano",
+     "exit: the shower",
+     "tunnel: 1.5 km",
+     "status: ESCAPED"
+    ],
+    "red": [
+     3
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Under it, a tunnel almost a mile long, with lights, air pipes, and a motorcycle.",
+   "cap": "Under it, a tunnel almost a mile long, with lights, air pipes and a motorcycle."
+  },
+  {
+   "say": "But El Chapo wanted more than freedom. He wanted a movie about his life.",
+   "show": {
+    "kind": "card",
+    "title": "THE MOVIE",
+    "lines": [
+     "a film of his life",
+     "calls: actresses",
+     "calls: producers"
+    ],
+    "red": [
+     0
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "Officials said his people reached out to actresses and producers."
+  },
+  {
+   "say": "In October, Hollywood actor Sean Penn secretly met him in the mountains for an interview.",
+   "show": {
+    "kind": "card",
+    "title": "SECRET MEETING | 2015",
+    "lines": [
+     "guest: Sean Penn",
+     "for: Rolling Stone",
+     "place: mountain hideout"
+    ],
+    "red": [
+     0
+    ],
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "His last mistake? He wanted to be famous.",
+   "pause": 0.5,
+   "show": {
+    "kind": "card",
+    "title": "THE TRACE  |  2016",
+    "font": "type",
+    "lines": [
+     "lead: film contacts",
+     "watched: 1 month",
+     "city: Los Mochis",
+     "JAN 8 2016",
+     "LOCATED"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.9
+   }
+  },
+  {
+   "say": "Mexico's attorney general said that wish opened a new line of investigation."
+  },
+  {
+   "say": "A house in Los Mochis was watched for a month.",
+   "show": {
+    "kind": "name",
+    "text": "JOAQUIN GUZMAN"
+   }
+  },
+  {
+   "say": "January eighth, twenty sixteen. Navy marines raid the house before dawn.",
+   "cap": "January 8, 2016. Navy marines raid the house before dawn.",
+   "show": {
+    "kind": "photo",
+    "illo": "library",
+    "label": "HOUSE: LOS MOCHIS",
+    "link_delay": 0.7,
+    "stamp": {
+     "text": "RAIDED",
+     "sub": "JAN 8 2016",
+     "at": 1,
+     "delay": 0.4
+    }
+   }
+  },
+  {
+   "say": "He flees through a hidden tunnel and steals a car."
+  },
+  {
+   "say": "Police stop it on the highway out of town."
+  },
+  {
+   "say": "In twenty nineteen, a US court sentenced him to life in prison, plus thirty years.",
+   "cap": "In 2019, a US court sentenced him to life in prison, plus 30 years.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "LIFE + 30 YRS",
+      "sub": "JUL 17 2019",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.4
+     },
+     {
+      "text": "CAUGHT BY",
+      "sub": "A MOVIE",
+      "at": 0,
+      "delay": 1.6
+     }
+    ]
+   }
+  },
+  {
+   "say": "He could escape any prison, but not his wish to be famous.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR THE NEXT CASE"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 012: EL CHAPO",
+  "big": [
+   "CAUGHT BY",
+   "A MOVIE"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Escaped Altiplano 11 July 2015 from the shower area through a 1.5 km tunnel with lights, air ducts and a motorcycle; Sean Penn and Kate del Castillo met him 2 Oct 2015 for a Rolling Stone interview; recaptured 8 Jan 2016 in Los Mochis after escaping the raid through a tunnel and stealing a vehicle",
+   "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_%22El_Chapo%22_Guzm%C3%A1n",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Attorney General Arely Gomez: his intention to film a biographical movie, through contact with actors and producers, formed a new line of investigation",
+   "url": "https://m.washingtontimes.com/news/2016/jan/9/drug-lord-el-chapos-wish-make-biopic-led-his-arres/",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Contact with actresses and producers; Los Mochis property under surveillance for a month; marines arrested him on a highway leaving town",
+   "url": "https://www.nbcnews.com/news/world/mexican-drug-kingpin-el-chapo-was-trying-make-biopic-official-n493326",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "AP: a Mexican official said the secret interview with Sean Penn helped authorities locate him",
+   "url": "https://wjla.com/news/nation-world/mexico-drug-lord-located-thanks-to-interview-with-sean-penn-01-10-2016-152318257",
+   "fetched": "2026-12-08"
+  },
+  {
+   "fact": "Sentenced 17 July 2019 to life in prison plus 30 years",
+   "url": "https://www.justice.gov/usao-edny/pr/joaquin-el-chapo-guzman-sinaloa-cartel-leader-sentenced-life-prison-plus-30-years",
+   "fetched": "2026-12-08"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2015",
+   "expect": "2015",
+   "note": "escape 11 Jul 2015 (Wikipedia)"
+  },
+  {
+   "expr": "1.5",
+   "expect": "1.5",
+   "note": "tunnel 1.5 km (Wikipedia)"
+  },
+  {
+   "expr": "round(1.5/1.609, 2)",
+   "expect": "0.93",
+   "note": "1.5 km = 0.93 miles, so 'almost a mile'"
+  },
+  {
+   "expr": "round(181/30.44)",
+   "expect": "6",
+   "note": "11 Jul 2015 to 8 Jan 2016 = 181 days, about 6 months"
+  },
+  {
+   "expr": "1",
+   "expect": "1",
+   "note": "Los Mochis house watched for a month (NBC, attorney general)"
+  },
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "recapture 8 Jan 2016"
+  },
+  {
+   "expr": "2019",
+   "expect": "2019",
+   "note": "sentenced 17 Jul 2019"
+  },
+  {
+   "expr": "30",
+   "expect": "30",
+   "note": "life plus 30 years (DOJ)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-08T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He escaped a maximum security prison through a tunnel under his shower.\n\nIn July 2015, El Chapo vanished from Mexico's Altiplano prison through a 1.5 km tunnel with lights, air pipes and a motorcycle. On the run, he wanted a movie made about his life, and officials said his people contacted actresses and producers. In October, Sean Penn secretly met him for a Rolling Stone interview.\n\nMexico's attorney general said that wish to make a film opened a new line of investigation. On January 8, 2016, marines raided a house in Los Mochis, and police caught him on the highway in a stolen car. In 2019, a US court sentenced him to life plus 30 years.\n\nThe last mistake: he wanted to be famous.\n\nSources: Wikipedia, NBC News, Washington Times, AP, US Department of Justice.\n\nWould you have turned down the movie?\n\n#thelastmistake #elchapo #truecrime #narcos #casefiles",
+  "youtube_title": "El Chapo Was Caught Because He Wanted a Movie",
+  "youtube_description": "El Chapo escaped prison through a tunnel under his shower in 2015. Six months later he was caught, and Mexico's attorney general said his wish to make a film about his life, and his contacts with actresses and producers, opened a new line of investigation.\n\nSources:\n• Wikipedia, \"Joaquin 'El Chapo' Guzman\" (fetched Dec 8, 2026)\n• NBC News, \"Mexican drug kingpin El Chapo was trying to make biopic: official\" (fetched Dec 8, 2026)\n• Washington Times, \"Drug lord El Chapo's wish to make biopic led to his arrest\" (fetched Dec 8, 2026)\n• AP via WJLA, \"Mexico: Drug lord located thanks to interview with Sean Penn\" (fetched Dec 8, 2026)\n• US Department of Justice, \"Joaquin 'El Chapo' Guzman, Sinaloa Cartel Leader, Sentenced to Life in Prison Plus 30 Years\" (fetched Dec 8, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #ElChapo #Shorts"
+ }
+}
