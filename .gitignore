@@ -8,3 +8,4 @@ queue/*/sheet.png
 .changed
 __pycache__/
 *.pyc
+pipeline/scenes2d.py
