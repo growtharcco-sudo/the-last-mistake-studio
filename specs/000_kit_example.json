@@ -128,10 +128,10 @@
    "els": [
     {
      "type": "tape",
-     "text": "WHO IS DREAD PIRATE ROBERTS?",
-     "x": 1350.0,
+     "text": "WHO IS HE?",
+     "x": 930,
      "y": 300,
-     "w": 1800,
+     "w": 1120,
      "rot": 1.5,
      "at": -1,
      "pin": false

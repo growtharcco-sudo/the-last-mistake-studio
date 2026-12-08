@@ -85,7 +85,7 @@ def board_block(kind, s, b, nb, B):
     first = -1 if b == 0 else at()
     els = []; cam = None; cam_end = None; move = 0.55
     if kind == "suspect":
-        els.append({"type": "tape", "text": s.get("title", "WHO IS IT?"), "x": LX, "y": 300, "w": 1000, "rot": 1.5, "at": first, "pin": False})
+        els.append({"type": "tape", "text": s.get("title", "WHO IS IT?"), "x": LX, "y": 300, "w": 1120, "rot": 1.5, "at": first, "pin": False})
         p = {"type": "polaroid", "illo": s.get("illo", "hooded"), "w": 660, "label": s.get("label", "SUSPECT"), "x": LX, "y": 1080, "rot": 2, "at": first}
         p["pin"] = side_pin(p, "L"); els.append(p); B.sus = p; B.sus_pin = p["pin"]
         slots = [(LX + 230, 760, 110, -7, 11, INK), (LX, 1440, 92, 6, 4, RED), (LX, 1080, 112, -9, 5, RED)]
