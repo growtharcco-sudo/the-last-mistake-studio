@@ -1,0 +1,588 @@
+{
+ "id": "015_al_capone",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 015",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "Chicago's most notorious gangster. Prosecutors could never make his violence stick.",
+   "cap": "Chicago's most notorious gangster. Prosecutors could never make his violence stick.",
+   "pause": 0.22
+  },
+  {
+   "say": "So the government went after something else. His taxes.",
+   "cap": "So the government went after something else. His taxes.",
+   "pause": 0.22
+  },
+  {
+   "say": "And the case came down to two words in a ledger.",
+   "cap": "And the case came down to two words in a ledger.",
+   "pause": 0.4
+  },
+  {
+   "say": "Al Capone. Bootlegging, gambling, cash everywhere. And he never filed a tax return.",
+   "cap": "Al Capone. Bootlegging, gambling, cash everywhere. And he never filed a tax return.",
+   "pause": 0.4
+  },
+  {
+   "say": "In nineteen twenty seven, the Supreme Court ruled that illegal income can be taxed.",
+   "cap": "In 1927, the Supreme Court ruled that illegal income can be taxed.",
+   "pause": 0.4
+  },
+  {
+   "say": "Treasury agent Frank Wilson starts following the money.",
+   "cap": "Treasury agent Frank Wilson starts following the money.",
+   "pause": 0.4
+  },
+  {
+   "say": "Fall, nineteen thirty. Working late, Wilson finds an old ledger from Capone's gambling houses. One entry stops him.",
+   "cap": "Fall 1930. Working late, Wilson finds an old ledger from Capone's gambling houses. One entry stops him.",
+   "pause": 0.22
+  },
+  {
+   "say": "Frank paid seventeen thousand five hundred dollars, for Al.",
+   "cap": "\"Frank paid $17,500 for Al.\"",
+   "pause": 0.5
+  },
+  {
+   "say": "But who wrote it? Wilson studies the handwriting of Capone's associates.",
+   "cap": "But who wrote it? Wilson studies the handwriting of Capone's associates.",
+   "pause": 0.22
+  },
+  {
+   "say": "The match: a bookkeeper, Leslie Shumway.",
+   "cap": "The match: a bookkeeper, Leslie Shumway.",
+   "pause": 0.22
+  },
+  {
+   "say": "Wilson tracks him to a dog track in Miami, and persuades him to testify.",
+   "cap": "Wilson tracks him to a dog track in Miami, and persuades him to testify.",
+   "pause": 0.4
+  },
+  {
+   "say": "At trial, Shumway walks the jury through the gambling profits.",
+   "cap": "At trial, Shumway walks the jury through the gambling profits.",
+   "pause": 0.4
+  },
+  {
+   "say": "October seventeenth, nineteen thirty one. Guilty of tax evasion.",
+   "cap": "October 17, 1931. Guilty of tax evasion.",
+   "pause": 0.22
+  },
+  {
+   "say": "Eleven years in prison, including Alcatraz.",
+   "cap": "11 years in prison, including Alcatraz.",
+   "pause": 0.4
+  },
+  {
+   "say": "The most notorious gangster in Chicago, undone by two words in a ledger. For Al.",
+   "cap": "The most notorious gangster in Chicago, undone by two words in a ledger. For Al.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "UNTOUCHABLE?",
+     "x": 930,
+     "y": 300,
+     "w": 1120,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: SCARFACE",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "NO CASE",
+     "sub": "FOR VIOLENCE",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "TAX AGENTS",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "FOR AL",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 1.0
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 4,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "AL CAPONE  |  1920s",
+     "lines": [
+      "trade: bootlegging",
+      "plus: gambling",
+      "tax returns: NONE"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1474.0,
+      1880.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1474.0,
+      1880.0
+     ],
+     "at": 3,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "1927:",
+      "DIRTY $",
+      "IS TAXED"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 4,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "AGENT  |  TREASURY",
+     "lines": [
+      "agent: Frank Wilson",
+      "task: follow the money",
+      "problem: all cash"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 5,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      1880.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 5,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "LEDGER  |  1924 TO 1926",
+     "lines": [
+      "from: The Ship",
+      "gambling, Cicero",
+      "entry:",
+      "FRANK PAID $17,500",
+      "FOR AL"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 6,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 7,
+     "pin": [
+      1482.0,
+      2501.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1482.0,
+      2501.0
+     ],
+     "at": 6,
+     "delay": 1.2,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "card",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "HANDWRITING",
+     "lines": [
+      "samples: associates",
+      "checked: bank deposits",
+      "match: L. SHUMWAY"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 3360,
+     "rot": 2,
+     "at": 8,
+     "pin": [
+      1226.0,
+      3240.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1482.0,
+      2501.0
+     ],
+     "b": [
+      1226.0,
+      3240.0
+     ],
+     "at": 8,
+     "delay": 1.0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "AL CAPONE",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 11,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 14,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "GUILTY",
+     "sub": "OCT 17 1931",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 12,
+     "delay": 1.6
+    },
+    {
+     "type": "stamp",
+     "text": "11 YEARS",
+     "sub": "TAX EVASION",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 13,
+     "delay": 0.4
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2707.0,
+      2120.0,
+      2915.0
+     ],
+     "at": 14,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 016",
+     "at": 15,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 015: AL CAPONE",
+  "big": [
+   "CAUGHT BY",
+   "TWO WORDS"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Authorities could not build a strong enough case to prosecute his violent activities; indicted June 1931; convicted 17 Oct 1931 and sentenced to 11 years; served time in Atlanta and Alcatraz; Wilson found ledgers tracing payments to Capone",
+   "url": "https://www.history.com/articles/frank-wilson",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Fall 1930, working late, Wilson discovered a ledger; entry 'Frank paid $17,500 for Al'; Wilson compared handwriting of Capone's associates and checked bank deposits and voter registers; bookkeeper Leslie A. Shumway found at a Miami dog track and persuaded to testify; 1927 Supreme Court decision United States v. Sullivan made criminal income taxable",
+   "url": "https://en.wikipedia.org/wiki/Frank_J._Wilson",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Ledgers from The Ship, a Capone gambling house in Cicero, 1924 to 1926; Shumway, bookkeeper for Capone's Cicero gambling clubs, testified at the 1931 trial about the clubs' profits",
+   "url": "https://themobmuseum.org/blog/capone-tax-evasion-trial-90-years-ago-the-t-men-had-the-goods-on-mob-chief/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Capone was prosecuted for tax evasion principally because he never filed a tax return",
+   "url": "https://www.irs.gov/privacy-disclosure/historical-documents-relating-to-alphonse-al-capone-chicago",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "Prosecutors could never make his violence stick, so they went after his taxes.\n\nAl Capone never filed a tax return, and in 1927 the Supreme Court had ruled that illegal income can be taxed. In the fall of 1930, Treasury agent Frank Wilson found an old ledger from Capone's Cicero gambling houses with one entry: \"Frank paid $17,500 for Al.\" Wilson matched the handwriting to bookkeeper Leslie Shumway, tracked him to a Miami dog track and persuaded him to testify.\n\nOn October 17, 1931, Capone was convicted of tax evasion and sentenced to 11 years, part of it served in Alcatraz.\n\nThe last mistake: two words in a ledger, \"for Al\".\n\nSources: History.com, Wikipedia, The Mob Museum, IRS.\n\nShould tax law be the way to catch a gangster?\n\n#thelastmistake #truecrime #alcapone #history #casefiles",
+  "youtube_title": "Al Capone Was Caught by Two Words in a Ledger",
+  "youtube_description": "Al Capone was never convicted for his violence. A Treasury agent found an old gambling ledger with the entry \"Frank paid $17,500 for Al\", matched the handwriting to Capone's bookkeeper, and got him to testify. In 1931 Capone was convicted of tax evasion and sentenced to 11 years.\n\nSources:\n• History.com, \"Frank Wilson\" (fetched Dec 10, 2026)\n• Wikipedia, \"Frank J. Wilson\" (fetched Dec 10, 2026)\n• The Mob Museum, \"Capone tax evasion trial: 90 years ago, the T-Men had the goods on Mob chief\" (fetched Dec 10, 2026)\n• IRS, \"Historical Documents relating to Alphonse (Al) Capone, Chicago\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #AlCapone #Shorts"
+ },
+ "math": [
+  {
+   "expr": "1927",
+   "expect": "1927",
+   "note": "United States v. Sullivan (Wikipedia, Frank J. Wilson)"
+  },
+  {
+   "expr": "1930",
+   "expect": "1930",
+   "note": "ledger found in fall 1930 (Wikipedia)"
+  },
+  {
+   "expr": "17500",
+   "expect": "17500",
+   "note": "'Frank paid $17,500 for Al' (Wikipedia)"
+  },
+  {
+   "expr": "1926-1924",
+   "expect": "2",
+   "note": "ledger covers 1924 to 1926 (Mob Museum)"
+  },
+  {
+   "expr": "1931",
+   "expect": "1931",
+   "note": "trial and conviction year"
+  },
+  {
+   "expr": "17",
+   "expect": "17",
+   "note": "convicted 17 Oct 1931 (History.com)"
+  },
+  {
+   "expr": "11",
+   "expect": "11",
+   "note": "11 year sentence (History.com)"
+  },
+  {
+   "expr": "1+1",
+   "expect": "2",
+   "note": "'two words in a ledger': 'for' + 'Al'"
+  }
+ ]
+}

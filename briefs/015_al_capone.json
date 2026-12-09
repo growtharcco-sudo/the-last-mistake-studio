@@ -1,0 +1,259 @@
+{
+ "id": "015_al_capone",
+ "case": "015",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "Chicago's most notorious gangster. Prosecutors could never make his violence stick.",
+   "show": {
+    "kind": "suspect",
+    "title": "UNTOUCHABLE?",
+    "label": "SUSPECT: SCARFACE",
+    "stamps": [
+     {
+      "text": "NO CASE",
+      "sub": "FOR VIOLENCE",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.2
+     },
+     {
+      "text": "TAX AGENTS",
+      "at": 1,
+      "delay": 0.6
+     },
+     {
+      "text": "FOR AL",
+      "at": 2,
+      "delay": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the government went after something else. His taxes."
+  },
+  {
+   "say": "And the case came down to two words in a ledger."
+  },
+  {
+   "say": "Al Capone. Bootlegging, gambling, cash everywhere. And he never filed a tax return.",
+   "show": {
+    "kind": "card",
+    "title": "AL CAPONE  |  1920s",
+    "lines": [
+     "trade: bootlegging",
+     "plus: gambling",
+     "tax returns: NONE"
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 0,
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "In nineteen twenty seven, the Supreme Court ruled that illegal income can be taxed.",
+   "cap": "In 1927, the Supreme Court ruled that illegal income can be taxed.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "1927:",
+     "DIRTY $",
+     "IS TAXED"
+    ]
+   }
+  },
+  {
+   "say": "Treasury agent Frank Wilson starts following the money.",
+   "show": {
+    "kind": "card",
+    "title": "AGENT  |  TREASURY",
+    "lines": [
+     "agent: Frank Wilson",
+     "task: follow the money",
+     "problem: all cash"
+    ],
+    "red": [
+     2
+    ],
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Fall, nineteen thirty. Working late, Wilson finds an old ledger from Capone's gambling houses. One entry stops him.",
+   "cap": "Fall 1930. Working late, Wilson finds an old ledger from Capone's gambling houses. One entry stops him.",
+   "show": {
+    "kind": "card",
+    "title": "LEDGER  |  1924 TO 1926",
+    "font": "type",
+    "lines": [
+     "from: The Ship",
+     "gambling, Cicero",
+     "entry:",
+     "FRANK PAID $17,500",
+     "FOR AL"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 1,
+    "link_at": 0,
+    "link_delay": 1.2
+   }
+  },
+  {
+   "say": "Frank paid seventeen thousand five hundred dollars, for Al.",
+   "cap": "\"Frank paid $17,500 for Al.\"",
+   "pause": 0.5
+  },
+  {
+   "say": "But who wrote it? Wilson studies the handwriting of Capone's associates.",
+   "show": {
+    "kind": "card",
+    "title": "HANDWRITING",
+    "lines": [
+     "samples: associates",
+     "checked: bank deposits",
+     "match: L. SHUMWAY"
+    ],
+    "red": [
+     2
+    ],
+    "link_delay": 1.0
+   }
+  },
+  {
+   "say": "The match: a bookkeeper, Leslie Shumway."
+  },
+  {
+   "say": "Wilson tracks him to a dog track in Miami, and persuades him to testify."
+  },
+  {
+   "say": "At trial, Shumway walks the jury through the gambling profits.",
+   "show": {
+    "kind": "name",
+    "text": "AL CAPONE"
+   }
+  },
+  {
+   "say": "October seventeenth, nineteen thirty one. Guilty of tax evasion.",
+   "cap": "October 17, 1931. Guilty of tax evasion.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "GUILTY",
+      "sub": "OCT 17 1931",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.6
+     },
+     {
+      "text": "11 YEARS",
+      "sub": "TAX EVASION",
+      "at": 1,
+      "delay": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Eleven years in prison, including Alcatraz.",
+   "cap": "11 years in prison, including Alcatraz."
+  },
+  {
+   "say": "The most notorious gangster in Chicago, undone by two words in a ledger. For Al.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 016"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 015: AL CAPONE",
+  "big": [
+   "CAUGHT BY",
+   "TWO WORDS"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Authorities could not build a strong enough case to prosecute his violent activities; indicted June 1931; convicted 17 Oct 1931 and sentenced to 11 years; served time in Atlanta and Alcatraz; Wilson found ledgers tracing payments to Capone",
+   "url": "https://www.history.com/articles/frank-wilson",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Fall 1930, working late, Wilson discovered a ledger; entry 'Frank paid $17,500 for Al'; Wilson compared handwriting of Capone's associates and checked bank deposits and voter registers; bookkeeper Leslie A. Shumway found at a Miami dog track and persuaded to testify; 1927 Supreme Court decision United States v. Sullivan made criminal income taxable",
+   "url": "https://en.wikipedia.org/wiki/Frank_J._Wilson",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Ledgers from The Ship, a Capone gambling house in Cicero, 1924 to 1926; Shumway, bookkeeper for Capone's Cicero gambling clubs, testified at the 1931 trial about the clubs' profits",
+   "url": "https://themobmuseum.org/blog/capone-tax-evasion-trial-90-years-ago-the-t-men-had-the-goods-on-mob-chief/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Capone was prosecuted for tax evasion principally because he never filed a tax return",
+   "url": "https://www.irs.gov/privacy-disclosure/historical-documents-relating-to-alphonse-al-capone-chicago",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1927",
+   "expect": "1927",
+   "note": "United States v. Sullivan (Wikipedia, Frank J. Wilson)"
+  },
+  {
+   "expr": "1930",
+   "expect": "1930",
+   "note": "ledger found in fall 1930 (Wikipedia)"
+  },
+  {
+   "expr": "17500",
+   "expect": "17500",
+   "note": "'Frank paid $17,500 for Al' (Wikipedia)"
+  },
+  {
+   "expr": "1926-1924",
+   "expect": "2",
+   "note": "ledger covers 1924 to 1926 (Mob Museum)"
+  },
+  {
+   "expr": "1931",
+   "expect": "1931",
+   "note": "trial and conviction year"
+  },
+  {
+   "expr": "17",
+   "expect": "17",
+   "note": "convicted 17 Oct 1931 (History.com)"
+  },
+  {
+   "expr": "11",
+   "expect": "11",
+   "note": "11 year sentence (History.com)"
+  },
+  {
+   "expr": "1+1",
+   "expect": "2",
+   "note": "'two words in a ledger': 'for' + 'Al'"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "Prosecutors could never make his violence stick, so they went after his taxes.\n\nAl Capone never filed a tax return, and in 1927 the Supreme Court had ruled that illegal income can be taxed. In the fall of 1930, Treasury agent Frank Wilson found an old ledger from Capone's Cicero gambling houses with one entry: \"Frank paid $17,500 for Al.\" Wilson matched the handwriting to bookkeeper Leslie Shumway, tracked him to a Miami dog track and persuaded him to testify.\n\nOn October 17, 1931, Capone was convicted of tax evasion and sentenced to 11 years, part of it served in Alcatraz.\n\nThe last mistake: two words in a ledger, \"for Al\".\n\nSources: History.com, Wikipedia, The Mob Museum, IRS.\n\nShould tax law be the way to catch a gangster?\n\n#thelastmistake #truecrime #alcapone #history #casefiles",
+  "youtube_title": "Al Capone Was Caught by Two Words in a Ledger",
+  "youtube_description": "Al Capone was never convicted for his violence. A Treasury agent found an old gambling ledger with the entry \"Frank paid $17,500 for Al\", matched the handwriting to Capone's bookkeeper, and got him to testify. In 1931 Capone was convicted of tax evasion and sentenced to 11 years.\n\nSources:\n• History.com, \"Frank Wilson\" (fetched Dec 10, 2026)\n• Wikipedia, \"Frank J. Wilson\" (fetched Dec 10, 2026)\n• The Mob Museum, \"Capone tax evasion trial: 90 years ago, the T-Men had the goods on Mob chief\" (fetched Dec 10, 2026)\n• IRS, \"Historical Documents relating to Alphonse (Al) Capone, Chicago\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #AlCapone #Shorts"
+ }
+}
