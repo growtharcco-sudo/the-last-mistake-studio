@@ -31,6 +31,7 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 007] Bitfinex hack: Ilya Lichtenstein and Heather Morgan. Stolen coins traced to accounts in their own names.
 - [used 006] Hushpuppi (Ramon Abbas): an Instagram life of luxury that let investigators match accounts and places.
 - [used 010] Kevin Mitnick: tracked through his mobile phone signal after hacking a security researcher.
+- [used 016] Roman Seleznev ("Track2", 2014): Russian card hacker taken into custody on vacation in the Maldives.
 - Victor Lustig: "sold" the Eiffel Tower; caught later over counterfeit money.
 - The Bling Ring: posted the stolen goods and hangouts on social media.
 - [used 014] Capital One hack (2019): Paige Thompson ("erratic") posted about the theft on GitHub, on a page linked to her name and resume.

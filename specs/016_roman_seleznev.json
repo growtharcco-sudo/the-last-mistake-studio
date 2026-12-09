@@ -1,0 +1,598 @@
+{
+ "id": "016_roman_seleznev",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 016",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "He stole millions of credit card numbers from American businesses, from Russia.",
+   "cap": "He stole millions of credit card numbers from American businesses, from Russia.",
+   "pause": 0.22
+  },
+  {
+   "say": "Reportedly, he avoided any country with a US extradition treaty.",
+   "cap": "Reportedly, he avoided any country with a US extradition treaty.",
+   "pause": 0.22
+  },
+  {
+   "say": "Then he booked a holiday.",
+   "cap": "Then he booked a holiday.",
+   "pause": 0.4
+  },
+  {
+   "say": "Roman Seleznev, from Vladivostok. Online, he called himself Track2.",
+   "cap": "Roman Seleznev, from Vladivostok. Online, he called himself \"Track2\".",
+   "pause": 0.22
+  },
+  {
+   "say": "Prosecutors said he hacked the card systems of more than five hundred US businesses.",
+   "cap": "Prosecutors said he hacked the card systems of more than 500 US businesses.",
+   "pause": 0.4
+  },
+  {
+   "say": "Restaurants and pizza parlors. One Seattle restaurant was forced into bankruptcy.",
+   "cap": "Restaurants and pizza parlors. One Seattle restaurant was forced into bankruptcy.",
+   "pause": 0.4
+  },
+  {
+   "say": "More than one hundred sixty nine million dollars in losses.",
+   "cap": "More than $169 million in losses.",
+   "pause": 0.4
+  },
+  {
+   "say": "July twenty fourteen. Seleznev flies to the Maldives, on vacation.",
+   "cap": "July 2014. Seleznev flies to the Maldives, on vacation.",
+   "pause": 0.22
+  },
+  {
+   "say": "Reportedly, he asked whether the US had an extradition treaty with the Maldives.",
+   "cap": "Reportedly, he asked whether the US had an extradition treaty with the Maldives.",
+   "pause": 0.22
+  },
+  {
+   "say": "It didn't matter. US authorities had reportedly made a secret deal with the Maldives.",
+   "cap": "It didn't matter. US authorities had reportedly made a secret deal with the Maldives.",
+   "pause": 0.5
+  },
+  {
+   "say": "He's taken into custody, then flown to Guam and on to Washington state.",
+   "cap": "He's taken into custody, then flown to Guam and on to Washington state.",
+   "pause": 0.4
+  },
+  {
+   "say": "His laptop held more than one point seven million stolen credit card numbers.",
+   "cap": "His laptop held more than 1.7 million stolen credit card numbers.",
+   "pause": 0.4
+  },
+  {
+   "say": "August twenty sixteen: guilty on thirty eight counts.",
+   "cap": "August 2016: guilty on 38 counts.",
+   "pause": 0.22
+  },
+  {
+   "say": "The sentence: twenty seven years in prison.",
+   "cap": "The sentence: 27 years in prison.",
+   "pause": 0.4
+  },
+  {
+   "say": "Years out of reach. Caught because he went on holiday.",
+   "cap": "Years out of reach. Caught because he went on holiday.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "OUT OF REACH?",
+     "x": 930,
+     "y": 300,
+     "w": 1120,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: TRACK2",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "$169 MILLION",
+     "sub": "IN LOSSES",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "OUT OF REACH",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "ONE HOLIDAY",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 0.4
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "TRACK2  |  2009 TO 2013",
+     "lines": [
+      "name: R. Seleznev",
+      "home: Vladivostok",
+      "target: card readers"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1474.0,
+      1880.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1474.0,
+      1880.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "1 GRILL",
+      "WENT",
+      "UNDER"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 5,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "DAMAGE",
+     "lines": [
+      "businesses: 500+",
+      "institutions: ~3,700",
+      "losses: $169 million"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 6,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      1880.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 6,
+     "delay": 1.2,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 10,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "TRAVEL  |  JUL 2014",
+     "lines": [
+      "to: the Maldives",
+      "why: vacation",
+      "worry: extradition",
+      "TAKEN INTO",
+      "CUSTODY"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 7,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 9,
+     "pin": [
+      1482.0,
+      2501.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1482.0,
+      2501.0
+     ],
+     "at": 7,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "ROMAN SELEZNEV",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 10,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "photo",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "laptop",
+     "w": 600,
+     "label": "EXHIBIT: LAPTOP",
+     "x": 930,
+     "y": 3360,
+     "rot": 4,
+     "at": 11,
+     "pin": [
+      1198.0,
+      3098.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1482.0,
+      2501.0
+     ],
+     "b": [
+      1198.0,
+      3098.0
+     ],
+     "at": 11,
+     "delay": 0.6,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "1.7 MILLION",
+     "sub": "CARD NUMBERS",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 970,
+     "y": 3330,
+     "at": 11,
+     "delay": 2.2
+    }
+   ]
+  },
+  {
+   "until": 14,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "GUILTY",
+     "sub": "38 COUNTS, 2016",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 12,
+     "delay": 0.8
+    },
+    {
+     "type": "stamp",
+     "text": "27 YEARS",
+     "sub": "APRIL 2017",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 13,
+     "delay": 0.3
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2707.0,
+      2120.0,
+      2915.0
+     ],
+     "at": 14,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 017",
+     "at": 15,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 016: TRACK2",
+  "big": [
+   "CAUGHT ON",
+   "HOLIDAY"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Roman Seleznev aka Track2, 32, of Vladivostok; between Oct 2009 and Oct 2013 hacked point-of-sale systems of more than 500 US businesses including restaurants and pizza parlors; Broadway Grill in Seattle forced into bankruptcy; about 3,700 financial institutions, more than $169 million in losses; taken into custody July 2014 in the Maldives; laptop held more than 1.7 million card numbers; convicted 25 Aug 2016 on 38 counts; sentenced 21 Apr 2017 to 27 years",
+   "url": "https://www.justice.gov/opa/pr/russian-cyber-criminal-sentenced-27-years-prison-hacking-and-credit-card-fraud-scheme",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Taken into custody while vacationing in the Maldives in July 2014",
+   "url": "https://www.secretservice.gov/press/releases/2017/04/10-year-us-secret-service-cyber-crime-investigation-culminates-27-year",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Reportedly avoided countries with US extradition treaties and asked whether the US had one with the Maldives; US authorities negotiated a secret deal with the Maldivian government; flown to Guam for more than a month, then Washington state",
+   "url": "https://krebsonsecurity.com/2017/04/the-backstory-behind-carder-kingpin-roman-seleznevs-record-27-year-prison-sentence/",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He stole millions of credit card numbers from American businesses while living in Russia, out of reach.\n\nRoman Seleznev, known online as \"Track2\", hacked the card systems of more than 500 US businesses, prosecutors said, including restaurants and pizza parlors. About 3,700 financial institutions were hit, with more than $169 million in losses. Reportedly, he avoided countries with a US extradition treaty.\n\nIn July 2014 he went on vacation to the Maldives and was taken into custody there, after what was reported as a secret deal between US authorities and the Maldives government. His laptop held more than 1.7 million stolen card numbers. In 2017 he was sentenced to 27 years.\n\nThe last mistake: one holiday.\n\nSources: US Department of Justice, US Secret Service, KrebsOnSecurity.\n\nWould you have risked the trip?\n\n#thelastmistake #truecrime #hacker #cybercrime #casefiles",
+  "youtube_title": "The Russian Hacker Who Got Caught on Holiday",
+  "youtube_description": "Roman Seleznev, known as Track2, hacked the card systems of more than 500 US businesses from Russia, prosecutors said, causing more than $169 million in losses. In July 2014 he flew to the Maldives on vacation and was taken into custody. He was sentenced to 27 years.\n\nSources:\n• US Department of Justice, \"Russian Cyber-Criminal Sentenced to 27 Years in Prison for Hacking and Credit Card Fraud Scheme\" (fetched Dec 10, 2026)\n• US Secret Service, \"10-Year U.S. Secret Service Cyber Crime Investigation Culminates in 27-Year Sentence\" (fetched Dec 10, 2026)\n• KrebsOnSecurity, \"The Backstory Behind Carder Kingpin Roman Seleznev's Record 27-Year Prison Sentence\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Hacker #Shorts"
+ },
+ "math": [
+  {
+   "expr": "169e6",
+   "expect": "169e6",
+   "note": "more than $169 million in losses (DOJ)"
+  },
+  {
+   "expr": "500",
+   "expect": "500",
+   "note": "more than 500 US businesses (DOJ)"
+  },
+  {
+   "expr": "3700",
+   "expect": "3700",
+   "note": "about 3,700 financial institutions (DOJ)"
+  },
+  {
+   "expr": "2013-2009",
+   "expect": "4",
+   "note": "scheme Oct 2009 to Oct 2013 (DOJ)"
+  },
+  {
+   "expr": "2014",
+   "expect": "2014",
+   "note": "custody in the Maldives, July 2014"
+  },
+  {
+   "expr": "1.7e6",
+   "expect": "1.7e6",
+   "note": "more than 1.7 million card numbers on the laptop (DOJ)"
+  },
+  {
+   "expr": "10+8+9+9+2",
+   "expect": "38",
+   "note": "38 counts (DOJ count breakdown)"
+  },
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "conviction 25 Aug 2016"
+  },
+  {
+   "expr": "27",
+   "expect": "27",
+   "note": "27 year sentence, 21 Apr 2017 (DOJ)"
+  },
+  {
+   "expr": "2017",
+   "expect": "2017",
+   "note": "sentence year"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "id": "016_roman_seleznev",
+ "case": "016",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "He stole millions of credit card numbers from American businesses, from Russia.",
+   "show": {
+    "kind": "suspect",
+    "title": "OUT OF REACH?",
+    "label": "SUSPECT: TRACK2",
+    "stamps": [
+     {
+      "text": "$169 MILLION",
+      "sub": "IN LOSSES",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.0
+     },
+     {
+      "text": "OUT OF REACH",
+      "at": 1,
+      "delay": 0.3
+     },
+     {
+      "text": "ONE HOLIDAY",
+      "at": 2,
+      "delay": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Reportedly, he avoided any country with a US extradition treaty."
+  },
+  {
+   "say": "Then he booked a holiday."
+  },
+  {
+   "say": "Roman Seleznev, from Vladivostok. Online, he called himself Track2.",
+   "cap": "Roman Seleznev, from Vladivostok. Online, he called himself \"Track2\".",
+   "show": {
+    "kind": "card",
+    "title": "TRACK2  |  2009 TO 2013",
+    "lines": [
+     "name: R. Seleznev",
+     "home: Vladivostok",
+     "target: card readers"
+    ],
+    "red": [
+     2
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Prosecutors said he hacked the card systems of more than five hundred US businesses.",
+   "cap": "Prosecutors said he hacked the card systems of more than 500 US businesses."
+  },
+  {
+   "say": "Restaurants and pizza parlors. One Seattle restaurant was forced into bankruptcy.",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "1 GRILL",
+     "WENT",
+     "UNDER"
+    ]
+   }
+  },
+  {
+   "say": "More than one hundred sixty nine million dollars in losses.",
+   "cap": "More than $169 million in losses.",
+   "show": {
+    "kind": "card",
+    "title": "DAMAGE",
+    "lines": [
+     "businesses: 500+",
+     "institutions: ~3,700",
+     "losses: $169 million"
+    ],
+    "red": [
+     2
+    ],
+    "link_delay": 1.2
+   }
+  },
+  {
+   "say": "July twenty fourteen. Seleznev flies to the Maldives, on vacation.",
+   "cap": "July 2014. Seleznev flies to the Maldives, on vacation.",
+   "show": {
+    "kind": "card",
+    "title": "TRAVEL  |  JUL 2014",
+    "font": "type",
+    "lines": [
+     "to: the Maldives",
+     "why: vacation",
+     "worry: extradition",
+     "TAKEN INTO",
+     "CUSTODY"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 3,
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Reportedly, he asked whether the US had an extradition treaty with the Maldives."
+  },
+  {
+   "say": "It didn't matter. US authorities had reportedly made a secret deal with the Maldives.",
+   "pause": 0.5
+  },
+  {
+   "say": "He's taken into custody, then flown to Guam and on to Washington state.",
+   "show": {
+    "kind": "name",
+    "text": "ROMAN SELEZNEV"
+   }
+  },
+  {
+   "say": "His laptop held more than one point seven million stolen credit card numbers.",
+   "cap": "His laptop held more than 1.7 million stolen credit card numbers.",
+   "show": {
+    "kind": "photo",
+    "illo": "laptop",
+    "label": "EXHIBIT: LAPTOP",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "1.7 MILLION",
+     "sub": "CARD NUMBERS",
+     "at": 0,
+     "delay": 2.2
+    }
+   }
+  },
+  {
+   "say": "August twenty sixteen: guilty on thirty eight counts.",
+   "cap": "August 2016: guilty on 38 counts.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "GUILTY",
+      "sub": "38 COUNTS, 2016",
+      "color": "ink",
+      "at": 0,
+      "delay": 0.8
+     },
+     {
+      "text": "27 YEARS",
+      "sub": "APRIL 2017",
+      "at": 1,
+      "delay": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "say": "The sentence: twenty seven years in prison.",
+   "cap": "The sentence: 27 years in prison."
+  },
+  {
+   "say": "Years out of reach. Caught because he went on holiday.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 017"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 016: TRACK2",
+  "big": [
+   "CAUGHT ON",
+   "HOLIDAY"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Roman Seleznev aka Track2, 32, of Vladivostok; between Oct 2009 and Oct 2013 hacked point-of-sale systems of more than 500 US businesses including restaurants and pizza parlors; Broadway Grill in Seattle forced into bankruptcy; about 3,700 financial institutions, more than $169 million in losses; taken into custody July 2014 in the Maldives; laptop held more than 1.7 million card numbers; convicted 25 Aug 2016 on 38 counts; sentenced 21 Apr 2017 to 27 years",
+   "url": "https://www.justice.gov/opa/pr/russian-cyber-criminal-sentenced-27-years-prison-hacking-and-credit-card-fraud-scheme",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Taken into custody while vacationing in the Maldives in July 2014",
+   "url": "https://www.secretservice.gov/press/releases/2017/04/10-year-us-secret-service-cyber-crime-investigation-culminates-27-year",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Reportedly avoided countries with US extradition treaties and asked whether the US had one with the Maldives; US authorities negotiated a secret deal with the Maldivian government; flown to Guam for more than a month, then Washington state",
+   "url": "https://krebsonsecurity.com/2017/04/the-backstory-behind-carder-kingpin-roman-seleznevs-record-27-year-prison-sentence/",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "169e6",
+   "expect": "169e6",
+   "note": "more than $169 million in losses (DOJ)"
+  },
+  {
+   "expr": "500",
+   "expect": "500",
+   "note": "more than 500 US businesses (DOJ)"
+  },
+  {
+   "expr": "3700",
+   "expect": "3700",
+   "note": "about 3,700 financial institutions (DOJ)"
+  },
+  {
+   "expr": "2013-2009",
+   "expect": "4",
+   "note": "scheme Oct 2009 to Oct 2013 (DOJ)"
+  },
+  {
+   "expr": "2014",
+   "expect": "2014",
+   "note": "custody in the Maldives, July 2014"
+  },
+  {
+   "expr": "1.7e6",
+   "expect": "1.7e6",
+   "note": "more than 1.7 million card numbers on the laptop (DOJ)"
+  },
+  {
+   "expr": "10+8+9+9+2",
+   "expect": "38",
+   "note": "38 counts (DOJ count breakdown)"
+  },
+  {
+   "expr": "2016",
+   "expect": "2016",
+   "note": "conviction 25 Aug 2016"
+  },
+  {
+   "expr": "27",
+   "expect": "27",
+   "note": "27 year sentence, 21 Apr 2017 (DOJ)"
+  },
+  {
+   "expr": "2017",
+   "expect": "2017",
+   "note": "sentence year"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-11T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He stole millions of credit card numbers from American businesses while living in Russia, out of reach.\n\nRoman Seleznev, known online as \"Track2\", hacked the card systems of more than 500 US businesses, prosecutors said, including restaurants and pizza parlors. About 3,700 financial institutions were hit, with more than $169 million in losses. Reportedly, he avoided countries with a US extradition treaty.\n\nIn July 2014 he went on vacation to the Maldives and was taken into custody there, after what was reported as a secret deal between US authorities and the Maldives government. His laptop held more than 1.7 million stolen card numbers. In 2017 he was sentenced to 27 years.\n\nThe last mistake: one holiday.\n\nSources: US Department of Justice, US Secret Service, KrebsOnSecurity.\n\nWould you have risked the trip?\n\n#thelastmistake #truecrime #hacker #cybercrime #casefiles",
+  "youtube_title": "The Russian Hacker Who Got Caught on Holiday",
+  "youtube_description": "Roman Seleznev, known as Track2, hacked the card systems of more than 500 US businesses from Russia, prosecutors said, causing more than $169 million in losses. In July 2014 he flew to the Maldives on vacation and was taken into custody. He was sentenced to 27 years.\n\nSources:\n• US Department of Justice, \"Russian Cyber-Criminal Sentenced to 27 Years in Prison for Hacking and Credit Card Fraud Scheme\" (fetched Dec 10, 2026)\n• US Secret Service, \"10-Year U.S. Secret Service Cyber Crime Investigation Culminates in 27-Year Sentence\" (fetched Dec 10, 2026)\n• KrebsOnSecurity, \"The Backstory Behind Carder Kingpin Roman Seleznev's Record 27-Year Prison Sentence\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Hacker #Shorts"
+ }
+}
