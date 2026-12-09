@@ -17,7 +17,7 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 012] Joaquin "El Chapo" Guzman (2016): contact with actors and producers about a film of his life helped track him.
 - Al Capone (1931): never charged for the violence; convicted of tax evasion from his own spending records.
 - Frank Abagnale ("Catch Me If You Can"): a former girlfriend tipped off police. Check carefully: much of his story is disputed.
-- Bernie Madoff (2008): told his sons the business was "one big lie", and they reported him.
+- [used 013] Bernie Madoff (2008): told his sons the business was "one big lie", and they reported him.
 - Whitey Bulger (2011): FBI ads aimed at his girlfriend's habits; a neighbour recognised her.
 - Ted Kaczynski (Unabomber, 1996): his manifesto was published, and his brother recognised the writing style.
 - John McAfee / Vice photo (2012): a magazine photo's metadata revealed his location in Guatemala.

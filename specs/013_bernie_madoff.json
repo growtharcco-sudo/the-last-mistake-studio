@@ -1,0 +1,620 @@
+{
+ "id": "013_bernie_madoff",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 013",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "Wall Street trusted him with billions. For years, nobody stopped him.",
+   "cap": "Wall Street trusted him with billions. For years, nobody stopped him.",
+   "pause": 0.22
+  },
+  {
+   "say": "Then he made one confession, to the wrong people.",
+   "cap": "Then he made one confession, to the wrong people.",
+   "pause": 0.22
+  },
+  {
+   "say": "His own sons.",
+   "cap": "His own sons.",
+   "pause": 0.4
+  },
+  {
+   "say": "Bernie Madoff. Nearly fifty years in business on Wall Street.",
+   "cap": "Bernie Madoff. Nearly 50 years in business on Wall Street.",
+   "pause": 0.22
+  },
+  {
+   "say": "His clients got smooth, steady gains, month after month.",
+   "cap": "His clients got smooth, steady gains, month after month.",
+   "pause": 0.4
+  },
+  {
+   "say": "Skeptics said the returns were too steady to be real.",
+   "cap": "Skeptics said the returns were too steady to be real.",
+   "pause": 0.4
+  },
+  {
+   "say": "Since the late nineties, fraud investigator Harry Markopolos kept warning the S E C.",
+   "cap": "Since the late 1990s, fraud investigator Harry Markopolos kept warning the SEC.",
+   "pause": 0.4
+  },
+  {
+   "say": "Then twenty oh eight. Markets crash, and clients want their money back.",
+   "cap": "Then 2008. Markets crash, and clients want their money back.",
+   "pause": 0.4
+  },
+  {
+   "say": "December twenty oh eight. Madoff sits down with his two sons.",
+   "cap": "December 2008. Madoff sits down with his two sons.",
+   "pause": 0.22
+  },
+  {
+   "say": "He tells them the business is all just one big lie.",
+   "cap": "He tells them the business is all just one big lie.",
+   "pause": 0.22
+  },
+  {
+   "say": "At least fifty billion dollars, gone.",
+   "cap": "At least $50 billion, gone.",
+   "pause": 0.5
+  },
+  {
+   "say": "And his sons call a lawyer, who calls federal authorities.",
+   "cap": "And his sons call a lawyer, who calls federal authorities.",
+   "pause": 0.4
+  },
+  {
+   "say": "The next day, December eleventh, federal agents arrest him.",
+   "cap": "The next day, December 11, federal agents arrest him.",
+   "pause": 0.4
+  },
+  {
+   "say": "An agent writes that Madoff said there was no innocent explanation.",
+   "cap": "An agent writes that Madoff said there was no innocent explanation.",
+   "pause": 0.4
+  },
+  {
+   "say": "March twenty oh nine, he pleads guilty. The sentence: one hundred fifty years.",
+   "cap": "March 2009, he pleads guilty. The sentence: 150 years.",
+   "pause": 0.22
+  },
+  {
+   "say": "He died in prison in twenty twenty one.",
+   "cap": "He died in prison in 2021.",
+   "pause": 0.4
+  },
+  {
+   "say": "Regulators missed him for years. His own sons turned him in.",
+   "cap": "Regulators missed him for years. His own sons turned him in.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO STOPS HIM?",
+     "x": 930,
+     "y": 300,
+     "w": 1120,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: B. MADOFF",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "$50 BILLION",
+     "sub": "GONE",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 0.8
+    },
+    {
+     "type": "stamp",
+     "text": "NO ARREST",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.3
+    },
+    {
+     "type": "stamp",
+     "text": "HIS OWN SONS",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 0.6
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "MADOFF SECURITIES",
+     "lines": [
+      "founder: Bernie Madoff",
+      "in business: ~50 yrs",
+      "gains: every month"
+     ],
+     "line_font": "hand",
+     "red": [],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1474.0,
+      1880.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1474.0,
+      1880.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "TOO",
+      "STEADY",
+      "REAL?"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 5,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "WARNINGS  |  SEC",
+     "lines": [
+      "from: H. Markopolos",
+      "since: late 1990s",
+      "result: NOTHING"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 6,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      1880.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 6,
+     "delay": 1.0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 8,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "CRASH  |  2008",
+     "lines": [
+      "markets: crashing",
+      "clients: want cash",
+      "the money: GONE"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": -2,
+     "at": 7,
+     "pin": [
+      1474.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1474.0,
+      2560.0
+     ],
+     "at": 7,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "card",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "CONFESSION  |  DEC 2008",
+     "lines": [
+      "to: his two sons",
+      "\"one big lie\"",
+      "lost: $50 billion",
+      "SONS CALL",
+      "A LAWYER"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 3360,
+     "rot": 0,
+     "at": 8,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 11,
+     "pin": [
+      1218.0,
+      3181.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      2560.0
+     ],
+     "b": [
+      1218.0,
+      3181.0
+     ],
+     "at": 8,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "BERNIE MADOFF",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 12,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 14,
+   "kind": "note",
+   "cam": [
+    1390.0,
+    3968.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "NO",
+      "EXCUSE"
+     ],
+     "w": 540,
+     "x": 1390.0,
+     "y": 3990,
+     "rot": -3,
+     "at": 13,
+     "delay": 0.2,
+     "pin": [
+      1390.0,
+      3835.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 16,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "GUILTY",
+     "sub": "MARCH 2009",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 14,
+     "delay": 0.4
+    },
+    {
+     "type": "stamp",
+     "text": "150 YEARS",
+     "sub": "JUNE 2009",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 14,
+     "delay": 2.6
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2480.0,
+    0.3870967741935484
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      548.0,
+      3387.0,
+      1280.0,
+      3595.0
+     ],
+     "at": 16,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 014",
+     "at": 17,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4960
+ ],
+ "cover": {
+  "kicker": "CASE 013: BERNIE MADOFF",
+  "big": [
+   "TURNED IN",
+   "BY HIS SONS"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Madoff revealed to his brother and two sons that the advisory business was a fraud; the sons turned him in to federal authorities, who arrested him at his New York City apartment on 11 Dec 2008; Markopolos warned the SEC since the late 1990s; pleaded guilty 12 Mar 2009 to 11 counts; sentenced 29 Jun 2009 to 150 years; died in prison April 2021",
+   "url": "https://www.history.com/this-day-in-history/december-11/billionaire-conman-bernard-madoff-arrested",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "He told his sons the business was 'all just one big lie' and that he had lost at least $50 billion; the sons contacted their lawyer, who contacted federal authorities; 'There is no innocent explanation,' per the FBI agent's complaint; in business nearly 50 years; long skepticism about steady monthly gains",
+   "url": "https://www.propublica.org/article/losses-unknown-from-madoffs-one-big-lie-1212",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-10T07:30:00+05:30",
+  "slot": "morning",
+  "instagram_caption": "Wall Street trusted him with billions, and for years nobody stopped him.\n\nBernie Madoff promised smooth, steady gains month after month. Skeptics doubted it, and fraud investigator Harry Markopolos warned the SEC for years. Then the 2008 crash hit, clients wanted their money back, and the money wasn't there.\n\nIn December 2008 Madoff told his two sons the business was \"all just one big lie\". They called a lawyer, who called federal authorities, and he was arrested the next day, December 11. He pleaded guilty in March 2009 and was sentenced to 150 years.\n\nThe last mistake: he confessed to his own sons.\n\nSources: History.com, ProPublica.\n\nWould you have turned in your own father?\n\n#thelastmistake #truecrime #berniemadoff #fraud #casefiles",
+  "youtube_title": "Bernie Madoff Was Turned In by His Own Sons",
+  "youtube_description": "For years, Bernie Madoff ran what the criminal complaint called a giant Ponzi scheme while regulators missed the warnings. In December 2008 he confessed to his two sons that the business was one big lie. They went to a lawyer, and federal agents arrested him the next day.\n\nSources:\n• History.com, \"Billionaire conman Bernard Madoff arrested\" (fetched Dec 10, 2026)\n• ProPublica, \"Losses Unknown From Madoff's 'One Big Lie'\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Madoff #Shorts"
+ },
+ "math": [
+  {
+   "expr": "50e9",
+   "expect": "50e9",
+   "note": "at least $50 billion lost, what Madoff told his sons (ProPublica, citing the complaint)"
+  },
+  {
+   "expr": "50",
+   "expect": "50",
+   "note": "in business nearly 50 years (ProPublica, Dec 2008)"
+  },
+  {
+   "expr": "1990",
+   "expect": "1990",
+   "note": "Markopolos warnings since the late 1990s (History.com)"
+  },
+  {
+   "expr": "2008",
+   "expect": "2008",
+   "note": "confession and arrest year"
+  },
+  {
+   "expr": "11",
+   "expect": "11",
+   "note": "arrested 11 Dec 2008 (History.com)"
+  },
+  {
+   "expr": "2009",
+   "expect": "2009",
+   "note": "guilty plea 12 Mar 2009, sentence 29 Jun 2009 (History.com)"
+  },
+  {
+   "expr": "150",
+   "expect": "150",
+   "note": "150 year sentence (History.com)"
+  },
+  {
+   "expr": "2021",
+   "expect": "2021",
+   "note": "died in prison, April 2021 (History.com)"
+  },
+  {
+   "expr": "2",
+   "expect": "2",
+   "note": "his two sons"
+  }
+ ]
+}
