@@ -1,0 +1,282 @@
+{
+ "id": "014_capital_one_hack",
+ "case": "014",
+ "style": "board",
+ "series": "The Last Mistake",
+ "speed": 0.95,
+ "beats": [
+  {
+   "say": "She stole the personal data of a hundred million Americans. Then she posted about it.",
+   "cap": "She stole the personal data of 100 million Americans. Then she posted about it.",
+   "show": {
+    "kind": "suspect",
+    "title": "WHO IS ERRATIC?",
+    "label": "SUSPECT: ERRATIC",
+    "stamps": [
+     {
+      "text": "100 MILLION",
+      "sub": "AMERICANS",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.0
+     },
+     {
+      "text": "HACKED",
+      "at": 1,
+      "delay": 0.2
+     },
+     {
+      "text": "ONE GITHUB POST",
+      "at": 2,
+      "delay": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "say": "She hid behind Tor and a VPN."
+  },
+  {
+   "say": "And still, the trail led to her own name."
+  },
+  {
+   "say": "Twenty nineteen. The target: the bank Capital One.",
+   "cap": "2019. The target: the bank Capital One.",
+   "show": {
+    "kind": "card",
+    "title": "TARGET  |  CAPITAL ONE",
+    "lines": [
+     "US: 100 million people",
+     "Canada: 6 million",
+     "data: 2005 to 2019"
+    ],
+    "link_at": 0,
+    "link_delay": 0.8
+   }
+  },
+  {
+   "say": "Names, addresses, credit scores, Social Security numbers, bank account numbers."
+  },
+  {
+   "say": "The way in, prosecutors said: a misconfigured web application firewall.",
+   "show": {
+    "kind": "card",
+    "title": "THE WAY IN",
+    "lines": [
+     "door: a firewall",
+     "status: misconfigured",
+     "data: copied out"
+    ],
+    "red": [
+     1
+    ],
+    "link_delay": 1.0
+   }
+  },
+  {
+   "say": "Online, the hacker called herself erratic.",
+   "cap": "Online, the hacker called herself \"erratic\".",
+   "show": {
+    "kind": "note",
+    "lines": [
+     "ALIAS:",
+     "ERRATIC"
+    ]
+   }
+  },
+  {
+   "say": "But she posted about the theft on GitHub.",
+   "show": {
+    "kind": "card",
+    "title": "POST  |  GITHUB",
+    "font": "type",
+    "lines": [
+     "user: erratic",
+     "post: the theft",
+     "linked to:",
+     "HER NAME",
+     "HER RESUME"
+    ],
+    "hidden": [
+     3,
+     4
+    ],
+    "reveal": 2,
+    "link_at": 0,
+    "link_delay": 0.6
+   }
+  },
+  {
+   "say": "And that GitHub page linked straight to her real identity."
+  },
+  {
+   "say": "Her name. Her full résumé.",
+   "pause": 0.5
+  },
+  {
+   "say": "July seventeenth, twenty nineteen. A GitHub user who saw the post alerts Capital One.",
+   "cap": "July 17, 2019. A GitHub user who saw the post alerts Capital One.",
+   "show": {
+    "kind": "card",
+    "title": "TIP  |  JUL 17 2019",
+    "lines": [
+     "from: a GitHub user",
+     "to: Capital One",
+     "next: the FBI"
+    ],
+    "red": [
+     2
+    ],
+    "link_delay": 1.2
+   }
+  },
+  {
+   "say": "Twelve days later, the FBI arrests her. Her name: Paige Thompson.",
+   "cap": "12 days later, the FBI arrests her. Her name: Paige Thompson.",
+   "show": {
+    "kind": "name",
+    "text": "PAIGE THOMPSON"
+   }
+  },
+  {
+   "say": "They seize drives holding a copy of the stolen data.",
+   "show": {
+    "kind": "photo",
+    "illo": "laptop",
+    "label": "EXHIBIT: DRIVES",
+    "link_delay": 0.6,
+    "stamp": {
+     "text": "SEIZED",
+     "sub": "JUL 29 2019",
+     "at": 0,
+     "delay": 1.0
+    }
+   }
+  },
+  {
+   "say": "In twenty twenty two, a jury convicts her of seven federal crimes.",
+   "cap": "In 2022, a jury convicts her of seven federal crimes.",
+   "show": {
+    "kind": "verdict",
+    "stamps": [
+     {
+      "text": "GUILTY",
+      "sub": "7 COUNTS, 2022",
+      "color": "ink",
+      "at": 0,
+      "delay": 1.2
+     },
+     {
+      "text": "PROBATION",
+      "sub": "5 YEARS",
+      "at": 1,
+      "delay": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "say": "Her sentence: time served, and five years of probation.",
+   "cap": "Her sentence: time served, and 5 years of probation."
+  },
+  {
+   "say": "She hid behind Tor and a VPN. Then she posted about it on a page with her own name.",
+   "show": {
+    "kind": "finale",
+    "follow": "FOLLOW FOR CASE 015"
+   }
+  },
+  {
+   "say": "Follow. Every case has a last mistake."
+  }
+ ],
+ "cover": {
+  "kicker": "CASE 014: CAPITAL ONE",
+  "big": [
+   "CAUGHT BY",
+   "HER OWN POST"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Paige A. Thompson a/k/a erratic arrested 29 Jul 2019; intrusion through a misconfigured web application firewall; she posted about the theft on GitHub; on 17 Jul 2019 a GitHub user who saw the post alerted Capital One, which contacted the FBI; agents searched her residence and seized devices with a copy of the data",
+   "url": "https://www.justice.gov/usao-wdwa/pr/seattle-tech-worker-arrested-data-theft-involving-large-financial-services-company",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Data of 100 million Americans and 6 million Canadians; data from 2005 to 2019 including SSNs, bank account numbers, credit scores, names, addresses; she used Tor and a VPN; the GitHub data linked directly to her name and full resume; she discussed the breach on Slack and Twitter; arrested by the FBI",
+   "url": "https://www.technologyreview.com/2019/07/30/238771/a-hacker-stole-the-personal-data-of-100-million-capital-one-customers/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Convicted 17 Jun 2022 by a jury of seven federal crimes; Capital One fined $80 million and settled customer suits for $190 million",
+   "url": "https://www.justice.gov/usao-wdwa/pr/former-seattle-tech-worker-convicted-wire-fraud-and-computer-intrusions",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Sentenced 4 Oct 2022 to time served and 5 years of probation",
+   "url": "https://www.justice.gov/usao-wdwa/pr/former-hacker-sentenced-stealing-computer-power-mine-cryptocurrency-and-stealing",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "math": [
+  {
+   "expr": "100e6",
+   "expect": "100e6",
+   "note": "100 million Americans (MIT Technology Review, citing Capital One)"
+  },
+  {
+   "expr": "6e6",
+   "expect": "6e6",
+   "note": "6 million Canadians (MIT Technology Review)"
+  },
+  {
+   "expr": "2019",
+   "expect": "2019",
+   "note": "breach discovered and arrest year"
+  },
+  {
+   "expr": "2005",
+   "expect": "2005",
+   "note": "data dated 2005 to 2019 (MIT Technology Review)"
+  },
+  {
+   "expr": "17",
+   "expect": "17",
+   "note": "17 Jul 2019 tip (DOJ)"
+  },
+  {
+   "expr": "29-17",
+   "expect": "12",
+   "note": "tip 17 Jul, arrest 29 Jul 2019: 12 days later"
+  },
+  {
+   "expr": "7",
+   "expect": "7",
+   "note": "convicted of seven federal crimes (DOJ, 17 Jun 2022)"
+  },
+  {
+   "expr": "2022",
+   "expect": "2022",
+   "note": "conviction year"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "5 years of probation (DOJ, 4 Oct 2022)"
+  },
+  {
+   "expr": "80e6",
+   "expect": "80e6",
+   "note": "Capital One fined $80 million (DOJ, caption only)"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-10T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "She stole the personal data of 100 million Americans, then posted about it.\n\nIn 2019 a hacker called \"erratic\" got into Capital One through what prosecutors said was a misconfigured firewall, taking names, addresses, credit scores, Social Security and bank account numbers. She hid behind Tor and a VPN. But she posted about the theft on GitHub, and that page linked to her real name and full résumé.\n\nOn July 17, 2019, a GitHub user alerted Capital One, which called the FBI. Twelve days later agents arrested Paige Thompson. In 2022 a jury convicted her of seven federal crimes, and she got time served and 5 years of probation. Capital One was fined $80 million.\n\nThe last mistake: she posted about the hack on a page tied to her own name.\n\nSources: US Department of Justice, MIT Technology Review.\n\nWhat would you do if your bank lost your data?\n\n#thelastmistake #truecrime #hacker #cybersecurity #casefiles",
+  "youtube_title": "The Capital One Hacker Caught by Her Own GitHub Post",
+  "youtube_description": "In 2019 a hacker called erratic took the personal data of 100 million Americans from Capital One. She hid behind Tor and a VPN, but she posted about the theft on GitHub, on a page that linked to her real name and résumé. A GitHub user tipped off the bank, and the FBI arrested Paige Thompson twelve days later.\n\nSources:\n• US Department of Justice, \"Seattle tech worker arrested for data theft involving large financial services company\" (fetched Dec 10, 2026)\n• MIT Technology Review, \"A hacker stole the personal data of 100 million Capital One customers\" (fetched Dec 10, 2026)\n• US Department of Justice, \"Former Seattle tech worker convicted of wire fraud and computer intrusions\" (fetched Dec 10, 2026)\n• US Department of Justice, \"Former hacker sentenced for stealing computer power to mine cryptocurrency\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Hacker #Shorts"
+ }
+}

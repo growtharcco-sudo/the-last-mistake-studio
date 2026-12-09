@@ -1,0 +1,653 @@
+{
+ "id": "014_capital_one_hack",
+ "style": "board",
+ "series": "The Last Mistake",
+ "voice": "am_michael",
+ "speed": 0.95,
+ "header": {
+  "left": "CASE FILE 014",
+  "right": "THE LAST MISTAKE"
+ },
+ "phrases": [
+  {
+   "say": "She stole the personal data of a hundred million Americans. Then she posted about it.",
+   "cap": "She stole the personal data of 100 million Americans. Then she posted about it.",
+   "pause": 0.22
+  },
+  {
+   "say": "She hid behind Tor and a VPN.",
+   "cap": "She hid behind Tor and a VPN.",
+   "pause": 0.22
+  },
+  {
+   "say": "And still, the trail led to her own name.",
+   "cap": "And still, the trail led to her own name.",
+   "pause": 0.4
+  },
+  {
+   "say": "Twenty nineteen. The target: the bank Capital One.",
+   "cap": "2019. The target: the bank Capital One.",
+   "pause": 0.22
+  },
+  {
+   "say": "Names, addresses, credit scores, Social Security numbers, bank account numbers.",
+   "cap": "Names, addresses, credit scores, Social Security numbers, bank account numbers.",
+   "pause": 0.4
+  },
+  {
+   "say": "The way in, prosecutors said: a misconfigured web application firewall.",
+   "cap": "The way in, prosecutors said: a misconfigured web application firewall.",
+   "pause": 0.4
+  },
+  {
+   "say": "Online, the hacker called herself erratic.",
+   "cap": "Online, the hacker called herself \"erratic\".",
+   "pause": 0.4
+  },
+  {
+   "say": "But she posted about the theft on GitHub.",
+   "cap": "But she posted about the theft on GitHub.",
+   "pause": 0.22
+  },
+  {
+   "say": "And that GitHub page linked straight to her real identity.",
+   "cap": "And that GitHub page linked straight to her real identity.",
+   "pause": 0.22
+  },
+  {
+   "say": "Her name. Her full résumé.",
+   "cap": "Her name. Her full résumé.",
+   "pause": 0.5
+  },
+  {
+   "say": "July seventeenth, twenty nineteen. A GitHub user who saw the post alerts Capital One.",
+   "cap": "July 17, 2019. A GitHub user who saw the post alerts Capital One.",
+   "pause": 0.4
+  },
+  {
+   "say": "Twelve days later, the FBI arrests her. Her name: Paige Thompson.",
+   "cap": "12 days later, the FBI arrests her. Her name: Paige Thompson.",
+   "pause": 0.4
+  },
+  {
+   "say": "They seize drives holding a copy of the stolen data.",
+   "cap": "They seize drives holding a copy of the stolen data.",
+   "pause": 0.4
+  },
+  {
+   "say": "In twenty twenty two, a jury convicts her of seven federal crimes.",
+   "cap": "In 2022, a jury convicts her of seven federal crimes.",
+   "pause": 0.22
+  },
+  {
+   "say": "Her sentence: time served, and five years of probation.",
+   "cap": "Her sentence: time served, and 5 years of probation.",
+   "pause": 0.4
+  },
+  {
+   "say": "She hid behind Tor and a VPN. Then she posted about it on a page with her own name.",
+   "cap": "She hid behind Tor and a VPN. Then she posted about it on a page with her own name.",
+   "pause": 0.22
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "cap": "Follow. Every case has a last mistake.",
+   "pause": 0.4
+  }
+ ],
+ "scenes": [
+  {
+   "until": 3,
+   "kind": "suspect",
+   "cam": [
+    930,
+    1208.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tape",
+     "text": "WHO IS ERRATIC?",
+     "x": 930,
+     "y": 300,
+     "w": 1120,
+     "rot": 1.5,
+     "at": -1,
+     "pin": false
+    },
+    {
+     "type": "polaroid",
+     "illo": "hooded",
+     "w": 660,
+     "label": "SUSPECT: ERRATIC",
+     "x": 930,
+     "y": 1080,
+     "rot": 2,
+     "at": -1,
+     "pin": [
+      1221.0,
+      704.0
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "100 MILLION",
+     "sub": "AMERICANS",
+     "color": "ink",
+     "size": 110,
+     "rot": -7,
+     "seed": 11,
+     "x": 1160,
+     "y": 760,
+     "at": 0,
+     "delay": 1.0
+    },
+    {
+     "type": "stamp",
+     "text": "HACKED",
+     "sub": null,
+     "color": "red",
+     "size": 92,
+     "rot": 6,
+     "seed": 4,
+     "x": 930,
+     "y": 1440,
+     "at": 1,
+     "delay": 0.2
+    },
+    {
+     "type": "stamp",
+     "text": "ONE GITHUB POST",
+     "sub": null,
+     "color": "red",
+     "size": 112,
+     "rot": -9,
+     "seed": 5,
+     "x": 930,
+     "y": 1080,
+     "at": 2,
+     "delay": 0.5
+    }
+   ],
+   "cam_end": [
+    930,
+    1195.2,
+    1.0
+   ]
+  },
+  {
+   "until": 5,
+   "kind": "card",
+   "cam": [
+    1770,
+    2115.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "TARGET  |  CAPITAL ONE",
+     "lines": [
+      "US: 100 million people",
+      "Canada: 6 million",
+      "data: 2005 to 2019"
+     ],
+     "line_font": "hand",
+     "red": [],
+     "w": 760,
+     "x": 1770,
+     "y": 2000,
+     "rot": -2,
+     "at": 3,
+     "pin": [
+      1474.0,
+      1880.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1221.0,
+      704.0
+     ],
+     "b": [
+      1474.0,
+      1880.0
+     ],
+     "at": 3,
+     "delay": 0.8,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 6,
+   "kind": "card",
+   "cam": [
+    930,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "THE WAY IN",
+     "lines": [
+      "door: a firewall",
+      "status: misconfigured",
+      "data: copied out"
+     ],
+     "line_font": "hand",
+     "red": [
+      1
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 2680,
+     "rot": 2,
+     "at": 5,
+     "pin": [
+      1226.0,
+      2560.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1474.0,
+      1880.0
+     ],
+     "b": [
+      1226.0,
+      2560.0
+     ],
+     "at": 5,
+     "delay": 1.0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 7,
+   "kind": "note",
+   "cam": [
+    870,
+    2161.3,
+    0.95
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "sticky",
+     "lines": [
+      "ALIAS:",
+      "ERRATIC"
+     ],
+     "w": 440,
+     "x": 870,
+     "y": 2080,
+     "rot": 4,
+     "at": 6,
+     "delay": 0.2,
+     "pin": [
+      870,
+      1923.0
+     ]
+    }
+   ]
+  },
+  {
+   "until": 10,
+   "kind": "card",
+   "cam": [
+    1770,
+    2795.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "POST  |  GITHUB",
+     "lines": [
+      "user: erratic",
+      "post: the theft",
+      "linked to:",
+      "HER NAME",
+      "HER RESUME"
+     ],
+     "line_font": "type",
+     "red": [
+      3,
+      4
+     ],
+     "w": 760,
+     "x": 1770,
+     "y": 2680,
+     "rot": 0,
+     "at": 7,
+     "hidden": [
+      3,
+      4
+     ],
+     "reveal_at": 9,
+     "pin": [
+      1482.0,
+      2501.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      2560.0
+     ],
+     "b": [
+      1482.0,
+      2501.0
+     ],
+     "at": 7,
+     "delay": 0.6,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 11,
+   "kind": "card",
+   "cam": [
+    930,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "card",
+     "title": "TIP  |  JUL 17 2019",
+     "lines": [
+      "from: a GitHub user",
+      "to: Capital One",
+      "next: the FBI"
+     ],
+     "line_font": "hand",
+     "red": [
+      2
+     ],
+     "w": 760,
+     "x": 930,
+     "y": 3360,
+     "rot": 2,
+     "at": 10,
+     "pin": [
+      1226.0,
+      3240.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1482.0,
+      2501.0
+     ],
+     "b": [
+      1226.0,
+      3240.0
+     ],
+     "at": 10,
+     "delay": 1.2,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "until": 12,
+   "kind": "name",
+   "cam": [
+    930,
+    1378.0,
+    0.9
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "tag",
+     "text": "PAIGE THOMPSON",
+     "x": 930,
+     "y": 1650,
+     "rot": -4,
+     "at": 11,
+     "delay": 0.55,
+     "pin": false
+    }
+   ]
+  },
+  {
+   "until": 13,
+   "kind": "photo",
+   "cam": [
+    1770,
+    3475.2,
+    1.0
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "polaroid",
+     "illo": "laptop",
+     "w": 600,
+     "label": "EXHIBIT: DRIVES",
+     "x": 1770,
+     "y": 3360,
+     "rot": -4,
+     "at": 12,
+     "pin": [
+      1502.0,
+      3098.0
+     ]
+    },
+    {
+     "type": "string",
+     "a": [
+      1226.0,
+      3240.0
+     ],
+     "b": [
+      1502.0,
+      3098.0
+     ],
+     "at": 12,
+     "delay": 0.6,
+     "dur": 0.6
+    },
+    {
+     "type": "stamp",
+     "text": "SEIZED",
+     "sub": "JUL 29 2019",
+     "color": "red",
+     "size": 130,
+     "rot": -9,
+     "seed": 15,
+     "x": 1810,
+     "y": 3330,
+     "at": 12,
+     "delay": 1.0
+    }
+   ]
+  },
+  {
+   "until": 15,
+   "kind": "verdict",
+   "cam": [
+    1350.0,
+    1324.5,
+    0.66
+   ],
+   "move": 0.55,
+   "els": [
+    {
+     "type": "stamp",
+     "text": "GUILTY",
+     "sub": "7 COUNTS, 2022",
+     "color": "ink",
+     "size": 116,
+     "rot": -6,
+     "seed": 16,
+     "x": 1770,
+     "y": 900,
+     "at": 13,
+     "delay": 1.2
+    },
+    {
+     "type": "stamp",
+     "text": "PROBATION",
+     "sub": "5 YEARS",
+     "color": "red",
+     "size": 132,
+     "rot": 8,
+     "seed": 17,
+     "x": 1790,
+     "y": 1260,
+     "at": 14,
+     "delay": 1.0
+    }
+   ],
+   "cam_end": [
+    1350.0,
+    1314.6,
+    0.7
+   ]
+  },
+  {
+   "until": "end",
+   "kind": "finale",
+   "cam": [
+    1350.0,
+    2400.0,
+    0.4
+   ],
+   "move": 1.0,
+   "els": [
+    {
+     "type": "circle",
+     "box": [
+      1388.0,
+      2707.0,
+      2120.0,
+      2915.0
+     ],
+     "at": 15,
+     "delay": 0.6,
+     "dur": 0.7,
+     "width": 14,
+     "seed": 3
+    },
+    {
+     "type": "logo",
+     "title": "THE LAST MISTAKE",
+     "follow": "FOLLOW FOR CASE 015",
+     "at": 16,
+     "delay": -0.25,
+     "veil": true,
+     "y": 820
+    }
+   ]
+  }
+ ],
+ "world": [
+  2700,
+  4800
+ ],
+ "cover": {
+  "kicker": "CASE 014: CAPITAL ONE",
+  "big": [
+   "CAUGHT BY",
+   "HER OWN POST"
+  ],
+  "sub": "THE LAST MISTAKE"
+ },
+ "sources": [
+  {
+   "fact": "Paige A. Thompson a/k/a erratic arrested 29 Jul 2019; intrusion through a misconfigured web application firewall; she posted about the theft on GitHub; on 17 Jul 2019 a GitHub user who saw the post alerted Capital One, which contacted the FBI; agents searched her residence and seized devices with a copy of the data",
+   "url": "https://www.justice.gov/usao-wdwa/pr/seattle-tech-worker-arrested-data-theft-involving-large-financial-services-company",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Data of 100 million Americans and 6 million Canadians; data from 2005 to 2019 including SSNs, bank account numbers, credit scores, names, addresses; she used Tor and a VPN; the GitHub data linked directly to her name and full resume; she discussed the breach on Slack and Twitter; arrested by the FBI",
+   "url": "https://www.technologyreview.com/2019/07/30/238771/a-hacker-stole-the-personal-data-of-100-million-capital-one-customers/",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Convicted 17 Jun 2022 by a jury of seven federal crimes; Capital One fined $80 million and settled customer suits for $190 million",
+   "url": "https://www.justice.gov/usao-wdwa/pr/former-seattle-tech-worker-convicted-wire-fraud-and-computer-intrusions",
+   "fetched": "2026-12-10"
+  },
+  {
+   "fact": "Sentenced 4 Oct 2022 to time served and 5 years of probation",
+   "url": "https://www.justice.gov/usao-wdwa/pr/former-hacker-sentenced-stealing-computer-power-mine-cryptocurrency-and-stealing",
+   "fetched": "2026-12-10"
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-10T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "She stole the personal data of 100 million Americans, then posted about it.\n\nIn 2019 a hacker called \"erratic\" got into Capital One through what prosecutors said was a misconfigured firewall, taking names, addresses, credit scores, Social Security and bank account numbers. She hid behind Tor and a VPN. But she posted about the theft on GitHub, and that page linked to her real name and full résumé.\n\nOn July 17, 2019, a GitHub user alerted Capital One, which called the FBI. Twelve days later agents arrested Paige Thompson. In 2022 a jury convicted her of seven federal crimes, and she got time served and 5 years of probation. Capital One was fined $80 million.\n\nThe last mistake: she posted about the hack on a page tied to her own name.\n\nSources: US Department of Justice, MIT Technology Review.\n\nWhat would you do if your bank lost your data?\n\n#thelastmistake #truecrime #hacker #cybersecurity #casefiles",
+  "youtube_title": "The Capital One Hacker Caught by Her Own GitHub Post",
+  "youtube_description": "In 2019 a hacker called erratic took the personal data of 100 million Americans from Capital One. She hid behind Tor and a VPN, but she posted about the theft on GitHub, on a page that linked to her real name and résumé. A GitHub user tipped off the bank, and the FBI arrested Paige Thompson twelve days later.\n\nSources:\n• US Department of Justice, \"Seattle tech worker arrested for data theft involving large financial services company\" (fetched Dec 10, 2026)\n• MIT Technology Review, \"A hacker stole the personal data of 100 million Capital One customers\" (fetched Dec 10, 2026)\n• US Department of Justice, \"Former Seattle tech worker convicted of wire fraud and computer intrusions\" (fetched Dec 10, 2026)\n• US Department of Justice, \"Former hacker sentenced for stealing computer power to mine cryptocurrency\" (fetched Dec 10, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Hacker #Shorts"
+ },
+ "math": [
+  {
+   "expr": "100e6",
+   "expect": "100e6",
+   "note": "100 million Americans (MIT Technology Review, citing Capital One)"
+  },
+  {
+   "expr": "6e6",
+   "expect": "6e6",
+   "note": "6 million Canadians (MIT Technology Review)"
+  },
+  {
+   "expr": "2019",
+   "expect": "2019",
+   "note": "breach discovered and arrest year"
+  },
+  {
+   "expr": "2005",
+   "expect": "2005",
+   "note": "data dated 2005 to 2019 (MIT Technology Review)"
+  },
+  {
+   "expr": "17",
+   "expect": "17",
+   "note": "17 Jul 2019 tip (DOJ)"
+  },
+  {
+   "expr": "29-17",
+   "expect": "12",
+   "note": "tip 17 Jul, arrest 29 Jul 2019: 12 days later"
+  },
+  {
+   "expr": "7",
+   "expect": "7",
+   "note": "convicted of seven federal crimes (DOJ, 17 Jun 2022)"
+  },
+  {
+   "expr": "2022",
+   "expect": "2022",
+   "note": "conviction year"
+  },
+  {
+   "expr": "5",
+   "expect": "5",
+   "note": "5 years of probation (DOJ, 4 Oct 2022)"
+  },
+  {
+   "expr": "80e6",
+   "expect": "80e6",
+   "note": "Capital One fined $80 million (DOJ, caption only)"
+  }
+ ]
+}

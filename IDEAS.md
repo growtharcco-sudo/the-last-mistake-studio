@@ -33,6 +33,7 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 010] Kevin Mitnick: tracked through his mobile phone signal after hacking a security researcher.
 - Victor Lustig: "sold" the Eiffel Tower; caught later over counterfeit money.
 - The Bling Ring: posted the stolen goods and hangouts on social media.
+- [used 014] Capital One hack (2019): Paige Thompson ("erratic") posted about the theft on GitHub, on a page linked to her name and resume.
 - Albert Gonzalez (TJX card theft): an informant link to his online alias.
 - [used 008] Maxi Sopo: fugitive in Cancun; his public Facebook friends list included a former Justice Department official.
 - [used 009] Wolfgang Beltracchi: art forger; titanium white from a ready-made tube in a "1914" Campendonk.
