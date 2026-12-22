@@ -1,0 +1,147 @@
+{
+ "id": "017_victor_lustig",
+ "case": "017",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "phrases": [
+  {
+   "say": "This man sold the Eiffel Tower.",
+   "pause": 0.1
+  },
+  {
+   "say": "It was never his.",
+   "pause": 0.2
+  },
+  {
+   "say": "And the thing that finally caught him... fits in your pocket.",
+   "pause": 0.35
+  },
+  {
+   "say": "Paris, nineteen twenty five. The tower is rusting. Repairs cost a fortune.",
+   "pause": 0.16
+  },
+  {
+   "say": "So Victor Lustig fakes government letters, and calls in the city's scrap dealers.",
+   "pause": 0.16
+  },
+  {
+   "say": "Seven thousand tons of iron. Highest bidder takes it.",
+   "pause": 0.2
+  },
+  {
+   "say": "One man hands over seventy thousand dollars.",
+   "pause": 0.1
+  },
+  {
+   "say": "Lustig vanishes.",
+   "pause": 0.3
+  },
+  {
+   "say": "The buyer is too embarrassed to call the police.",
+   "pause": 0.14
+  },
+  {
+   "say": "So Lustig comes back... to sell it again.",
+   "pause": 0.35
+  },
+  {
+   "say": "Later, in America, he stops stealing money. He prints it.",
+   "pause": 0.16
+  },
+  {
+   "say": "So much, it threatens trust in the dollar itself.",
+   "pause": 0.25
+  },
+  {
+   "say": "Nineteen thirty five. Agents grab him in New York.",
+   "pause": 0.12
+  },
+  {
+   "say": "His suitcase? Just clothes.",
+   "pause": 0.16
+  },
+  {
+   "say": "His wallet? One small key.",
+   "pause": 0.4
+  },
+  {
+   "say": "It opens a locker under Times Square.",
+   "pause": 0.16
+  },
+  {
+   "say": "Inside: fifty one thousand fake dollars, and the printing plates.",
+   "pause": 0.25
+  },
+  {
+   "say": "The day before his trial, he climbs out on bed sheets, pretending to clean the windows.",
+   "pause": 0.2
+  },
+  {
+   "say": "Four weeks later, they catch him. Twenty years. Alcatraz.",
+   "pause": 0.4
+  },
+  {
+   "say": "He sold a tower he never owned.",
+   "pause": 0.16
+  },
+  {
+   "say": "And lost everything to a key he never threw away.",
+   "pause": 0.4
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Tower rusting and costly; fake government stationery; scrap dealers at Hotel de Crillon; $20,000 plus $50,000 paid; buyer embarrassed, did not report; Lustig returned to try again; suitcase only clothes; wallet key, Times Square locker, $51,000 and plates; escaped day before trial on bedsheets as a window washer; 20 years in Alcatraz",
+   "url": "https://www.smithsonianmag.com/history/the-smoothest-con-man-that-ever-lived-29861908/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "1925 sale; fear the fakes could wobble confidence in the dollar; escape 1 Sep 1935, recapture 28 Sep 1935",
+   "url": "https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/",
+   "fetched": "2026-12-23"
+  },
+  {
+   "fact": "Metal frame 7,300 tons",
+   "url": "https://www.toureiffel.paris/en/the-monument/key-figures",
+   "fetched": "2026-12-23"
+  }
+ ],
+ "math": [
+  {
+   "expr": "20000+50000",
+   "expect": "70000"
+  },
+  {
+   "expr": "round(27/7)",
+   "expect": "4",
+   "note": "1 Sep to 28 Sep 1935 = 27 days"
+  },
+  {
+   "expr": "7300//1000*1000",
+   "expect": "7000"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "",
+  "slot": "morning",
+  "breaking": true,
+  "instagram_caption": "This man sold the Eiffel Tower. It was never his.\n\nParis, 1925. The tower was rusting and expensive to repair. By most accounts, con man Victor Lustig faked government letters, met the city's scrap dealers at a luxury hotel, and walked away with $70,000 from one of them. The buyer was too embarrassed to report it, so Lustig came back to try again.\n\nLater, in America, he turned to counterfeit $100 bills. In May 1935, Secret Service agents grabbed him in New York. His suitcase held only clothes, but his wallet held a key. It opened a locker at the Times Square subway station with $51,000 in fake bills and the printing plates.\n\nThe day before his trial he climbed out of a window on bed sheets, posing as a window cleaner. About four weeks later he was caught in Pittsburgh and sentenced to 20 years in Alcatraz.\n\nThe last mistake: he kept the key.\n\nSources: Smithsonian Magazine, Eiffel Tower official site.\n\nWould you have fallen for it?\n\n#thelastmistake #truecrime #eiffeltower #conman #casefiles",
+  "youtube_title": "He Sold the Eiffel Tower. A Tiny Key Caught Him.",
+  "youtube_description": "By most accounts, con man Victor Lustig sold the Eiffel Tower for scrap in 1925, then came back to try it again. Ten years later, one small key in his wallet led Secret Service agents to a Times Square locker with $51,000 in fake bills and the plates that printed them.\n\nSources:\n• Smithsonian Magazine, \"The Smoothest Con Man That Ever Lived\" (fetched Dec 23, 2026)\n• Smithsonian Magazine, \"The Man Who Sold the Eiffel Tower. Twice.\" (fetched Dec 23, 2026)\n• Eiffel Tower official site, key figures (fetched Dec 23, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #EiffelTower #Shorts"
+ }
+}
