@@ -426,3 +426,161 @@ def tag(txt, parent, w=1.5, h=.85, m=None, size=.62, ink=None):
     torus(.055, .022, (0, -t / 2, 0), BRASS(), (pi / 2, 0, 0), r); torus(.055, .022, (0, t / 2, 0), BRASS(), (pi / 2, 0, 0), r)
     text(txt, size, .015, (0, -t / 2 - .012, -.28 - h * .40), m=ink or RED(), parent=r, bev=.004); text(txt, size, .015, (0, t / 2 + .012, -.28 - h * .40), (pi / 2, 0, pi), ink or RED(), r, bev=.004)
     return r
+
+# ================= added for case 018 =================
+HATS["beanie"] = [(.208, -.07), (.222, -.06), (.222, .0), (.212, .08), (.16, .17), (.08, .205), (.001, .21)]
+HATS["bobby"] = [(.30, -.02), (.31, -.005), (.29, .02), (.225, .03), (.222, .10), (.205, .22), (.16, .31), (.09, .365), (.03, .375), (.03, .41), (.001, .42)]
+def robber(loc=(0, 0, 0), rz=0, arms=None, coat=None, mask=True, **k):
+    f = figure(loc, rz, "beanie", coat, scarf=RED(), arms=arms, stache=False, **k); h = f["head"]
+    for c in list(h.children):
+        if c.type == 'MESH' and abs(c.location.y + .178) < .01 and c.location.x == 0: bpy.data.objects.remove(c)      # no nose
+    if mask: lathe([(.150, -.175), (.185, -.12), (.206, -.05), (.208, -.02), (.200, -.018)], RED(), 40, parent=h)
+    return f
+def officer(loc=(0, 0, 0), rz=0, arms=None, **k): return figure(loc, rz, "bobby", mat("navy", (.018, .028, .075), .7, bump=.2, bscale=90), arms=arms, hatm=mat("navyh", (.012, .018, .05), .5), **k)
+def sack(loc=(0, 0, 0), s=1.0, parent=None, seed=0):
+    m = mat("canvas", (.44, .37, .26), .95, bump=.6, bscale=26, var=.25, vscale=4); r = empty(loc, parent); r.scale = (s,) * 3; r.rotation_euler = (0, 0, seed * 1.7)
+    o = lathe([(.001, 0), (.20, .01), (.27, .07), (.285, .20), (.25, .36), (.15, .47), (.075, .52), (.07, .55), (.13, .62), (.12, .64), (.001, .60)], m, 30, parent=r); o.scale = (1, .82 + .1 * math.sin(seed), 1)
+    torus(.078, .018, (0, 0, .535), RED(), parent=r); return r
+def track(y0, y1, parent=None):
+    r = empty((0, 0, 0), parent); st = mat("rail", (.30, .29, .28), .25, .95, var=.2)
+    n = 5; v = [(x, y, z) for y in (y0, y1) for x, z in ((-1.25, 0), (-.85, .16), (.85, .16), (1.25, 0))]; mesh("ballast", v, [(i, i + 1, i + 5, i + 4) for i in range(3)], mat("ballast", (.11, .105, .10), .95, bump=1, bscale=9, var=.5, vscale=9), parent=r)
+    boxes([((1.5, .16, .07), (0, y0 + .22 + i * .46, .185)) for i in range(int((y1 - y0) / .46))], mat("sleeper", (.075, .05, .035), .9, var=.4), r)
+    for x in (-.46, .46): boxes([((.03, y1 - y0, .10), (x, (y0 + y1) / 2, .27)), ((.075, y1 - y0, .025), (x, (y0 + y1) / 2, .325))], st, r)
+    return r
+RT = .3375      # rail top
+def bogie(parent, y, m, spin=None):
+    for dy in (-.42, .42):
+        for x in (-.46, .46):
+            w = cyl(.21, .09, (x, y + dy, RT + .21), STEEL(), (0, pi / 2, 0), parent, 28); w.rotation_mode = 'ZYX'
+            if spin: anim(w, "rotation_euler", lambda t: (0, pi / 2, spin(t) / .21))
+    box((.10, 1.35, .16), (-.56, y, RT + .24), m, .03, parent=parent); box((.10, 1.35, .16), (.56, y, RT + .24), m, .03, parent=parent)
+def loco(parent=None, loc=(0, 0, 0), spin=None, lamp=True):
+    """1960s style green diesel, front at -Y, about 6 long, stands on the rails"""
+    r = empty(loc, parent); g = mat("lgreen", (.018, .105, .055), .22, .1, coat=.7, var=.12, vscale=1); k = mat("lgrey", (.10, .105, .11), .5); rd = mat("lred", (.50, .02, .015), .4); cr = mat("lcream", (.72, .66, .50), .4); z = RT + .36
+    box((1.12, 4.7, .98), (0, 3.45, z + .49), g, .10, parent=r); box((1.06, .85, .74), (0, .72, z + .37), g, .13, parent=r)                   # body and nose
+    box((1.08, .34, .30), (0, 1.13, z + .82), g, .06, (-.30, 0, 0), r); n = lathe([(.60, 0), (.60, 4.5)], k, 40, (0, 1.25, z + .74), (-pi / 2, 0, 0), r); n.scale = (.93, .50, 1)
+    for x in (-.26, .26): box((.44, .02, .24), (x, .985, z + .845), mat("glass", (.05, .07, .1), .05), .02, (-.30, 0, 0), r)
+    boxes([((1.135, 4.6, .035), (0, 3.45, z + .40)), ((1.075, .87, .03), (0, .72, z + .40))], cr, r); box((1.10, .16, .20), (0, .30, z - .10), rd, .02, parent=r); box((.9, 4.6, .3), (0, 3.2, z - .13), k, .04, parent=r)
+    for x in (-.36, .36): cyl(.05, .20, (x, .18, z - .08), STEEL(), (pi / 2, 0, 0), r); cyl(.12, .04, (x, .07, z - .08), STEEL(), (pi / 2, 0, 0), r)
+    L = mat("hl2", (1, .86, .60), .3, emit=30)
+    for x, zz in ((-.34, .22), (.34, .22), (0, .60)): cyl(.095, .06, (x, .285, z + zz), k, (pi / 2, 0, 0), r); cyl(.075, .03, (x, .25, z + zz), L if lamp else WHITE(), (pi / 2, 0, 0), r)
+    for x in (-.28, .28): box((.30, .02, .16), (x * .0 + (x > 0) * .0, .285, z + .40), WHITE(), .01, parent=r) if x > 0 else None
+    text("1M62", .15, .004, (0, .270, z + .40), m=BLACK(), parent=r, bev=.001)
+    for i in range(5): box((.02, .5, .32), (-.565, 2.0 + i * .75, z + .68), k, .01, parent=r); box((.02, .5, .32), (.565, 2.0 + i * .75, z + .68), k, .01, parent=r)
+    bogie(r, 1.35, k, spin); bogie(r, 5.0, k, spin); return r
+def coach(parent=None, loc=(0, 0, 0), spin=None, door=None):
+    """maroon mail coach, 5.4 long; door=+1 or -1: big open lit door on that side"""
+    r = empty(loc, parent); g = mat("maroon", (.17, .012, .018), .25, .1, coat=.6, var=.12, vscale=1); k = mat("lgrey", (.10, .105, .11), .5); z = RT + .30; Lg = 5.4; o = mat("cinner", (.42, .30, .17), .7); H = 1.10
+    for s in (-1, 1):
+        if s == door: box((.05, 1.75, H), (s * .56, .88, z + H / 2), g, .02, parent=r); box((.05, 1.75, H), (s * .56, Lg - .88, z + H / 2), g, .02, parent=r); box((.05, 1.95, .14), (s * .56, Lg / 2, z + H - .07), g, .01, parent=r)
+        else: box((.05, Lg, H), (s * .56, Lg / 2, z + H / 2), g, .02, parent=r)
+        ys = (.55, 1.25, Lg - 1.25, Lg - .55); boxes([((.02, .34, .26), (s * .582, y, z + .74)) for y in ys], mat("wlit", (1, .60, .24), .5, emit=3.2), r)
+        tx = text("MAIL", .30, .004, (s * .592, 1.0, z + .32), (pi / 2, 0, s * pi / 2), GOLD(), r, bev=.001)
+        boxes([((.012, Lg, .03), (s * .588, Lg / 2, z + .52))], GOLD(), r) if s != door else None
+    for y in (.03, Lg - .03): box((1.12, .05, H), (0, y, z + H / 2), g, .02, parent=r)
+    box((1.12, Lg, .06), (0, Lg / 2, z), k, .01, parent=r); n = lathe([(.60, 0), (.60, Lg)], k, 40, (0, 0, z + H - .02), (-pi / 2, 0, 0), r); n.scale = (.95, .38, 1); box((.9, Lg - .4, .16), (0, Lg / 2, z - .1), k, .03, parent=r)
+    if door: 
+        plane(1.05, Lg, (0, Lg / 2, z + .04), o, parent=r); point((door * .1, Lg / 2, z + .95), 22, WARM, .1, r); R = random.Random(4); i = 0
+        for y in (Lg / 2 - .62, Lg / 2, Lg / 2 + .62):
+            for zz, xx in ((.03, -.22 * door), (.42, -.25 * door), (.03, .22 * door)): sack((xx, y + R.uniform(-.05, .05), z + zz), .80, r, i); i += 1
+    bogie(r, .95, k, spin); bogie(r, Lg - .95, k, spin); return r
+def truck(loc=(0, 0, 0), rz=0):
+    r = empty(loc); r.rotation_euler = (0, 0, rz); g = mat("army", (.075, .085, .035), .7, var=.3, vscale=2); c = mat("tarp", (.12, .125, .07), .95, bump=.6, bscale=10, var=.3); box((1.2, .95, .95), (0, -1.05, .95), g, .10, parent=r); box((.8, .75, .55), (0, -1.75, .75), g, .10, parent=r); box((1.3, 2.5, .12), (0, .65, .62), g, .02, parent=r)
+    for s in (-1, 1): box((.05, 2.5, .42), (s * .62, .65, .86), g, .01, parent=r); box((.9 * .55, .02, .30), (s * .27, -1.53, 1.15), mat("glass", (.05, .07, .1), .05), .01, parent=r)
+    n = lathe([(.66, 0), (.66, 2.4), (.62, 2.4), (.62, 0)], c, 40, (0, -.55, 1.08), (-pi / 2, 0, 0), r); n.scale = (1, .95, 1)
+    for s in (-1, 1):
+        for y in (-1.6, .3, 1.35): cyl(.32, .20, (s * .58, y, .32), BLACK(), (0, pi / 2, 0), r); cyl(.15, .22, (s * .58, y, .32), g, (0, pi / 2, 0), r)
+        cyl(.10, .05, (s * .30, -2.14, .80), mat("hl2", (1, .86, .60), .3, emit=30), (pi / 2, 0, 0), r)
+    return r
+def police_car(loc=(0, 0, 0), rz=0, parent=None, s=1.0):
+    r = empty(loc, parent); r.rotation_euler = (0, 0, rz); r.scale = (s,) * 3; b = mat("pcar", (.02, .025, .035), .15, .2, coat=1); w = mat("pwhite", (.78, .78, .76), .25, coat=.8); gl = mat("glass", (.05, .07, .1), .05)
+    box((1.0, 2.5, .42), (0, 0, .50), b, .12, parent=r); box((.90, 1.25, .42), (0, .18, .88), b, .14, parent=r); box((.78, 1.29, .24), (0, .18, .92), gl, .06, parent=r); box((.94, .84, .25), (0, .18, .92), gl, .05, parent=r); box((1.012, .95, .30), (0, .18, .50), w, .02, parent=r)
+    for q in (-1, 1): text("POLICE", .20, .004, (q * .512, .18, .50), (pi / 2, 0, q * pi / 2), BLACK(), r, bev=.001)
+    for q in (-1, 1):
+        for y in (-.78, .80): cyl(.24, .16, (q * .46, y, .24), BLACK(), (0, pi / 2, 0), r); cyl(.13, .175, (q * .46, y, .24), STEEL(), (0, pi / 2, 0), r)
+        cyl(.10, .05, (q * .34, -1.25, .55), mat("hl2", (1, .86, .60), .3, emit=30), (pi / 2, 0, 0), r); cyl(.05, .04, (q * .38, 1.25, .55), mat("tl", (1, .05, .02), .3, emit=6), (pi / 2, 0, 0), r)
+    box((.95, .05, .10), (0, -1.28, .36), STEEL(), .02, parent=r); lathe([(.09, 0), (.09, .10), (.06, .15), (.001, .16)], mat("blu", (.08, .25, 1), .2, emit=14), 24, (0, .1, 1.09), parent=r); return r
+def signal(parent=None, loc=(0, 0, 0), h=3.4):
+    """two-lamp colour light signal facing -Y; returns root, (green lens, red lens)"""
+    r = empty(loc, parent); k = mat("sigk", (.02, .02, .024), .45); cyl(.07, h, (0, .12, h / 2), mat("post", (.55, .55, .52), .6, var=.3), parent=r, b=.05); box((.56, .12, 1.12), (0, 0, h), k, .05, parent=r); out = []
+    for i, (z, c) in enumerate(((h + .27, (.05, 1, .28)), (h - .27, (1, .035, .02)))):
+        cyl(.19, .05, (0, -.075, z), k, (pi / 2, 0, 0), r); hood = lathe([(.185, 0), (.20, .30), (.19, .30), (.175, 0)], k, 40, (0, -.08, z), (pi / 2, 0, 0), r)
+        m = bpy.data.materials.new("lens"); m.use_nodes = True; b = m.node_tree.nodes["Principled BSDF"]; b.inputs["Base Color"].default_value = (*[q * .35 for q in c], 1); b.inputs["Roughness"].default_value = .15; b.inputs["Emission Color"].default_value = (*c, 1); m.cycles.emission_sampling = 'NONE'
+        l = lathe([(.155, 0), (.12, .035), (.001, .05)], m, 36, (0, -.095, z), (pi / 2, 0, 0), r); out.append((l, b.inputs["Emission Strength"], c, z))
+    return r, out
+def key_val(sock, fn):
+    for f in range(-1, S.frames + 1): sock.default_value = fn(f / FPS); sock.keyframe_insert("default_value", frame=f)
+def glove(parent=None, loc=(0, 0, 0)):
+    r = empty(loc, parent); m = mat("glove", (.13, .055, .025), .5, bump=.35, bscale=50, var=.3); box((.30, .10, .30), (0, 0, 0), m, .05, parent=r)
+    for i, (x, l) in enumerate(((-.115, .24), (-.04, .29), (.04, .28), (.115, .22))): tube([(x, 0, .10), (x * 1.08, -.01, .15 + l * .6), (x * 1.12, -.03, .15 + l)], .042, m, r)
+    tube([(.12, 0, -.05), (.22, -.01, .02), (.25, -.03, .12)], .045, m, r); lathe([(.14, -.30), (.15, -.28), (.13, -.12), (.14, -.10)], m, 28, parent=r).scale = (1.05, .5, 1); return r
+def fingerprint(parent=None, loc=(0, 0, 0), rot=(0, 0, 0), s=1.0, m=None, R=None, seed=1):
+    """glowing ridge pattern, 1 wide and 1.35 high, flat in XZ facing -Y (or wrapped round a cylinder of radius R)"""
+    r = empty(loc, parent); r.rotation_euler = rot; rn = random.Random(seed); m = m or mat("uv", (.03, .62, 1), .5, emit=3.6)
+    def P(x, z):
+        x, z = x * s, z * s; return (x, 0, z) if not R else (R * math.sin(x / R), R - R * math.cos(x / R), z)
+    for i in range(9):
+        a, b = .055 + .055 * i, .075 + .072 * i; cz = .06 - .012 * i; n = 40; br = [rn.uniform(0, 2 * pi) for _ in range(1 + i // 3)]; seg_ = []
+        for k in range(n + 1):
+            t = 2 * pi * k / n; w = 1 + .05 * math.sin(3 * t + i * .8); x, z = a * w * math.cos(t), cz + b * w * math.sin(t)
+            if any(abs((t - q + pi) % (2 * pi) - pi) < .16 for q in br):
+                if len(seg_) > 2: tube(seg_, .0125 * s, m, r, smooth=False)
+                seg_ = []
+            else: seg_.append(P(x, z))
+        if len(seg_) > 2: tube(seg_, .0125 * s, m, r, smooth=False)
+    return r
+def die(loc=(0, 0, 0), parent=None, s=.16):
+    r = empty(loc, parent); r.rotation_mode = 'XYZ'; box((s, s, s), (0, 0, 0), mat("dice", (.80, .77, .68), .25, coat=.6), s * .14, parent=r); q = s * .27; h = s * .5
+    F = {1: [(0, 0)], 2: [(-q, -q), (q, q)], 3: [(-q, -q), (0, 0), (q, q)], 4: [(-q, -q), (q, q), (-q, q), (q, -q)], 5: [(-q, -q), (q, q), (-q, q), (q, -q), (0, 0)], 6: [(-q, -q), (q, q), (-q, q), (q, -q), (-q, 0), (q, 0)]}
+    for n, f in ((6, lambda a, b: (a, b, h)), (1, lambda a, b: (a, b, -h)), (2, lambda a, b: (a, -h, b)), (5, lambda a, b: (a, h, b)), (3, lambda a, b: (h, a, b)), (4, lambda a, b: (-h, a, b))):
+        for a, b in F[n]: ball(s * .085, f(a, b), RED(), r, n=12)
+    return r
+def game(parent=None, loc=(0, 0, 0), s=1.0, cash=True, seed=3):
+    """an invented property game (not a copy of any real board): 2 x 2, top at z = .05"""
+    r = empty(loc, parent); r.scale = (s,) * 3; R = random.Random(seed); box((2, 2, .05), (0, 0, .025), mat("bd", (.62, .55, .40), .55, var=.08, vscale=2), .012, parent=r); plane(1.42, 1.42, (0, 0, .0515), mat("bdc", (.035, .16, .15), .6, var=.15, vscale=2), parent=r)
+    cols = [mat("b%d" % i, c, .5) for i, c in enumerate(((.55, .03, .02), (.85, .42, .04), (.05, .20, .50), (.09, .33, .12), (.42, .08, .34), (.80, .70, .15)))]; ln = []
+    for side in range(4):
+        M = Matrix.Rotation(side * pi / 2, 3, 'Z')
+        for i in range(7):
+            x = -.71 + .203 * (i + .5); p = M @ Vector((x, -.77, .0525)); d = (.17, .075) if side % 2 == 0 else (.075, .17); boxes([((d[0] * 1.13, d[1] * 3.7, .004) if side % 2 == 0 else (d[0] * 3.7, d[1] * 1.13, .004), tuple(M @ Vector((x, -.855, .0525))))], cols[(side * 3 + i * 5 + i // 2) % 6], r)
+        for i in range(8): p = M @ Vector((-.71 + .203 * i, -.855, .0525)); ln.append((((.008, .29, .003) if side % 2 == 0 else (.29, .008, .003)), tuple(p)))
+        p = M @ Vector((0, -.71, .0525)); ln.append((((2, .008, .003) if side % 2 == 0 else (.008, 2, .003)), tuple(p)))
+    boxes(ln, BLACK(), r); text("?", .62, .006, (0, 0, .056), (0, 0, 0), GOLD(), r, bev=.002)
+    for (cx, cy) in ((-.855, -.855), (.855, .855), (.855, -.855), (-.855, .855)): lathe([(.11, 0), (.11, .006), (.001, .006)], GOLD(), 30, (cx, cy, .05), parent=r)
+    hs = mat("house", (.85, .84, .78), .3, coat=.5); ht = mat("hotel", (.02, .10, .32), .3, coat=.5)
+    for x, y, m in ((-.60, -.77, hs), (-.52, -.77, hs), (.20, -.77, ht), (.77, -.40, hs), (.77, -.32, hs), (.77, .35, ht), (-.77, .30, hs), (-.77, .40, hs), (.42, .77, hs)): box((.062, .062, .05), (x, y, .077), m, .004, parent=r); mesh("rf", [(-.036, -.036, 0), (.036, -.036, 0), (.036, .036, 0), (-.036, .036, 0), (0, -.036, .035), (0, .036, .035)], [(0, 1, 4), (2, 3, 5), (1, 2, 5, 4), (3, 0, 4, 5)], m, parent=r, loc=(x, y, .102))
+    if cash:
+        for i in range(26): a = R.uniform(0, 6.28); d = R.uniform(.05, .5); note((d * math.cos(a), d * math.sin(a), .058 + .004 * i), (0, 0, R.uniform(0, 6)), .03, .34, r)
+        for x, y in ((-1.28, -.35), (-1.25, .1), (1.28, .3), (1.25, -.15), (.3, 1.25), (-.25, 1.27)): bundle((x, y, 0), R.uniform(-.4, .4) + (0 if abs(y) > 1 else pi / 2), .34, r); bundle((x + .02, y, .055), R.uniform(-.4, .4) + (0 if abs(y) > 1 else pi / 2), .34, r)
+    return r
+def token(kind, parent=None, loc=(0, 0, 0)):
+    r = empty(loc, parent); b = BRASS() if kind != "pawn" else STEEL()
+    if kind == "pawn": lathe([(.07, 0), (.075, .015), (.05, .04), (.03, .10), (.028, .14), (.045, .15), (.028, .16)], b, 28, parent=r); ball(.045, (0, 0, .19), b, r)
+    else: box((.09, .20, .05), (0, 0, .065), b, .01, parent=r); cyl(.04, .13, (0, -.03, .11), b, (pi / 2, 0, 0), r); box((.09, .07, .10), (0, .065, .13), b, .008, parent=r); cyl(.014, .06, (0, -.075, .165), b, parent=r); [cyl(.028, .10, (0, y, .028), b, (0, pi / 2, 0), r) for y in (-.07, 0, .07)]
+    return r
+def ketchup(parent=None, loc=(0, 0, 0), s=1.0):
+    r = empty(loc, parent); r.scale = (s,) * 3; g = mat("ketch", (.48, .012, .008), .10, coat=1, sss=.1); lathe([(.001, 0), (.15, 0), (.17, .02), (.172, .40), (.16, .48), (.10, .60), (.062, .70), (.058, .82), (.001, .82)], g, 48, parent=r); lathe([(.075, .80), (.078, .81), (.078, .92), (.07, .94), (.001, .94)], WHITE(), 40, parent=r); lathe([(.1735, .10), (.1745, .105), (.1745, .335), (.1735, .34)], mat("label", (.80, .74, .58), .6), 48, parent=r)
+    for i, c in enumerate("KETCHUP"): a = (i - 3) * .235; text(c, .082, .0015, (.1765 * math.sin(a), -.1765 * math.cos(a), .27), (pi / 2, 0, a), RED(), r, bev=.0004)
+    return r
+def farmhouse(loc=(0, 0, 0), lit_=True, parent=None):
+    """front faces -Y, about 5 wide, 3.4 high"""
+    r = empty(loc, parent); w = mat("fwall", (.60, .56, .47), .9, var=.22, vscale=1.6, bump=.4, bscale=8); sl = mat("froof", (.075, .06, .055), .8, var=.4, vscale=4, bump=.7, bscale=7); fr = WHITE(); gl = mat("fw_on", (1, .60, .24), .5, emit=3.5) if lit_ else mat("fw_off", (.025, .035, .05), .08)
+    box((4.6, 2.4, 2.1), (0, 0, 1.05), w, .02, parent=r); mesh("gable", [(-2.3, -1.2, 2.1), (-2.3, 1.2, 2.1), (-2.3, 0, 3.3), (2.3, -1.2, 2.1), (2.3, 1.2, 2.1), (2.3, 0, 3.3)], [(0, 2, 1), (3, 4, 5)], w, parent=r)
+    for s in (-1, 1): box((4.9, 1.86, .09), (0, s * .72, 2.66), sl, .015, (s * -.785 * 1.0 if False else (-1 if s > 0 else 1) * .785, 0, 0), r)
+    for x in (-1.7, 1.7): box((.42, .5, 1.1), (x, .1, 3.4), mat("fch", (.25, .10, .06), .9, var=.4), .02, parent=r); cyl(.09, .22, (x, .1, 4.05), mat("fch"), parent=r)
+    for x, z in ((-1.5, .95), (1.5, .95), (-1.5, 1.75), (0, 1.75), (1.5, 1.75)): h = .62 if z < 1.5 else .46; plane(.66, h, (x, -1.206, z), gl, (pi / 2, 0, 0), r); boxes([((.76, .05, .05), (x, -1.21, z + h / 2)), ((.80, .09, .05), (x, -1.22, z - h / 2)), ((.05, .05, h), (x - .35, -1.21, z)), ((.05, .05, h), (x + .35, -1.21, z)), ((.03, .04, h), (x, -1.21, z)), ((.66, .04, .03), (x, -1.21, z))], fr, r)
+    box((.72, .06, 1.25), (0, -1.21, .63), mat("fdoor", (.05, .12, .09), .4, coat=.4), .02, parent=r); boxes([((.08, .08, 1.35), (-.40, -1.21, .67)), ((.08, .08, 1.35), (.40, -1.21, .67)), ((.90, .08, .08), (0, -1.21, 1.33))], fr, r); ball(.03, (.26, -1.26, .62), BRASS(), r); return r
+def endboard(d, case, cards, photo, extra=None):
+    """corkboard finish that pushes into the photo of frame 0 (the loop)"""
+    reset(d, world=(.02, .022, .03)); box((9, .2, 12), (0, .1, 0), mat("cork", (.42, .24, .11), .95, bump=.8, bscale=55, col2=(.24, .12, .05), vscale=38), 0)
+    def pin(x, z, y=-.06): ball(.055, (x, y - .08, z), RED(), sc=(1, .8, 1)); cyl(.018, .12, (x, y - .02, z), STEEL(), (pi / 2, 0, 0))
+    PZ, pw = .55, 1.30; ph = pw * 16 / 9; cd = empty((0, -.05, PZ)); box((pw + .20, .02, ph + .42), (0, 0, -.08), WHITE(), .008, parent=cd); im = img_mat("photo", photo, emit=1.0, rough=.35); plane(pw, ph, (0, -.013, 0), im, (pi / 2, 0, 0), cd, uv=True); pin(0, PZ + ph / 2 + .07)
+    P = [(-1.24, 1.75), (1.26, 1.55), (1.25, -.45), (-1.25, -.55)]; Rr = (.10, -.08, .09, -.07)
+    for (x, z), rr, (t, sz) in zip(P, Rr, cards):
+        c = empty((x, -.03, z)); c.rotation_euler = (0, rr, 0); box((.78, .012, .82), (0, 0, 0), PAPER(), .004, parent=c); text(t, sz, .006, (0, -.012, .10), m=RED(), parent=c, bev=.002); boxes([((.78 * q, .004, .018), (-(.78 * (.8 - q)) / 2, -.009, -.13 - .07 * i)) for i, q in enumerate((.8, .7, .5))], BLACK(), c); pin(x, z + .34)
+    ps = [(P[0][0], P[0][1] + .34), (0, PZ + ph / 2 + .07), (P[1][0], P[1][1] + .34), (P[2][0], P[2][1] + .34), (0, -1.45), (P[3][0], P[3][1] + .34), (P[0][0], P[0][1] + .34)]
+    for a, b in zip(ps, ps[1:]): tube([(a[0], -.13, a[1]), ((a[0] + b[0]) / 2, -.12, (a[1] + b[1]) / 2 - .07), (b[0], -.13, b[1])], .014, RED())
+    pin(0, -1.45)
+    if extra: extra(empty((0, -.16, -1.45)))
+    area((-2.6, -3.4, 3.4), (0, 0, .6), 120, WARM, 1.0); area((3.2, -2.6, -1.5), (0, 0, .3), 40, COOL, 1.5); area((0, -5, 0), (0, 0, .5), 45, WARM, 3); dist = ph
+    camera(lambda t: path(t, [(0, (.7, -8.0, -.3)), (1.6, (.12, -6.7, .12), out3), (d - .05, (0, -.063 - dist * .985, PZ), io)]), lambda t: path(t, [(0, (0, 0, .25)), (1.6, (0, 0, .35), out3), (d - .05, (0, 0, PZ), io)]), 36, 5.6, focus=lambda t: (0, -.06, .5))

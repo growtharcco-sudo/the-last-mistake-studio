@@ -9,3 +9,4 @@ queue/*/sheet.png
 __pycache__/
 *.pyc
 pipeline/scenes2d.py
+__pycache__/

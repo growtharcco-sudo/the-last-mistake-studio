@@ -1,8 +1,10 @@
 """python flagship/render.py <case dir> <shot> <outdir> [a b | --stills t1 t2.. [--pct 40 --spp 12]]   frames are local to the shot"""
 import sys, os, importlib.util, time, subprocess
 if sys.argv[2] == "all":        # render.py <case> all <outdir> <a> <b>: global frame range, one process per shot
-    import re
+    import re, json
+    J = os.path.join(sys.argv[1], "timing.json"); J = json.load(open(J)).get("cuts") if os.path.exists(J) else None
     src = open(os.path.join(sys.argv[1], "shots.py")).read(); a, b = int(sys.argv[4]), int(sys.argv[5]); T = [(m[0], round(float(m[1]) * 30), round(float(m[2]) * 30)) for m in re.findall(r"(S\d\d)=\(([\d.]+), ([\d.]+)\)", src)]
+    if J: T = [(k, *v) for k, v in J.items()]
     for sh, x, y in T:
         if max(a, x) < min(b, y): subprocess.run([sys.executable, __file__, sys.argv[1], sh, sys.argv[3], str(max(a, x) - x), str(min(b, y) - x)], check=True)
     sys.exit()

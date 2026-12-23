@@ -4,7 +4,7 @@ on:
     branches: [flagship-render]
     paths: ["flagship/RENDER"]
 permissions: { contents: write }
-env: { CASE: flagship/017_lustig, FRAMES: 2019, CHUNK: 32 }
+env: { CASE: flagship/018_train, FRAMES: 1867, CHUNK: 30 }
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 16
+      max-parallel: 18
       matrix: { r: "${{ fromJson(needs.plan.outputs.m) }}" }
     steps:
       - uses: actions/checkout@v4
