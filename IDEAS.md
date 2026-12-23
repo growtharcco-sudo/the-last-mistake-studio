@@ -38,3 +38,4 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - Albert Gonzalez (TJX card theft): an informant link to his online alias.
 - [used 008] Maxi Sopo: fugitive in Cancun; his public Facebook friends list included a former Justice Department official.
 - [used 009] Wolfgang Beltracchi: art forger; titanium white from a ready-made tube in a "1914" Campendonk.
+- [used 018] Great Train Robbery (1963): fingerprints left on a Monopoly set and a ketchup bottle at the hideout.
