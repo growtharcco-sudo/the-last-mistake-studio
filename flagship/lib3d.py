@@ -178,9 +178,9 @@ def torus(R, r, loc=(0, 0, 0), m=None, rot=(0, 0, 0), parent=None, sc=(1, 1, 1),
     v = [((R + r * math.cos(b)) * math.cos(a), (R + r * math.cos(b)) * math.sin(a), r * math.sin(b)) for a in (2 * pi * i / n for i in range(n)) for b in (2 * pi * j / k for j in range(k))]
     f = [(i * k + j, ((i + 1) % n) * k + j, ((i + 1) % n) * k + (j + 1) % k, i * k + (j + 1) % k) for i in range(n) for j in range(k)]
     o = mesh("torus", v, f, m, True, parent, loc, rot); o.scale = sc; return o
-def text(s, size=1, ext=.08, loc=(0, 0, 0), rot=(pi / 2, 0, 0), m=None, parent=None, bev=.012, align='CENTER', valign='CENTER'):
+def text(s, size=1, ext=.08, loc=(0, 0, 0), rot=(pi / 2, 0, 0), m=None, parent=None, bev=.012, align='CENTER', valign='CENTER', font=None):
     c = bpy.data.curves.new("tx", 'FONT'); c.body = s; c.size = size; c.extrude = ext; c.bevel_depth = bev; c.bevel_resolution = 2
-    c.align_x = align; c.align_y = valign; c.font = bpy.data.fonts.load(FONT, check_existing=True)
+    c.align_x = align; c.align_y = valign; c.font = bpy.data.fonts.load(font or FONT, check_existing=True)
     o = link(bpy.data.objects.new("tx", c)); o.location = loc; o.rotation_euler = rot
     if m: c.materials.append(m)
     if parent: o.parent = parent
@@ -584,3 +584,70 @@ def endboard(d, case, cards, photo, extra=None):
     if extra: extra(empty((0, -.16, -1.45)))
     area((-2.6, -3.4, 3.4), (0, 0, .6), 120, WARM, 1.0); area((3.2, -2.6, -1.5), (0, 0, .3), 40, COOL, 1.5); area((0, -5, 0), (0, 0, .5), 45, WARM, 3); dist = ph
     camera(lambda t: path(t, [(0, (.7, -8.0, -.3)), (1.6, (.12, -6.7, .12), out3), (d - .05, (0, -.063 - dist * .985, PZ), io)]), lambda t: path(t, [(0, (0, 0, .25)), (1.6, (0, 0, .35), out3), (d - .05, (0, 0, PZ), io)]), 36, 5.6, focus=lambda t: (0, -.06, .5))
+
+# ================= added for case 019 =================
+SCRIPT = os.path.join(HERE, "fonts", "Lora-Italic.ttf")
+HATS["cap"] = [(.215, -.03), (.225, -.02), (.24, .04), (.25, .08), (.20, .13), (.10, .15), (.001, .155)]
+HATS["kepi"] = [(.215, -.04), (.222, -.03), (.215, .06), (.20, .17), (.195, .18), (.001, .18)]
+HATS["beret"] = [(.205, -.01), (.212, .0), (.31, .05), (.30, .10), (.14, .135), (.02, .14), (.018, .175), (.001, .18)]
+def visor(f, m=None): o = lathe([(.001, 0), (.17, .0), (.17, .018), (.001, .018)], m or BLACK(), 30, (0, -.17, -.035), (.25, 0, 0), f["hat"]); o.scale = (1.05, .85, 1); return f
+def nomouth(f):
+    for c in list(f["head"].children):
+        if c.type == 'MESH' and abs(c.location.y + .178) < .01 and c.location.x == 0: bpy.data.objects.remove(c)
+    return f
+def peruggia(loc=(0, 0, 0), rz=0, arms=None, smock=True, **k):
+    f = figure(loc, rz, "cap", mat("smock", (.80, .78, .72), .85, bump=.35, bscale=22) if smock else mat("pcoat", (.10, .065, .045), .8, bump=.2, bscale=90), scarf=RED(), stache=mat("stp", (.05, .028, .015), .7), arms=arms, hatm=mat("capm", (.07, .055, .05), .85), band=mat("capm"), **k); return visor(f, mat("capm"))
+def gendarme(loc=(0, 0, 0), rz=0, arms=None, **k): return visor(figure(loc, rz, "kepi", mat("navy", (.018, .028, .075), .7, bump=.2, bscale=90), arms=arms, hatm=mat("navyh", (.012, .018, .05), .5), band=RED(), stache=mat("stg", (.10, .05, .025), .8), **k))
+def painting(parent=None, loc=(0, 0, 0), w=1.0, frame=True, img=None, m=None, glow=.12):
+    """w wide, 1.45 w high, faces -Y. returns root, [frame sides]"""
+    r = empty(loc, parent); h = w * 1.45; box((w, .03 * w, h), (0, .02 * w, 0), mat("panel", (.16, .085, .04), .8), .004, parent=r)
+    if img:
+        if "mona" not in S.mats: S.mats["mona"] = img_mat("mona", img, emit=glow, rough=.38)
+        m = S.mats["mona"]
+    plane(w, h, (0, 0, 0), m, (pi / 2, 0, 0), r, uv=True); F = []
+    if frame:
+        g = GOLD(); g2 = mat("gold2", (.62, .36, .10), .38, 1, bump=.5, bscale=30); t = .13 * w
+        for sx, sz, L in ((0, 1, w + 2 * t), (0, -1, w + 2 * t), (1, 0, h), (-1, 0, h)):
+            e = empty((sx * (w / 2 + t / 2), 0, sz * (h / 2 + t / 2)), r); v = sx != 0
+            box((t if v else L, .10 * w, L if v else t), (0, 0, 0), g2, .02 * w, parent=e); box((t * .35 if v else L * .985, .13 * w, L if v else t * .35), (sx * t * .25, 0, sz * t * .25), g, .015 * w, parent=e); box((t * .18 if v else L * .86, .12 * w, L if v else t * .18), (-sx * t * .36, 0, -sz * t * .36), g, .008 * w, parent=e); F.append(e)
+    return r, F
+def art(i, parent=None, loc=(0, 0, 0), w=.8, rz=0):
+    """background pictures: invented blurry landscapes"""
+    c = (((.30, .22, .10), (.05, .08, .10)), ((.12, .22, .28), (.30, .24, .14)), ((.34, .12, .06), (.06, .04, .03)), ((.16, .24, .10), (.42, .38, .24)), ((.40, .32, .22), (.10, .06, .08)))[i % 5]; r, _ = painting(parent, loc, w, True, m=mat("art%d" % (i % 5), c[0], .5, col2=c[1], vscale=3.2)); r.rotation_euler = (0, 0, rz); r.scale = (1, 1, (.62, 1.0, .78)[i % 3]); return r
+def wall_long(x0, x1, y=0, skip=(0,), h=5.2, col=(.26, .030, .034)):
+    """gallery wall along X, front at y"""
+    box((x1 - x0, .2, h), ((x0 + x1) / 2, y + .1, h / 2), mat("gwall", col, .85, var=.14, vscale=1.2, bump=.15, bscale=60), 0); g = mat("gold2", (.62, .36, .10), .38, 1, bump=.5, bscale=30); cr = mat("cream", (.62, .55, .42), .6); wd = mat("dado", (.10, .045, .022), .4, coat=.3)
+    box((x1 - x0, .08, .75), ((x0 + x1) / 2, y - .03, .375), wd, 0); box((x1 - x0, .12, .06), ((x0 + x1) / 2, y - .05, .78), g, .01); box((x1 - x0, .30, .28), ((x0 + x1) / 2, y - .10, h - .5), cr, .04); box((x1 - x0, .36, .06), ((x0 + x1) / 2, y - .12, h - .70), g, .01)
+def parquet():
+    plane(60, 40, (0, 0, 0), mat("parq", (.27, .125, .05), .22, var=.35, vscale=1.2, coat=.5)); boxes([((60, .008, .002), (0, -14 + i * .32, .001)) for i in range(60)] + [((.008, .32, .002), (-9 + ((i * 7) % 18) + (j % 3) * .33, -13.84 + j * .32, .001)) for j in range(58) for i in range(18)], mat("gapm", (.05, .022, .01), .8))
+def hooks(z, w, parent=None, y=0): 
+    out = []
+    for sx in (-1, 1):
+        for sz in (-1, 1): e = empty((sx * w * .36, y, z + sz * w * .5), parent); cyl(.035, .03, (0, -.015, 0), BRASS(), (pi / 2, 0, 0), e, 20); tube([(0, -.02, 0), (0, -.13, -.01), (0, -.15, .05)], .014, BRASS(), e); out.append(e)
+    return out
+def palace(y=9, parent=None):
+    """a long French palace front (simplified)"""
+    r = empty((0, y, 0), parent); st = mat("pstone", (.58, .49, .35), .85, var=.18, vscale=1.4, bump=.2, bscale=9); lt = mat("pstone2", (.70, .62, .47), .8); gl = mat("pglass", (.05, .075, .11), .1); sl = mat("slate", (.09, .11, .15), .55); B, G, W = [], [], []
+    B.append(((26, 2, 3.6), (0, 1, 1.8))); [W.append(((26.1, 2.16, .10), (0, 1, z))) for z in (.35, 1.95, 3.6)]
+    for i in range(-14, 15):
+        x = i * .9
+        if abs(x) < 1.6: continue
+        G.append(((.46, .05, .95), (x, -.01, 1.05))); G.append(((.44, .05, .95), (x, -.01, 2.75))); W += [((.60, .09, .07), (x, -.03, 1.60)), ((.60, .09, .07), (x, -.03, 3.30)), ((.09, .12, 3.1), (x + .45, -.03, 1.95)), ((.58, .10, .06), (x, -.03, 2.22))]
+    boxes(B, st, r); boxes(G, gl, r); boxes(W, lt, r); mesh("roof", [(-13.1, -.1, 3.65), (13.1, -.1, 3.65), (13.1, 2.1, 3.65), (-13.1, 2.1, 3.65), (-12.7, .55, 4.8), (12.7, .55, 4.8), (12.7, 1.5, 4.8), (-12.7, 1.5, 4.8)], CUBE_F, sl, parent=r)
+    box((3.1, 2.5, 4.5), (0, .8, 2.25), st, .02, parent=r); mesh("pav", [(-1.62, -.55, 4.5), (1.62, -.55, 4.5), (1.62, 2.1, 4.5), (-1.62, 2.1, 4.5), (-1.0, .1, 6.1), (1.0, .1, 6.1), (1.0, 1.5, 6.1), (-1.0, 1.5, 6.1)], CUBE_F, sl, parent=r); box((3.3, 2.7, .14), (0, .8, 4.5), lt, .02, parent=r); box((2.15, 1.6, .10), (0, .8, 6.12), lt, .02, parent=r)
+    for x in (-1.25, -.72, .72, 1.25): cyl(.10, 3.7, (x, -.62, 1.95), lt, parent=r, b=.1)
+    mesh("ped", [(-1.6, -.80, 3.85), (1.6, -.80, 3.85), (0, -.80, 4.55), (-1.6, -.3, 3.85), (1.6, -.3, 3.85), (0, -.3, 4.55)], [(0, 1, 2), (3, 5, 4), (0, 2, 5, 3), (1, 4, 5, 2), (0, 3, 4, 1)], lt, parent=r); box((1.0, .06, 1.9), (0, -.46, 1.05), mat("pdoor", (.05, .10, .08), .4, coat=.4), .02, parent=r); box((.03, .08, 1.9), (0, -.48, 1.05), BLACK(), 0, parent=r); [ball(.04, (x, -.51, 1.0), BRASS(), r) for x in (-.09, .09)]; plane(.8, .7, (0, -.47, 2.7), gl, (pi / 2, 0, 0), r)
+    for i in range(3): box((3.4 - .0 * i, .35 + .3 * (3 - i), .10), (0, -.75 - .15 * (3 - i), .05 + .10 * i), lt, .015, parent=r)
+    return r
+def trunk(parent=None, loc=(0, 0, 0), w=1.35, d=.72, h=.62):
+    """old travelling trunk: root, lid (rotate X negative to open), front panel"""
+    r = empty(loc, parent); m = mat("trunkw", (.20, .10, .045), .55, var=.4, vscale=3, bump=.25, bscale=12); b = mat("trunkb", (.045, .035, .03), .4, .6); t = .04
+    for s_, c in (((w, d, t), (0, 0, t / 2)), ((w, t, h), (0, d / 2, h / 2)), ((t, d, h), (-w / 2, 0, h / 2)), ((t, d, h), (w / 2, 0, h / 2))): box(s_, c, m, .012, parent=r)
+    f = empty((0, -d / 2, h / 2), r); box((w, t, h), (0, 0, 0), m, .012, parent=f); [box((.09, .02, h + .01), (x, -.025, 0), b, .008, parent=f) for x in (-w * .34, w * .34)]; box((.16, .04, .16), (0, -.03, h * .30), BRASS(), .015, parent=f); [box((.10, .06, .10), (sx * (w / 2 - .03), -.005, sz * (h / 2 - .04)), BRASS(), .015, parent=f) for sx in (-1, 1) for sz in (-1, 1)]
+    lid = empty((0, d / 2, h), r); box((w + .02, d + .02, .10), (0, -d / 2, .05), m, .035, parent=lid); [box((.09, d + .04, .11), (x, -d / 2, .055), b, .012, parent=lid) for x in (-w * .34, w * .34)]; plane(w - .1, d - .1, (0, -d / 2, -.002), mat("lining2", (.42, .30, .20), .9), (pi, 0, 0), lid); return r, lid, f
+def envelope(parent=None, loc=(0, 0, 0), s=1.0, front=True):
+    r = empty(loc, parent); r.scale = (s,) * 3; box((1.0, .03, .62), (0, 0, 0), PAPER(), .008, parent=r)
+    if front: boxes([((.34 - .06 * i, .004, .014), (.02, -.0175, .02 - .075 * i)) for i in range(3)], mat("blue", (.02, .05, .25), .6), r); box((.13, .006, .16), (.38, -.018, .19), RED(), .002, parent=r); text("5", .09, .002, (.38, -.022, .19), m=WHITE(), parent=r, bev=.0004); [torus(.085, .005, (.27, -.019, .18), BLACK(), (pi / 2, 0, 0), r)]
+    else: tube([(-.49, -.018, .30), (0, -.02, -.04), (.49, -.018, .30)], .004, mat("fold", (.45, .38, .27), .9), r, smooth=False); lathe([(.001, 0), (.085, 0), (.09, .012), (.075, .022), (.001, .02)], RED(), 30, (0, -.016, -.03), (pi / 2, 0, 0), r)
+    return r
+def magnifier(parent=None, loc=(0, 0, 0)): r = empty(loc, parent); torus(.15, .02, (0, 0, .18), BRASS(), (pi / 2, 0, 0), r); cyl(.14, .012, (0, 0, .18), mat("lensm", (.45, .62, .72), .05, coat=1), (pi / 2, 0, 0), r); cyl(.025, .26, (0, 0, -.09), WOOD(), parent=r); return r
