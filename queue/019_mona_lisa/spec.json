@@ -1,0 +1,146 @@
+{
+ "id": "019_mona_lisa",
+ "case": "019",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phrases": [
+  {
+   "say": "He walked out of the Louvre with the Mona Lisa.",
+   "pause": 0.1
+  },
+  {
+   "say": "And nobody noticed for a whole day.",
+   "pause": 0.25
+  },
+  {
+   "say": "Then he made one mistake. He wrote a letter.",
+   "pause": 0.4
+  },
+  {
+   "say": "Paris, nineteen eleven. A Monday. The museum is closed.",
+   "pause": 0.14
+  },
+  {
+   "say": "Vincenzo Peruggia walks in, wearing a white worker's coat. He used to work there.",
+   "pause": 0.16
+  },
+  {
+   "say": "He lifts the painting off four hooks, strips off the frame, and heads for the exit.",
+   "pause": 0.16
+  },
+  {
+   "say": "The door is locked. So a plumber opens it for him.",
+   "pause": 0.35
+  },
+  {
+   "say": "The next day, panic. Sixty policemen search for her.",
+   "pause": 0.12
+  },
+  {
+   "say": "They even question Picasso.",
+   "pause": 0.25
+  },
+  {
+   "say": "Thousands of people line up, just to stare at an empty wall.",
+   "pause": 0.2
+  },
+  {
+   "say": "Police question Peruggia too. In his own room. She is right there, hidden in a trunk.",
+   "pause": 0.3
+  },
+  {
+   "say": "His thumbprint? On the glass. Nobody checks it against his.",
+   "pause": 0.3
+  },
+  {
+   "say": "Two years later, he wants to cash in. He writes to an art dealer in Italy, and signs it: Leonardo.",
+   "pause": 0.3
+  },
+  {
+   "say": "The dealer brings a museum director. The trunk opens. It's really her.",
+   "pause": 0.2
+  },
+  {
+   "say": "They ask to take her away, just to be sure. He says yes.",
+   "pause": 0.2
+  },
+  {
+   "say": "He waits at his hotel for the money. The police knock instead.",
+   "pause": 0.35
+  },
+  {
+   "say": "He fooled the guards, the detectives, and all of Paris.",
+   "pause": 0.25
+  },
+  {
+   "say": "Then he mailed his own confession.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Monday 21 Aug 1911, museum closed; white staff smock; four iron pegs; frame left on a stairway; plumber opened the door; missed the next day; at least 60 officers; questioned at his apartment; thumbprint on the glass never matched to his file; contacted Alfredo Geri as Leonardo V.; Giovanni Poggi authenticated; arrested at his hotel 12 Dec 1913",
+   "url": "https://en.wikipedia.org/wiki/Vincenzo_Peruggia",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "False-bottom trunk in his room; thousands came to stare at the empty wall with four hooks",
+   "url": "https://www.smithsonianmag.com/arts-culture/stolen-how-the-mona-lisa-became-the-worlds-most-famous-painting-16406234/",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Former Louvre employee; questioned twice; letter to Florentine dealer under an alias; Picasso questioned and cleared",
+   "url": "https://www.history.com/news/the-heist-that-made-the-mona-lisa-famous",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "Police went through his apartment in 1911 and did not find it; false bottom of a trunk; Picasso questioned",
+   "url": "https://amp.cnn.com/cnn/style/article/the-many-thefts-of-mona-lisa",
+   "fetched": "2026-12-24"
+  },
+  {
+   "fact": "A Monday, museum closed; guards assumed staff had moved the painting",
+   "url": "https://europeana.eu/en/blog/did-picasso-steal-the-mona-lisa",
+   "fetched": "2026-12-24"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1913-1911",
+   "expect": "2",
+   "note": "Two years later"
+  },
+  {
+   "expr": "2*2",
+   "expect": "4",
+   "note": "four hooks"
+  },
+  {
+   "expr": "60",
+   "expect": "60",
+   "note": "at least 60 policemen"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-25T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He walked out of the Louvre with the Mona Lisa. And nobody noticed for a whole day.\n\nMonday, 21 August 1911. The museum was closed. Vincenzo Peruggia, who had worked there, walked in wearing a white worker's smock, lifted the painting off four hooks and left the frame on a staircase. When an exit was locked, a plumber let him out.\n\nAt least 60 policemen searched the building. Picasso was questioned. Thousands came to stare at the empty wall. Police even questioned Peruggia in his own room, with the painting hidden in his trunk. His thumbprint was on the glass, but it was never checked against his file.\n\nTwo years later he wrote to an art dealer in Florence, using the name Leonardo. The dealer brought the director of the Uffizi, who confirmed it was the real one. Police arrested Peruggia at his hotel. He said he only wanted to bring her home to Italy. Many historians think it was about money.\n\nThe last mistake: he wrote the letter.\n\nSources: Smithsonian Magazine, History, CNN, Europeana, Wikipedia.\n\nPatriot or thief: what do you think he was?\n\n#thelastmistake #truecrime #monalisa #heist #casefiles",
+  "youtube_title": "He Stole the Mona Lisa, Then Gave Himself Away in a Letter",
+  "youtube_description": "In August 1911 a former Louvre worker walked out with the Mona Lisa. Police questioned him in his own room and missed her. Two years later he wrote to an art dealer in Italy and gave himself away.\n\nSources:\n• Smithsonian Magazine, \"Stolen: How the Mona Lisa Became the World's Most Famous Painting\" (fetched Dec 24, 2026)\n• History, \"The Heist That Made the Mona Lisa Famous\" (fetched Dec 24, 2026)\n• CNN Style, \"The many thefts of Mona Lisa\" (fetched Dec 24, 2026)\n• Europeana, \"Did Picasso steal the Mona Lisa?\" (fetched Dec 24, 2026)\n• Wikipedia, \"Vincenzo Peruggia\" (fetched Dec 24, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #MonaLisa #Shorts"
+ }
+}
