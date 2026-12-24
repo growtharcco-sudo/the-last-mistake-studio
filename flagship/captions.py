@@ -60,7 +60,7 @@ def over(img, sp, cx, cy, s=1.0, al=1.0):
     q = sp[Y0 - y:Y1 - y, X0 - x:X1 - x]; a = q[..., 3:4].astype(np.float32) * (al / 255); r = img[Y0:Y1, X0:X1]; r[:] = (r * (1 - a) + q[..., :3] * a + .5).astype(np.uint8)
 def draw(img, G, t, y=1470):
     for i, g in enumerate(G):
-        a = g[0][1] - .04; b = min(g[-1][2] + .35, G[i + 1][0][1] - .04) if i + 1 < len(G) else g[-1][2] + .3
+        a = g[0][1] - .04; b = min(g[-1][2] + .35, G[i + 1][0][1] - .04) if i + 1 < len(G) else g[-1][2] + .2
         if not a <= t < b: continue
         ws = [FT.getlength(k[0]) for k in g]; x = 540 - (sum(ws) + 26 * (len(g) - 1)) / 2
         for k, w in zip(g, ws):
