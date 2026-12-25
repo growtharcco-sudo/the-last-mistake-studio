@@ -1,0 +1,154 @@
+{
+ "id": "021_sisi_star",
+ "case": "021",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phrases": [
+  {
+   "say": "He says he jumped out of a plane to rob a palace.",
+   "pause": 0.12
+  },
+  {
+   "say": "He was caught because of a parked van.",
+   "pause": 0.3
+  },
+  {
+   "say": "Vienna, nineteen ninety eight. A palace is showing the diamond star of an empress.",
+   "pause": 0.25
+  },
+  {
+   "say": "Gerald Blanchard takes the tour. And he films everything.",
+   "pause": 0.25
+  },
+  {
+   "say": "Then he visits the gift shop. And buys a copy.",
+   "pause": 0.3
+  },
+  {
+   "say": "That night, he says, he lands on the roof. By parachute.",
+   "pause": 0.25
+  },
+  {
+   "say": "He takes the real star. And leaves the souvenir.",
+   "pause": 0.3
+  },
+  {
+   "say": "For two weeks, visitors admire a fake. Nobody notices.",
+   "pause": 0.25
+  },
+  {
+   "say": "The real one is gone for nine years.",
+   "pause": 0.3
+  },
+  {
+   "say": "Canada, two thousand and four. A new bank is about to open. The cash machines are full.",
+   "pause": 0.2
+  },
+  {
+   "say": "By morning, they're empty. Half a million dollars, gone.",
+   "pause": 0.3
+  },
+  {
+   "say": "But next door, a Walmart worker sees a strange van. He writes down the plate.",
+   "pause": 0.25
+  },
+  {
+   "say": "Police call the rental company. Who rented it?",
+   "pause": 0.35
+  },
+  {
+   "say": "Gerald Blanchard. His real name.",
+   "pause": 0.35
+  },
+  {
+   "say": "So they tap his phone. And they wait.",
+   "pause": 0.25
+  },
+  {
+   "say": "Two thousand and seven. Busted.",
+   "pause": 0.15
+  },
+  {
+   "say": "He makes a deal, and leads them to his grandmother's basement.",
+   "pause": 0.25
+  },
+  {
+   "say": "And there it is. The star.",
+   "pause": 0.45
+  },
+  {
+   "say": "A fake star fooled a palace.",
+   "pause": 0.2
+  },
+  {
+   "say": "A real name caught him.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "1998 theft at Schonbrunn; toured with video; replica from souvenir shop; parachute found near grounds; he says he parachuted onto the roof; swap noticed about two weeks later; arrested Jan 2007; 16 charges, eight years; star in grandmother's basement",
+   "url": "https://en.wikipedia.org/wiki/Gerald_Blanchard",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Star stolen June 1998 from a high security case, reappeared nine years later in Canada",
+   "url": "https://www.vienna.at/gestohlener-diamantstern-kehrt-ins-sisi-museum-zurck/1899088",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "2004 Winnipeg CIBC, half a million from ATMs; Walmart employee noticed the van; Blanchard's name on the rental agreement; wiretap",
+   "url": "https://www.bustle.com/entertainment/where-is-gerald-blanchard-now-jewel-thief",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "About $500,000 from ATMs of a soon to open branch; Walmart employee saw the vehicle; star at grandmother's home",
+   "url": "https://www.yahoo.com/entertainment/true-story-behind-hulu-documentary-174744918.html",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Pleaded guilty to 16 charges in Winnipeg court; police wiretap; star found at a relative's home",
+   "url": "https://www.cbc.ca/news/canada/manitoba/super-thief-eyes-career-as-security-consultant-1.934368",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2007-1998",
+   "expect": "9",
+   "note": "gone for nine years"
+  },
+  {
+   "expr": "2*7",
+   "expect": "14",
+   "note": "two weeks, day counter ends at 14"
+  },
+  {
+   "expr": "1000000/2",
+   "expect": "500000",
+   "note": "half a million; Wikipedia says 750,000"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-27T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He took a royal diamond star and left a gift shop copy in its place. A parked van gave him away.\n\nVienna, June 1998. Schönbrunn Palace was showing a diamond and pearl star that belonged to Empress Elisabeth, known as Sisi. Gerald Blanchard toured the palace with a video camera, and the real star was swapped for a souvenir copy. It took about two weeks for anyone to notice. He later said he had parachuted onto the roof at night. That is his own account, but police did find a parachute near the palace.\n\nThe star was missing for nine years. In 2004 he emptied the cash machines of a new bank in Winnipeg that had not opened yet. Reports say about half a million dollars or more. But a worker at the Walmart next door noticed a strange van and noted its plate. It was a rental, and the name on it was his own.\n\nPolice tapped his phones and arrested him in 2007. As part of a deal, he led them to the star in his grandmother's basement. He pleaded guilty to 16 charges and got eight years. The star is back in Vienna.\n\nThe last mistake: he used his real name.\n\nSources: Wikipedia, CBC News, Vienna.at, Bustle, Yahoo Entertainment.\n\nDo you believe the parachute story?\n\n#thelastmistake #truecrime #heist #vienna #casefiles",
+  "youtube_title": "He Stole a Royal Diamond and Left a Gift Shop Copy",
+  "youtube_description": "Vienna, 1998. An empress's diamond star is swapped for a gift shop copy, and it takes about two weeks for anyone to notice. Years later, a rented van in Canada leads police to the thief. The parachute landing is his own account.\n\nSources:\n• Wikipedia, \"Gerald Blanchard\" (fetched Dec 25, 2026)\n• CBC News, \"Super-thief eyes career as security consultant\" (fetched Dec 25, 2026)\n• Vienna.at, on the star's return to the Sisi Museum (fetched Dec 25, 2026)\n• Bustle, \"Where Is Gerald Blanchard Now?\" (fetched Dec 25, 2026)\n• Yahoo Entertainment, \"The True Story Behind The Jewel Thief\" (fetched Dec 25, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Heist #Shorts"
+ }
+}

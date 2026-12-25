@@ -41,3 +41,4 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 018] Great Train Robbery (1963): fingerprints left on a Monopoly set and a ketchup bottle at the hideout.
 - [used 019] Mona Lisa theft (1911): Vincenzo Peruggia wrote to an art dealer signed Leonardo and gave himself away.
 - [used 020] Lemon juice robber (1995): McArthur Wheeler trusted one bad test photo that seemed to prove he was invisible.
+- [used 021] Star of Empress Sisi (1998/2004): Gerald Blanchard rented the getaway van in his real name.
