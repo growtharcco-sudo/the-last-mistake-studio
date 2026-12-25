@@ -1,0 +1,142 @@
+{
+ "id": "023_fake_wine",
+ "case": "023",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "phrases": [
+  {
+   "say": "He sold wine to millionaires.",
+   "pause": 0.12
+  },
+  {
+   "say": "He made it in his kitchen.",
+   "pause": 0.3
+  },
+  {
+   "say": "New York, two thousand and six. Rudy Kurniawan is a star of the wine world.",
+   "pause": 0.25
+  },
+  {
+   "say": "One auction of his bottles makes almost twenty five million dollars.",
+   "pause": 0.3
+  },
+  {
+   "say": "The secret? He buys cheaper wine.",
+   "pause": 0.2
+  },
+  {
+   "say": "He blends it. He bottles it. And he prints old labels at home.",
+   "pause": 0.3
+  },
+  {
+   "say": "Rich collectors love it. Even experts are fooled.",
+   "pause": 0.3
+  },
+  {
+   "say": "Then he sells bottles from a famous French winery. The year on the label? Nineteen forty five.",
+   "pause": 0.3
+  },
+  {
+   "say": "In France, one man sees the list. He runs that winery.",
+   "pause": 0.25
+  },
+  {
+   "say": "And he knows his family first made that wine in nineteen eighty two.",
+   "pause": 0.4
+  },
+  {
+   "say": "So he flies to New York.",
+   "pause": 0.15
+  },
+  {
+   "say": "And stops the sale.",
+   "pause": 0.3
+  },
+  {
+   "say": "Four years later, the F B I is at the door.",
+   "pause": 0.2
+  },
+  {
+   "say": "Inside? Corks. Stamps. Thousands of fake labels.",
+   "pause": 0.3
+  },
+  {
+   "say": "Ten years in prison.",
+   "pause": 0.35
+  },
+  {
+   "say": "He could fake the taste, the cork, and the label.",
+   "pause": 0.25
+  },
+  {
+   "say": "But not a wine that never existed.",
+   "pause": 0.5
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Mixed cheaper wines, bottled them with fake labels, sold to wealthy collectors; home lab in Arcadia, California; sentenced to 10 years",
+   "url": "https://www.justice.gov/usao-sdny/pr/prominent-wine-dealer-rudy-kurniawan-sentenced-manhattan-federal-court-10-years-prison",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "FBI at his door in 2012 found corks, stamps and 18,000 fake labels",
+   "url": "https://www.winespectator.com/articles/wine-counterfeiter-rudy-kurniawan-sentenced-to-10-years-in-prison-50301",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Blended wines in his kitchen; labels printed on home computer",
+   "url": "https://www.decanter.com/wine-news/wine-fraudster-rudy-kurniawan-sentenced-to-10-years-in-prison-7895/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "2006 auction of his wine: $24.7 million; Clos Saint-Denis lots 1945 to 1971; none made by Domaine Ponsot before 1982; arrested 8 March 2012",
+   "url": "https://en.wikipedia.org/wiki/Rudy_Kurniawan",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Laurent Ponsot came from France in person in 2008 and the lots were withdrawn; first produced in 1982",
+   "url": "https://thehustle.co/the-man-who-sold-millions-in-counterfeit-wine-to-rich-collectors",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2012-2008",
+   "expect": "4",
+   "note": "four years from the stopped sale to the arrest"
+  },
+  {
+   "expr": "round(24.7)",
+   "expect": "25",
+   "note": "almost 25 million dollars (24.7)"
+  },
+  {
+   "expr": "1982-1945",
+   "expect": "37",
+   "note": "years between the label and the first real bottle"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-29T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He could fake the taste, the cork and the label. He could not fake history.\n\nIn 2006, Rudy Kurniawan was a star of the wine world. One New York auction of bottles from his cellar brought in $24.7 million. But at home in Arcadia, California, he was mixing cheaper wines in his kitchen, pouring them into old bottles and adding labels he printed himself.\n\nIn 2008, an auction listed his bottles of Clos Saint-Denis from Domaine Ponsot, with years going back to 1945. In Burgundy, Laurent Ponsot saw a problem. His family had never made that wine before 1982. He flew to New York, and the bottles were withdrawn from the sale.\n\nIn March 2012 the FBI arrived. Inside the house were corks, stamps and thousands of fake labels. In 2014 he was sentenced to 10 years in prison and ordered to pay back $28.4 million.\n\nThe last mistake: he sold a wine that never existed.\n\nSources: US Department of Justice, Wine Spectator, Decanter, The Hustle, Wikipedia.\n\nCould you tell a $10 wine from a $10,000 one?\n\n#thelastmistake #truecrime #wine #fraud #casefiles",
+  "youtube_title": "He Sold Millions in Fake Wine. One Date Caught Him.",
+  "youtube_description": "New York, 2006. Rudy Kurniawan sells millions of dollars of rare wine to rich collectors. He makes it in his kitchen. Then he sells bottles from a year when that wine did not exist, and one French winemaker notices.\n\nSources:\n• US Department of Justice, \"Prominent Wine Dealer Rudy Kurniawan Sentenced\" (fetched Dec 26, 2026)\n• Wine Spectator, \"Wine Counterfeiter Rudy Kurniawan Sentenced to 10 Years in Prison\" (fetched Dec 26, 2026)\n• Decanter, \"Wine fraudster Rudy Kurniawan sentenced\" (fetched Dec 26, 2026)\n• The Hustle, on the 2008 Ponsot auction (fetched Dec 26, 2026)\n• Wikipedia, \"Rudy Kurniawan\" (fetched Dec 26, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Wine #Shorts"
+ }
+}
