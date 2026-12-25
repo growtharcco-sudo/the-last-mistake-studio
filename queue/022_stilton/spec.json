@@ -1,0 +1,128 @@
+{
+ "id": "022_stilton",
+ "case": "022",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "phrases": [
+  {
+   "say": "This piece of cheese sent a man to prison.",
+   "pause": 0.12
+  },
+  {
+   "say": "For thirteen and a half years.",
+   "pause": 0.3
+  },
+  {
+   "say": "Liverpool, twenty twenty. A drug dealer calls himself Toffeeforce.",
+   "pause": 0.25
+  },
+  {
+   "say": "Nobody knows his real name.",
+   "pause": 0.25
+  },
+  {
+   "say": "He has a special phone. Every message is secret.",
+   "pause": 0.25
+  },
+  {
+   "say": "Sixty thousand people use the network. They think nobody can read it.",
+   "pause": 0.3
+  },
+  {
+   "say": "They're wrong. Police are already inside.",
+   "pause": 0.3
+  },
+  {
+   "say": "They read everything. But Toffeeforce is only a nickname.",
+   "pause": 0.3
+  },
+  {
+   "say": "Then he goes shopping. And he finds a lovely Stilton.",
+   "pause": 0.2
+  },
+  {
+   "say": "So he shares a photo. A block of cheese, in his hand.",
+   "pause": 0.35
+  },
+  {
+   "say": "Police zoom in. Past the label. Past the cheese.",
+   "pause": 0.25
+  },
+  {
+   "say": "There. Fingerprints.",
+   "pause": 0.45
+  },
+  {
+   "say": "Experts study them. One match. Carl Stewart.",
+   "pause": 0.35
+  },
+  {
+   "say": "He pleads guilty. Thirteen and a half years.",
+   "pause": 0.35
+  },
+  {
+   "say": "He hid his name. He hid his face. He hid his messages.",
+   "pause": 0.25
+  },
+  {
+   "say": "He forgot his fingers.",
+   "pause": 0.5
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Carl Stewart, 39, Liverpool, EncroChat handle Toffeeforce; photo of hand holding Stilton; palm and fingerprints analysed; 13 years six months",
+   "url": "https://www.cbsnews.com/news/carl-stewart-drug-dealer-identified-cheese-photo-encrochat/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Pleaded guilty; sentenced to 13 years six months; police said love of Stilton led to arrest",
+   "url": "https://edition.cnn.com/2021/05/25/uk/drug-dealer-cheese-sentenced-scli-gbr-intl",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Evidence from a picture of himself holding a small block of Stilton",
+   "url": "https://www.nbcnews.com/news/world/drug-dealer-identified-cheese-photo-posted-encrypted-message-service-n1268718",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "EncroChat cracked in April 2020; estimated 60,000 users worldwide",
+   "url": "https://nationalcrimeagency.gov.uk/news/nca-not-fu-ing-about-say-kingpin-criminals",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "13+6/12",
+   "expect": "13.5",
+   "note": "13 years and six months"
+  },
+  {
+   "expr": "60*1000",
+   "expect": "60000",
+   "note": "estimated EncroChat users"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-28T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He hid his name, his face and his messages. Then he shared a photo of some cheese.\n\nLiverpool, 2020. A drug dealer used the nickname Toffeeforce on EncroChat, a network of encrypted phones with around 60,000 users. Many of them believed nobody could read what they wrote. But European police had already broken in.\n\nInvestigators could read his messages, but they still needed to know who he was. Then they found a picture he had sent: a block of Stilton from a Marks & Spencer shop, sitting in the palm of his hand. His palm and fingers were clear enough for police to analyse the prints.\n\nThey belonged to Carl Stewart, 39. He pleaded guilty to conspiracy to supply drugs and transferring criminal property. In May 2021 he was sentenced to 13 years and six months. Police said his love of Stilton led to his downfall.\n\nThe last mistake: he forgot about his fingers.\n\nSources: CBS News, CNN, NBC News, National Crime Agency.\n\nWhat is the silliest way you have ever been caught?\n\n#thelastmistake #truecrime #cheese #liverpool #casefiles",
+  "youtube_title": "A Photo of Cheese Sent This Drug Dealer to Prison",
+  "youtube_description": "Liverpool, 2020. A drug dealer hides behind a nickname on an encrypted phone network. Then he shares a photo of a block of Stilton in his hand, and police read his fingerprints from the picture.\n\nSources:\n• CBS News, \"Drug dealer identified by photo of cheese\" (fetched Dec 25, 2026)\n• CNN, \"Drug dealer jailed after sharing a photo of cheese\" (fetched Dec 25, 2026)\n• NBC News, \"Drug dealer identified by cheese photo\" (fetched Dec 25, 2026)\n• National Crime Agency, on EncroChat and Operation Venetic (fetched Dec 25, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Cheese #Shorts"
+ }
+}
