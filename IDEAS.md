@@ -40,3 +40,4 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 009] Wolfgang Beltracchi: art forger; titanium white from a ready-made tube in a "1914" Campendonk.
 - [used 018] Great Train Robbery (1963): fingerprints left on a Monopoly set and a ketchup bottle at the hideout.
 - [used 019] Mona Lisa theft (1911): Vincenzo Peruggia wrote to an art dealer signed Leonardo and gave himself away.
+- [used 020] Lemon juice robber (1995): McArthur Wheeler trusted one bad test photo that seemed to prove he was invisible.

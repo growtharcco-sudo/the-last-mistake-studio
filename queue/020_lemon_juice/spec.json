@@ -1,0 +1,146 @@
+{
+ "id": "020_lemon_juice",
+ "case": "020",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "phrases": [
+  {
+   "say": "This man robbed two banks without a mask.",
+   "pause": 0.12
+  },
+  {
+   "say": "He was sure the cameras could not see him.",
+   "pause": 0.25
+  },
+  {
+   "say": "Why? Lemon juice.",
+   "pause": 0.4
+  },
+  {
+   "say": "Pittsburgh, nineteen ninety five. McArthur Wheeler's partner tells him a secret.",
+   "pause": 0.2
+  },
+  {
+   "say": "Lemon juice is invisible ink. So put it on your face, and you are invisible too.",
+   "pause": 0.3
+  },
+  {
+   "say": "Even Wheeler has doubts. So he runs a test.",
+   "pause": 0.2
+  },
+  {
+   "say": "He covers his face in juice. It burns. He can barely see.",
+   "pause": 0.2
+  },
+  {
+   "say": "Then he takes a photo of himself. And he's not in it.",
+   "pause": 0.4
+  },
+  {
+   "say": "That's his proof. He's invisible.",
+   "pause": 0.25
+  },
+  {
+   "say": "January sixth. Two banks. Broad daylight. No mask.",
+   "pause": 0.2
+  },
+  {
+   "say": "And the cameras see everything.",
+   "pause": 0.3
+  },
+  {
+   "say": "In April, his face is on the eleven o'clock news.",
+   "pause": 0.2
+  },
+  {
+   "say": "Less than an hour later, he's under arrest.",
+   "pause": 0.25
+  },
+  {
+   "say": "Police show him the pictures. He's stunned. But I wore the lemon juice!",
+   "pause": 0.4
+  },
+  {
+   "say": "So why was that test photo empty? Police had three guesses. Bad film. Bad settings. Or he missed his own face.",
+   "pause": 0.35
+  },
+  {
+   "say": "He got twenty four and a half years.",
+   "pause": 0.2
+  },
+  {
+   "say": "And two scientists turned it into a famous idea. When you know too little, you can't see that you're wrong.",
+   "pause": 0.35
+  },
+  {
+   "say": "His last mistake? He trusted one bad photo.",
+   "pause": 0.45
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "6 Jan 1995, two banks, first at 2:47 pm; no masks; lemon juice; partner Johnson told him; Polaroid test; aired on 11 pm news 19 April; arrested 12:10 am 20 April; 24.5 years; inspired Dunning and Kruger 1999",
+   "url": "https://en.wikipedia.org/wiki/1995_Greater_Pittsburgh_bank_robberies",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "1996 Post-Gazette extract: sceptical at first, juice burned his face and eyes, had to squint, blank Polaroid, three explanations, quote",
+   "url": "https://oddthisday.substack.com/p/odd-this-day-5ab550518844",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Errol Morris: arrest less than an hour after broadcast; three explanations; Dunning's idea",
+   "url": "https://neilgreenberg.com/ao-reading-the-anosognosics-dilemma-morris-2010/",
+   "fetched": "2026-12-25"
+  },
+  {
+   "fact": "Bottom quarter scored at the 12th percentile, estimated the 62nd",
+   "url": "https://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect",
+   "fetched": "2026-12-25"
+  }
+ ],
+ "math": [
+  {
+   "expr": "1+1",
+   "expect": "2",
+   "note": "two banks: Mellon Swissvale, Fidelity Brighton Heights"
+  },
+  {
+   "expr": "24*60+10-23*60",
+   "expect": "70",
+   "note": "minutes from the START of the 11 pm news to the 12:10 am arrest; sources say under an hour after the segment aired"
+  },
+  {
+   "expr": "49/2",
+   "expect": "24.5",
+   "note": "sentence in years"
+  },
+  {
+   "expr": "3",
+   "expect": "3",
+   "note": "three guesses"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-26T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He robbed two banks without a mask, because he believed lemon juice made his face invisible to cameras.\n\nPittsburgh, 6 January 1995. McArthur Wheeler's partner had told him that lemon juice works like invisible ink, so a face covered in it would not show up on camera. Wheeler had doubts, so he tested it. The juice burned his eyes, but he took a Polaroid of himself and he was not in the picture. That was enough for him.\n\nTwo armed robberies later, the security cameras had his face. On 19 April his picture was shown on the 11 o'clock news. He was arrested less than an hour later. When detectives showed him the photos he said: \"But I wore the lemon juice.\"\n\nWhy was the test photo empty? Detectives guessed bad film, a badly adjusted camera, or that he had pointed it away from his own face.\n\nHe was sentenced to 24 and a half years. The story also inspired two psychologists, David Dunning and Justin Kruger, whose 1999 study found that people with the lowest scores often thought they had done well.\n\nThe last mistake: he trusted one bad photo.\n\nSources: Pittsburgh Post-Gazette (1996, quoted by Odd This Day), Errol Morris in The New York Times (2010), Wikipedia.\n\nWhat is the worst idea you ever tested and believed?\n\n#thelastmistake #truecrime #dunningkruger #heist #casefiles",
+  "youtube_title": "He Robbed 2 Banks Wearing Lemon Juice, Not a Mask",
+  "youtube_description": "Pittsburgh, 1995. A bank robber wore no mask because he believed lemon juice made his face invisible to cameras. He even tested it with a photo. The mistake helped inspire the Dunning-Kruger effect.\n\nThe bars on the blackboard are from the 1999 study: people in the lowest quarter scored around the 12th percentile but guessed the 62nd.\n\nSources:\n• Wikipedia, \"1995 Greater Pittsburgh bank robberies\" (fetched Dec 25, 2026)\n• Pittsburgh Post-Gazette, March 1996, quoted by Odd This Day (fetched Dec 25, 2026)\n• Errol Morris, \"The Anosognosic's Dilemma\", The New York Times, 2010 (fetched Dec 25, 2026)\n• Wikipedia, \"Dunning-Kruger effect\" (fetched Dec 25, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #DunningKruger #Shorts"
+ }
+}
