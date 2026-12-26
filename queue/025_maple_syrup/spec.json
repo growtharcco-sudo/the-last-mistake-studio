@@ -1,0 +1,133 @@
+{
+ "id": "025_maple_syrup",
+ "case": "025",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "phrases": [
+  {
+   "say": "Thieves stole three thousand tonnes of maple syrup.",
+   "pause": 0.12
+  },
+  {
+   "say": "And for months, nobody noticed.",
+   "pause": 0.3
+  },
+  {
+   "say": "Yes, Canada really keeps a giant reserve of maple syrup.",
+   "pause": 0.25
+  },
+  {
+   "say": "Thousands of barrels in one quiet warehouse. No cameras. No alarm.",
+   "pause": 0.3
+  },
+  {
+   "say": "Twenty eleven. Thieves start driving the barrels away.",
+   "pause": 0.25
+  },
+  {
+   "say": "They suck out the syrup, fill the barrels with water, and put them back.",
+   "pause": 0.3
+  },
+  {
+   "say": "From the outside, every barrel looks the same.",
+   "pause": 0.3
+  },
+  {
+   "say": "It works so well, they get lazy. They stop adding the water.",
+   "pause": 0.35
+  },
+  {
+   "say": "Soon, more than nine thousand barrels are gone. Worth over eighteen million dollars.",
+   "pause": 0.35
+  },
+  {
+   "say": "July, twenty twelve. An inspector comes to check the stock.",
+   "pause": 0.25
+  },
+  {
+   "say": "He climbs up the stack. A full barrel weighs two hundred and seventy kilos.",
+   "pause": 0.3
+  },
+  {
+   "say": "But this one wobbles.",
+   "pause": 0.3
+  },
+  {
+   "say": "It is empty.",
+   "pause": 0.45
+  },
+  {
+   "say": "Police round up the gang. The ringleader gets eight years in prison.",
+   "pause": 0.35
+  },
+  {
+   "say": "The perfect crime only needed water.",
+   "pause": 0.3
+  },
+  {
+   "say": "And they got too lazy to pour it.",
+   "pause": 0.5
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Nearly 3,000 tonnes stolen over several months in 2011 and 2012, C$18.7 million; 9,571 barrels; no cameras or alarms; barrels refilled with water, later drained without refilling",
+   "url": "https://en.wikipedia.org/wiki/Great_Canadian_Maple_Syrup_Heist",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "July 2012 inspector climbing barrels, one nearly fell over; a barrel normally weighs 270 kg",
+   "url": "https://historicacanada.substack.com/p/four-fascinating-heists-in-canadian",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Strategic reserve warehouse in Saint-Louis-de-Blandford; annual inspection; barrels found empty",
+   "url": "https://www.thecanadianencyclopedia.ca/en/article/great-canadian-maple-syrup-heist",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Ringleader sentenced to eight years in prison and a fine of almost $9.4 million",
+   "url": "https://www.cbc.ca/news/canada/montreal/richard-vallieres-sentencing-1.4090811",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Fine of more than $9 million upheld in 2022; barrels found containing water; arrests",
+   "url": "https://www.scc-csc.ca/case-dossier/cb/2022/39162-eng.aspx",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "int(9571/1000)",
+   "expect": "9",
+   "note": "more than nine thousand barrels (9,571)"
+  },
+  {
+   "expr": "int(18.7)",
+   "expect": "18",
+   "note": "over eighteen million dollars (C$18.7 million)"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-31T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "The perfect crime only needed water. They got too lazy to pour it.\n\nCanada really has a strategic reserve of maple syrup. In 2011, part of it sat in a rented warehouse in Saint-Louis-de-Blandford, Quebec, with no cameras and no alarm.\n\nThieves trucked barrels away, drained the syrup, filled the barrels with water and brought them back. Later they stopped adding the water. In total about 3,000 tonnes disappeared, worth C$18.7 million.\n\nIn July 2012 an inspector climbed the stack for a yearly check. A full barrel weighs about 270 kg and should not move. One nearly tipped over. It was empty.\n\nPolice made a string of arrests. Ringleader Richard Vallières got 8 years in prison and a fine of almost C$9.4 million, which the Supreme Court of Canada upheld in 2022.\n\nThe last mistake: leaving the barrels empty.\n\nSources: CBC News, Supreme Court of Canada, The Canadian Encyclopedia, Historica Canada, Wikipedia.\n\nWhat is the strangest thing you have ever heard of someone stealing?\n\n#thelastmistake #truecrime #heist #canada #casefiles",
+  "youtube_title": "They Stole 3,000 Tonnes of Maple Syrup. Then Got Lazy.",
+  "youtube_description": "Quebec, 2011. Thieves drain a giant reserve of maple syrup and hide it by filling the barrels with water. Then they get lazy. One wobbly barrel ends a C$18.7 million heist.\n\nSources:\n• CBC News, \"Ringleader in maple syrup heist gets 8 years in prison, $9.4M fine\" (fetched Dec 26, 2026)\n• Supreme Court of Canada, R. v. Vallières, Case in Brief (fetched Dec 26, 2026)\n• The Canadian Encyclopedia, \"Great Canadian Maple Syrup Heist\" (fetched Dec 26, 2026)\n• Historica Canada, \"Four Fascinating Heists in Canadian History\" (fetched Dec 26, 2026)\n• Wikipedia, \"Great Canadian Maple Syrup Heist\" (fetched Dec 26, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Heist #Shorts"
+ }
+}

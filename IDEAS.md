@@ -45,3 +45,4 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 022] Stilton photo (2020): Carl Stewart shared a picture of cheese in his hand; police read his fingerprints from it.
 - [used 023] Rudy Kurniawan (2008/2012): sold fake wine with vintages from 1945 on, but that wine was first made in 1982.
 - [used 024] Gioacchino Gammino (2002/2021): Mafia fugitive seen on Google Street View outside his own fruit shop in Spain.
+- [used 025] Great Maple Syrup Heist (2011/2012): thieves stopped refilling the drained barrels with water; an inspector climbed an empty one.
