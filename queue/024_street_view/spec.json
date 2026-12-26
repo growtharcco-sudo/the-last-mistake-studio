@@ -1,0 +1,132 @@
+{
+ "id": "024_street_view",
+ "case": "024",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "phrases": [
+  {
+   "say": "This Mafia killer hid for almost twenty years.",
+   "pause": 0.15
+  },
+  {
+   "say": "Then a camera car drove past.",
+   "pause": 0.3
+  },
+  {
+   "say": "Rome, two thousand and two. He is in prison, and a film is being shot inside.",
+   "pause": 0.25
+  },
+  {
+   "say": "In the middle of it, he escapes.",
+   "pause": 0.3
+  },
+  {
+   "say": "He runs to Spain, and picks a new name. Manuel.",
+   "pause": 0.3
+  },
+  {
+   "say": "He cooks. He gets married. He opens a little fruit shop.",
+   "pause": 0.3
+  },
+  {
+   "say": "He is so careful, he doesn't call his family for ten years.",
+   "pause": 0.35
+  },
+  {
+   "say": "Then one day, a Google camera car rolls down his street.",
+   "pause": 0.25
+  },
+  {
+   "say": "And he is standing right outside his shop.",
+   "pause": 0.35
+  },
+  {
+   "say": "Back in Sicily, police are searching that street online.",
+   "pause": 0.25
+  },
+  {
+   "say": "They zoom in. Is that him?",
+   "pause": 0.3
+  },
+  {
+   "say": "Then they find his old restaurant page. The chef has a scar on his chin.",
+   "pause": 0.25
+  },
+  {
+   "say": "Same scar. Same man.",
+   "pause": 0.3
+  },
+  {
+   "say": "December, twenty twenty one. He is arrested.",
+   "pause": 0.25
+  },
+  {
+   "say": "He asks them, how did you find me?",
+   "pause": 0.4
+  },
+  {
+   "say": "He hid his name. He hid his past. He even hid from his family.",
+   "pause": 0.25
+  },
+  {
+   "say": "But he forgot to hide from the map.",
+   "pause": 0.5
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Escaped Rebibbia prison in Rome in 2002 while a film was being made there; life sentence for murder; found after a picture outside a fruit shop in Galapagar; named Manuel; worked as a chef",
+   "url": "https://ca.news.yahoo.com/mafia-fugitive-arrested-being-spotted-202100984.html",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Convicted murderer; quote: haven't called my family for 10 years",
+   "url": "https://theregister.com/2022/01/06/mafia_google_arrest",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Living under the name Manuel, married; Sicilian police searching; scar on chin",
+   "url": "https://www.thenationalnews.com/world/europe/2022/01/06/italian-mafia-boss-arrested-in-spain-with-help-of-google-maps/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Owned a fruit and vegetable shop; worked as a chef",
+   "url": "https://www.upi.com/Top_News/World-News/2022/01/05/spain-mafia-gammino-fugitive-Google-Street-View/1881641408586/",
+   "fetched": "2026-12-26"
+  },
+  {
+   "fact": "Arrested 17 December 2021; Facebook page of closed restaurant Cocina de Manu; scar on chin",
+   "url": "https://www.myjoyonline.com/italian-mafia-boss-caught-after-google-maps-sighting-in-spain/",
+   "fetched": "2026-12-26"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2021-2002",
+   "expect": "19",
+   "note": "almost twenty years on the run"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2026-12-30T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He hid from everyone. Then he forgot to hide from the map.\n\nIn 2002, convicted Mafia killer Gioacchino Gammino escaped from Rebibbia prison in Rome while a film was being shot there. He ran to Spain, called himself Manuel, worked as a chef, got married and opened a small fruit shop near Madrid.\n\nPolice in Sicily already suspected he was in Spain. Then they found a Google Street View picture of a man who looked just like him, chatting outside a shop called El Huerto de Manu. The old Facebook page of a nearby restaurant showed the chef's face, with a scar on his chin.\n\nHe was arrested on 17 December 2021, after almost 20 years on the run. He reportedly asked the police how they found him, because he had not even called his family for 10 years.\n\nThe last mistake: standing outside his own shop when the camera car drove by.\n\nSources: The Register, UPI, The National, MyJoyOnline, Yahoo News.\n\nHave you ever found yourself on Street View?\n\n#thelastmistake #truecrime #mafia #googlemaps #casefiles",
+  "youtube_title": "The Mafia Fugitive Caught by Google Street View",
+  "youtube_description": "Rome, 2002. A convicted Mafia killer escapes from prison while a film is being shot inside. For almost 20 years nobody finds him. Then a street camera car drives past his fruit shop in Spain.\n\nSources:\n• The Register, \"Fugitive mafioso evaded cops for two decades\" (fetched Dec 26, 2026)\n• UPI, \"Mafia fugitive arrested in Spain, spotted on Google Street View\" (fetched Dec 26, 2026)\n• The National, \"Italian mafia boss arrested in Spain with help of Google Maps\" (fetched Dec 26, 2026)\n• MyJoyOnline, \"Italian mafia boss caught after Google Maps sighting in Spain\" (fetched Dec 26, 2026)\n• Yahoo News, \"Mafia fugitive arrested after being spotted on Google Street View\" (fetched Dec 26, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Mafia #Shorts"
+ }
+}

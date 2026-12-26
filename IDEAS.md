@@ -44,3 +44,4 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 021] Star of Empress Sisi (1998/2004): Gerald Blanchard rented the getaway van in his real name.
 - [used 022] Stilton photo (2020): Carl Stewart shared a picture of cheese in his hand; police read his fingerprints from it.
 - [used 023] Rudy Kurniawan (2008/2012): sold fake wine with vintages from 1945 on, but that wine was first made in 1982.
+- [used 024] Gioacchino Gammino (2002/2021): Mafia fugitive seen on Google Street View outside his own fruit shop in Spain.
