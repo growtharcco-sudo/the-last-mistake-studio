@@ -4,7 +4,7 @@ on:
     branches: [flagship-render]
     paths: ["flagship/RENDER"]
 permissions: { contents: write }
-env: { CASE: flagship/024_map, FRAMES: 1629, CHUNK: 30 }
+env: { CASE: flagship/025_syrup, FRAMES: 1712, CHUNK: 30 }
 jobs:
   plan:
     runs-on: ubuntu-latest
