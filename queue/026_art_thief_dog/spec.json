@@ -1,0 +1,132 @@
+{
+ "id": "026_art_thief_dog",
+ "case": "026",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "phrases": [
+  {
+   "say": "This man stole two hundred and thirty nine works of art.",
+   "pause": 0.12
+  },
+  {
+   "say": "But he didn't do it for money.",
+   "pause": 0.3
+  },
+  {
+   "say": "France, nineteen ninety five. Stefan Brightveezer is a waiter, and he loves art.",
+   "pause": 0.25
+  },
+  {
+   "say": "He picks small, quiet museums. His girlfriend keeps watch.",
+   "pause": 0.25
+  },
+  {
+   "say": "He cuts the painting from its frame, and slips it under his jacket.",
+   "pause": 0.3
+  },
+  {
+   "say": "One theft every fifteen days. For more than six years.",
+   "pause": 0.3
+  },
+  {
+   "say": "And he hides it all in his mother's attic.",
+   "pause": 0.25
+  },
+  {
+   "say": "In there, he feels like the richest man in Europe.",
+   "pause": 0.35
+  },
+  {
+   "say": "Then, in two thousand and one, he steals a rare old bugle in Switzerland.",
+   "pause": 0.25
+  },
+  {
+   "say": "A guard sees him, but he gets away.",
+   "pause": 0.3
+  },
+  {
+   "say": "Two days later, he goes back.",
+   "pause": 0.35
+  },
+  {
+   "say": "Outside, a man is walking his dog. He sees a stranger in a very nice coat, staring at the museum.",
+   "pause": 0.25
+  },
+  {
+   "say": "He tells the guard. The guard calls the police.",
+   "pause": 0.3
+  },
+  {
+   "say": "His mother panics, and throws treasures into a canal.",
+   "pause": 0.3
+  },
+  {
+   "say": "And the dog? The police gave him free food for life.",
+   "pause": 0.4
+  },
+  {
+   "say": "He could walk out with anything.",
+   "pause": 0.3
+  },
+  {
+   "say": "His last mistake was walking back in.",
+   "pause": 0.5
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Admitted 239 works from 172 museums, 1995 to 2001, about one every 15 days; waiter; girlfriend as lookout; bugle from the Richard Wagner Museum in Lucerne, November 2001; returned two days later; journalist walking his dog; police gave the dog a lifetime supply of food; mother threw works into a canal",
+   "url": "https://en.wikipedia.org/wiki/St%C3%A9phane_Breitwieser",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Worked as a waiter, kept the works in his mother's attic; did it for love of beautiful things, not money",
+   "url": "https://www.cbc.ca/1.6903074",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Felt like the wealthiest man in Europe; guard glimpsed him; came back two days later",
+   "url": "https://www.paulfrasercollectibles.com/blogs/art-photography/stephane-breitwieser-collector-connoisseur-thief",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Journalist Erich Eisner and his dog; nice overcoat; guard alerted",
+   "url": "https://www.wikiwand.com/en/articles/St%C3%A9phane_Breitwieser",
+   "fetched": "2026-12-28"
+  },
+  {
+   "fact": "Stolen works kept in the attic of his mother's house; attic empty when police came; mother threw items in a canal",
+   "url": "https://kraftfiles.substack.com/p/the-worlds-most-notorious-art-thief",
+   "fetched": "2026-12-28"
+  }
+ ],
+ "math": [
+  {
+   "expr": "2001-1995",
+   "expect": "6",
+   "note": "more than six years (March 1995 to November 2001)"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2027-01-01T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He could walk out of a museum with anything. His last mistake was walking back in.\n\nStéphane Breitwieser was a French waiter who loved old art. Between 1995 and 2001 he admitted to stealing 239 works from 172 museums across Europe, about one every 15 days. His girlfriend often kept watch. He kept the treasures in his mother's attic, and said he did it for the love of art, not money.\n\nIn November 2001 he took a rare bugle from 1584 from the Richard Wagner Museum in Lucerne, Switzerland. A guard saw him, but he got away. Two days later he went back.\n\nA journalist walking his dog noticed a man in a nice overcoat studying the museum, and told the guard. The guard called the police.\n\nWhen his mother heard, she threw many pieces into a canal. Many works were recovered, but about 60 are believed to be destroyed.\n\nAnd the dog? Lucerne police gave him a lifetime supply of food.\n\nSources: CBC Radio, Paul Fraser Collectibles, Wikipedia.\n\nWhat would you save first from that attic?\n\n#thelastmistake #truecrime #arttheft #heist #casefiles",
+  "youtube_title": "He Stole 239 Works of Art. A Dog Walk Ended It.",
+  "youtube_description": "France, 1995. A waiter starts stealing art from small museums and hides it all in his mother's attic. 239 works later, he goes back to the museum he just robbed, and a man walking his dog notices him.\n\nSources:\n• CBC Radio, The Current, \"The art thief who stole not for money, but to live in a treasure chest\" (fetched Dec 28, 2026)\n• Paul Fraser Collectibles, \"Stephane Breitwieser: collector, connoisseur, thief\" (fetched Dec 28, 2026)\n• Wikipedia, \"Stéphane Breitwieser\" (fetched Dec 28, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #ArtHeist #Shorts"
+ }
+}
