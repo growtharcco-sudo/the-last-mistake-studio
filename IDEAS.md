@@ -47,3 +47,4 @@ on screen). For cartel cases keep the focus on the hunt and the mistake; say "re
 - [used 024] Gioacchino Gammino (2002/2021): Mafia fugitive seen on Google Street View outside his own fruit shop in Spain.
 - [used 025] Great Maple Syrup Heist (2011/2012): thieves stopped refilling the drained barrels with water; an inspector climbed an empty one.
 - [used 026] Stéphane Breitwieser (1995/2001): stole 239 artworks, went back to the Lucerne museum two days after a theft and was noticed by a man walking his dog.
+- [used 027] Eddie Tipton (2005/2017): lottery security chief hid code that let him predict draws, bought the ticket himself with his face hidden; coworkers knew his voice from the store video.

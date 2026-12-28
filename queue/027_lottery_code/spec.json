@@ -1,0 +1,138 @@
+{
+ "id": "027_lottery_code",
+ "case": "027",
+ "style": "flagship3d",
+ "voice": "am_michael",
+ "speed": 1.06,
+ "phrases": [
+  {
+   "say": "This man won over sixteen million dollars in the lottery.",
+   "pause": 0.12
+  },
+  {
+   "say": "But he never got a cent.",
+   "pause": 0.3
+  },
+  {
+   "say": "Eddie Tipton is head of security for the lottery.",
+   "pause": 0.25
+  },
+  {
+   "say": "He also writes the code that picks the winning numbers.",
+   "pause": 0.25
+  },
+  {
+   "say": "And he hides a secret inside. On three days of the year, he can predict the winners.",
+   "pause": 0.35
+  },
+  {
+   "say": "December, twenty ten. A man in a hood walks into a gas station.",
+   "pause": 0.25
+  },
+  {
+   "say": "He buys two hot dogs, and one lottery ticket.",
+   "pause": 0.3
+  },
+  {
+   "say": "Six days later, it hits the jackpot.",
+   "pause": 0.4
+  },
+  {
+   "say": "But for almost a year, nobody comes for the money.",
+   "pause": 0.3
+  },
+  {
+   "say": "Then a lawyer shows up with the ticket. He won't say who owns it. So the lottery won't pay.",
+   "pause": 0.3
+  },
+  {
+   "say": "Police release the store video. His face is hidden.",
+   "pause": 0.3
+  },
+  {
+   "say": "But the video has sound.",
+   "pause": 0.4
+  },
+  {
+   "say": "And his own coworkers know that voice.",
+   "pause": 0.35
+  },
+  {
+   "say": "He gets up to twenty five years in prison.",
+   "pause": 0.35
+  },
+  {
+   "say": "He hid his code. He hid his face.",
+   "pause": 0.3
+  },
+  {
+   "say": "But he forgot to hide his voice.",
+   "pause": 0.5
+  },
+  {
+   "say": "Follow. Every case has a last mistake.",
+   "pause": 0.7
+  }
+ ],
+ "sources": [
+  {
+   "fact": "Head of information security at the Multi-State Lottery Association; code predicted numbers on three dates (May 27, Nov 23, Dec 29); Dec 29 2010 draw; first claim call Nov 9 2011; lawyer refused to name owners Jan 2012; 25 years",
+   "url": "https://en.wikipedia.org/wiki/Hot_Lotto_fraud_scandal",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Two hot dogs; drawing six days later; numbers 3, 12, 16, 26, 33, 11; colleagues recognised the voice; max 25 years",
+   "url": "https://www.lotterypost.com/news/320169",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Convenience store ticket of $16.5 million; man in a hoodie buying two hot dogs",
+   "url": "https://www.lotteryusa.com/news/documentary-reveals-one-man-fooled-lottery-system",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "Lottery refused to pay the $16.5 million jackpot to people claiming anonymously; co-worker recognised him; up to 25 years",
+   "url": "https://www.kmaland.com/news/man-who-pleaded-guilty-to-rigging-hot-lotto-jackpots-released-from-prison/article_d58a1f0a-06ea-11ed-a434-ffd2a4a7ca4b.html",
+   "fetched": "2026-12-29"
+  },
+  {
+   "fact": "On three days of the year he could predict winning numbers in some games",
+   "url": "https://www.cbsnews.com/amp/texas/news/mastermind-lottery-fraud-rigged-jackpots/",
+   "fetched": "2026-12-29"
+  }
+ ],
+ "math": [
+  {
+   "expr": "int(16.5)",
+   "expect": "16",
+   "note": "over sixteen million dollars ($16.5 million)"
+  },
+  {
+   "expr": "29-23",
+   "expect": "6",
+   "note": "six days from the ticket (Dec 23) to the draw (Dec 29)"
+  },
+  {
+   "expr": "365-51+1",
+   "expect": "315",
+   "note": "Dec 29 2010 to Nov 9 2011, days to the first claim: 315 (almost a year)"
+  }
+ ],
+ "scenes": [
+  {
+   "kind": "3d",
+   "els": [
+    {
+     "at": -1
+    }
+   ]
+  }
+ ],
+ "post": {
+  "post_at": "2027-01-02T23:30:00+05:30",
+  "slot": "evening",
+  "instagram_caption": "He hid his code. He hid his face. He forgot to hide his voice.\n\nEddie Tipton was head of security at the association that runs Hot Lotto in the US. He also wrote software for the machine that picked the numbers, and hid a secret inside: on three dates a year he could predict the winners in some games.\n\nIn December 2010 a man in a hood bought two hot dogs and a lottery ticket at a store in Des Moines, Iowa. Six days later that ticket won a $16.5 million jackpot. For almost a year nobody claimed it. Then a lawyer came with the ticket but would not say who owned it, so the lottery refused to pay.\n\nIn 2014 investigators released the store video. The face was hard to see, but the video had sound. People who had worked with him knew the voice.\n\nHe pleaded guilty in 2017 and was sentenced to up to 25 years. He was released on parole in 2022.\n\nThe last mistake: buying the ticket himself, and talking.\n\nSources: CBS News, KMAland, Lottery Post, Lottery USA, Wikipedia.\n\nWould your friends recognise you by your voice alone?\n\n#thelastmistake #truecrime #lottery #fraud #casefiles",
+  "youtube_title": "He Rigged the Lottery. His Voice Gave Him Away.",
+  "youtube_description": "Iowa, 2010. The head of security for the lottery hides a secret in the code that picks the numbers. He buys the winning ticket himself, with his face hidden under a hood. But the store video has sound.\n\nSources:\n• CBS News, \"Mastermind Of Lottery Fraud Will Tell How He Rigged Jackpots\" (fetched Dec 29, 2026)\n• KMAland, \"Man who pleaded guilty to rigging Hot Lotto jackpots released from prison\" (fetched Dec 29, 2026)\n• Lottery Post, \"The man who cracked the lottery\" (fetched Dec 29, 2026)\n• Lottery USA, on the documentary about Eddie Tipton (fetched Dec 29, 2026)\n• Wikipedia, \"Hot Lotto fraud scandal\" (fetched Dec 29, 2026)\n\nAI narration. The Last Mistake: every case has a last mistake. Instagram: @thelastmistakefiles\n\n#TrueCrime #Lottery #Shorts"
+ }
+}
